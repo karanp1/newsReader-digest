@@ -3,17 +3,21 @@ METRICS
 NIFTY PE | 20.86 | 27 Nov 2026 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,27,860 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,607.20 (-0.75%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹54,46,706 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $58,577 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹54,86,971 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $58,966 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
 
 [Jio Platforms]
 
-- Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public
+- ~
   29 Nov 2026 | https://www.business-standard.com/markets/ipo/markets-ipo-mega-ipos-smaller-equity-floats-jio-nse-sbi-funds-public-shareholding-126112900250_1.html
-  When Jio Platforms raised ₹30,213 crore in October, it sold only 2.9 per cent of the company to the public. That is less than SpaceX or Anthropic offered on Nasdaq, and the smallest slice of any Indian initial public offering (IPO) in…
+  • Jio Platforms raised ₹30,213 crore in its October IPO while selling only 2.9 per cent of post-issue equity to the public, the smallest slice of any Indian IPO in nearly two years. ¶ • Sebi rules for companies valued above ₹5 trillion allow dilution of just 2.5 per cent, after the Finance Ministry notified the Securities Contracts (Regulation) Amendment Rules, 2026 on March 13. ¶ • The 20 largest offerings floated a median 13.5 per cent of post-issue equity, about half the 25.2 per cent sold by smaller mainboard companies and 27 per cent by SME issuers. ¶ • SBI Funds Management, which listed with an 11.8 per cent non-promoter holding, must raise public holding to 15 per cent within five years and 25 per cent within 10 years. ¶ • November saw only three IPOs open and seven list, a muted primary market compared with October and September, per Chittorgarh, Prime Database and Capitaline data. ¶ ↗ business-standard.com|https://www.business-standard.com/markets/ipo/markets-ipo-mega-ipos-smaller-equity-floats-jio-nse-sbi-funds-public-shareholding-126112900250_1.html
+
+- Outlook: Neutral
+  2026-11-29 |
+  §VIEW§{"stance": "neutral", "text": "A 2.9 per cent float and Sebi's 2.5 per cent floor for Rs 5 trillion-plus firms create scarcity, but the mandated rise to 25 per cent public holding within 10 years adds future supply. Thin floats and forced dilution split the case."}
 
 [Reliance Intelligence]
 
@@ -21,11 +25,11 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   28 Nov 2026 | https://simplywall.st/stocks/in/energy/nse-reliance/reliance-industries-shares/news/reliance-industries-nseireliance-stock-may-be-fully-priced-o
-  • Reliance trades at about 22.8x earnings, above the Oil and Gas industry average of roughly 14.9x and the peer group near 19.1x. ¶ • The stock has delivered a 5 year return of 28.8%, with the share price around ₹1,382.6. ¶ • A tailored model blending growth, margins, size and risk implies a lower P/E than the market pays, screening the shares as overvalued. ¶ • The planned US$1.6b biogas push is front loaded on investment and only gradually feeds into earnings. ¶ • Reliance pledged an initial ₹18 crore for Braj development, covering the parikrama route, heritage sites, education and healthcare. ¶ ↗ simplywall.st|https://simplywall.st/stocks/in/energy/nse-reliance/reliance-industries-shares/news/reliance-industries-nseireliance-stock-may-be-fully-priced-o ;; moneycontrol.com|https://www.moneycontrol.com/news/india/anant-ambani-completes-21-km-govardhan-pilgrimage-reliance-announces-rs-18-crore-for-braj-14090995.html
+  • Reliance plans to invest ₹15,000 crore in compressed biogas (CBG), aiming for nearly 100 plants by 2030 and about five million cubic metres of gas daily. ¶ • Reliance currently runs 45 biogas plants across 10 states producing roughly 350 metric tonnes per day, with 10 more planned by March 2027 to reach 1,100 metric tonnes. ¶ • The stock trades at about 22.8x earnings, above the Oil and Gas industry average of roughly 14.9x and the peer group near 19.1x. ¶ • Reliance pledged ₹18 crore for Braj development as Anant Ambani completed the 21-km Govardhan Parikrama on foot. ¶ • Government data showed 1,929 CBG and Bio-CNG plants registered by August 13, 2026, but only 217 commissioned and 357 under construction. ¶ ↗ simplywall.st|https://simplywall.st/stocks/in/energy/nse-reliance/reliance-industries-shares/news/reliance-industries-nseireliance-stock-may-be-fully-priced-o ;; moneycontrol.com|https://www.moneycontrol.com/news/india/anant-ambani-completes-21-km-govardhan-pilgrimage-reliance-announces-rs-18-crore-for-braj-14090995.html ;; inventiva.co.in|https://www.inventiva.co.in/trends/reliances-%E2%82%B915000-crore-biogas-bet-is-about-more-than-renewable-energy-ambani-wants-a-piece-of-indias-next-fuel-market-but-there-is-a-catch/
 
-- Outlook: Bearish
+- Outlook: Neutral
   2026-11-29 |
-  §VIEW§{"stance": "bearish", "text": "The stock trades at 22.8x earnings, above the industry's 14.9x and peers' 19.1x, while a tailored model implies a lower fair multiple. The US$1.6b biogas spend is front loaded, so near-term earnings lag the premium."}
+  §VIEW§{"stance": "neutral", "text": "The Rs 15,000 crore biogas bet and 5-year return of 28.8% support growth, but the stock's 22.8x P/E sits above industry and peer averages. Execution risks in a nascent CBG market split the view."}
 
 [Flipkart]
 
@@ -41,21 +45,21 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   29 Nov 2026 | https://www.indiatoday.in/india/story/gold-spot-soft-drink-comeback-blinkit-order-online-parle-coca-cola-orange-drink-nostalgia-zing-thing-itspc-3049537-2026-11-29
-  • Zomato users across India reported an app outage on Saturday evening, November 28, with Downdetector recording 447 reports at around 8:28 pm against a baseline of zero. ¶ • The outage hit during the Saturday dinner rush, and 97% of complaints were about the app, 2% about login issues and 1% about the website. ¶ • Zomato had not confirmed the disruption at the time of writing, and the extent of the issue and number of affected users remained unclear. ¶ • By Sunday morning, independent status trackers showed zomato.com responding normally, with monitoring service rimetry recording 100% uptime over the previous 24 hours. ¶ • Three men demanded monthly hafta from a Blinkit dark store in Worli Koliwada, and when staff did not pay, they returned with three more men and assaulted the shift supervisor and colleagues with leather belts; Dadar police booked all six for extortion, assault and vandalism. ¶ ↗ moneycontrol.com|https://www.moneycontrol.com/technology/zomato-down-users-report-app-not-working-face-access-issues-across-india-article-14090951.html ;; theopenpress.in|https://theopenpress.in/article/zomato-down-app-not-working-users-report-outage ;; hindustantimes.com|https://www.hindustantimes.com/cities/mumbai-news/blinkit-staff-assaulted-with-belts-over-hafta-demand-6-booked-101795883170860.html
+  • Zomato's app suffered a major outage on Saturday evening, November 28, with Downdetector logging 447 reports at around 8:28 pm against a baseline of zero. ¶ • Of the complaints, 97% were related to the app, 2% to login issues and 1% to the website, according to Downdetector's breakdown. ¶ • Users took to X to report the disruption, with some tagging @zomatocare, but Zomato had not confirmed the outage at the time of writing. ¶ • Coca-Cola relaunched Gold Spot after 26 years as a low-sugar beverage, available first on Blinkit in Delhi NCR, with plans to expand to Swiggy Instamart, Zepto, Flipkart Minutes and Amazon Now. ¶ • Gold Spot's return follows a quick-commerce-first strategy, with only cans available on Blinkit so far and no glass or PET bottle variants yet. ¶ ↗ moneycontrol.com|https://www.moneycontrol.com/technology/zomato-down-users-report-app-not-working-face-access-issues-across-india-article-14090951.html ;; indiatoday.in|https://www.indiatoday.in/india/story/gold-spot-soft-drink-comeback-blinkit-order-online-parle-coca-cola-orange-drink-nostalgia-zing-thing-itspc-3049537-2026-11-29
 
 - Outlook: Bearish
   2026-11-29 |
-  §VIEW§{"stance": "bearish", "text": "A peak-time app outage and an assault on Blinkit staff point to operational and safety risks. The lack of confirmed cause and unresolved extortion threat keep the news flow negative."}
+  §VIEW§{"stance": "bearish", "text": "The outage on November 28, with 447 reports and 97% app-related, highlights operational risk for Zomato's core food delivery. This could dent user trust and order volumes in the near term."}
 
 [HAL]
 
 - ~
   28 Nov 2026 | https://envantermedya.com/en/en-tejas-mk1a-delivery-status/
-  • HAL missed its August-September 2026 Tejas Mk1A delivery window and now reportedly targets 16 to 18 jets by 31 March 2027, per press accounts lacking official confirmation. ¶ • Only ten of the 99 F404 engines required for the Tejas Mk1A have been delivered by GE, constraining aircraft production and delivery. ¶ • The 97-aircraft Mk1A order signed 25 September 2025, worth over ₹62,370 crore excluding taxes, begins deliveries in 2027-28 over six years. ¶ • F414 engine licensed production in India, agreed in June 2023, remains stalled over GE's price for technology transfer limited to 80 percent. ¶ • All three indigenous fighter programmes, Tejas Mk1A, LCA Mk2 and AMCA, run behind schedule and depend on US engines subject to export rules. ¶ ↗ envantermedya.com|https://envantermedya.com/en/en-tejas-mk1a-delivery-status/ ;; news.abplive.com|https://news.abplive.com/news/opinion-should-iaf-put-all-its-eggs-in-one-basket-1877979
+  • HAL missed its August-September 2026 Tejas Mk1A delivery window and now targets 16 to 18 jets by 31 March 2027, per press reports not confirmed by HAL or the Ministry of Defence. ¶ • The Indian Air Force has 180 Tejas Mk1A aircraft on order: 83 signed in early 2021 and 97 signed on 25 September 2025 worth over ₹62,370 crore excluding taxes. ¶ • GE F404 engine supply remains the main bottleneck; HAL said in May that six engines had arrived and roughly 15 to 20 more were needed for about 20 aircraft in 2026-27. ¶ • The indigenous Uttam AESA radar is listed for the 97-aircraft order but is not going into the 83-aircraft batch for now, pending production clearance from DRDO. ¶ • The 97-aircraft order, with indigenous content above 64%, is due to begin deliveries in 2027-28 and run for six years, the Ministry of Defence said. ¶ ↗ envantermedya.com|https://envantermedya.com/en/en-tejas-mk1a-delivery-status/
 
 - Outlook: Bearish
   2026-11-29 |
-  §VIEW§{"stance": "bearish", "text": "Engine delays and stalled F414 technology transfer push deliveries out, capping near-term revenue recognition. The 97-jet order and 2027-28 start keep the longer pipeline intact, but execution risk dominates now."}
+  §VIEW§{"stance": "bearish", "text": "Delivery slippage and engine dependence keep near-term revenue recognition uncertain. The large 97-jet order and high indigenous content support the longer pipeline, but execution timing is the swing factor."}
 
 [Tejas Networks]
 
@@ -76,22 +80,22 @@ SOURCE 6: Watchlist (headlines + summary)
 [Bitcoin]
 
 - ~
-  29 Nov 2026 | https://bitcoinfoundation.org/news/ai/ai-labs-claim-p-versus-np-proof-but-bitcoin-keys-stay-safe-for-now/
-  • Bitcoin traded near $59,200, about 53% below its October 2025 all-time high of $126,000, after a 27% drop in 30 days. ¶ • US spot Bitcoin funds lost $1.64 billion over the four days through November 27, with $1.25 billion of outflows in just three days. ¶ • Whale addresses holding 1 to 100,000 BTC dumped a net 20,000 tokens in November, the first shift from accumulation to distribution in months. ¶ • The Crypto Fear and Greed Index hit a multi-month low of 8, signaling Extreme Fear, while the daily RSI fell to about 17, near 2022 trough levels. ¶ • About 50 million Americans own Bitcoin directly, versus roughly 20 million who own an ETF, and spot Bitcoin ETFs hold around 6% of total supply. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/gemini-neon-names-bitcoin-could-152702216.html ;; tradingview.com|https://www.tradingview.com/news/cryptobriefing:718cb28ff094b:0-more-americans-own-bitcoin-than-etfs-says-bloomberg-s-eric-balchunas/ ;; fxempire.com|https://www.fxempire.com/forecasts/article/bitcoin-price-prediction-btc-risks-a-drop-to-50k-as-whales-capitulated-in-november-1647993
+  29 Nov 2026 | https://finance.yahoo.com/markets/crypto/articles/sharplink-ceo-expects-ethereum-bitcoin-111056341.html
+  • Bitcoin fell 27% in the past 30 days, with whale addresses holding 1 to 100,000 BTC dumping a net 20,000 tokens in November, per Santiment. ¶ • Mining electricity costs exceeded Bitcoin's market price for only the second time, as network power costs hit $59,000 to $60,000 per BTC in late November. ¶ • About 50 million Americans own Bitcoin, versus roughly 20 million who own an ETF, according to Bloomberg analyst Eric Balchunas. ¶ • SharpLink CEO Joseph Chalom expects Bitcoin and Ethereum to rally after the Anthropic IPO, citing Ethereum's 59% gain after SpaceX's listing. ¶ • Claude AI said AI alone cannot break Bitcoin, but quantum computers could by 2030-2035, risking a 50-60% price drop if the threat becomes credible. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/sharplink-ceo-expects-ethereum-bitcoin-111056341.html ;; tradingview.com|https://www.tradingview.com/news/cryptobriefing:718cb28ff094b:0-more-americans-own-bitcoin-than-etfs-says-bloomberg-s-eric-balchunas/ ;; 247wallst.com|https://247wallst.com/investing/cryptocurrency/2026/11/28/claude-ai-responds-to-chamath-palihapitiyas-claim-that-ai-could-break-bitcoin/ ;; cryptobriefing.com|https://cryptobriefing.com/bitcoin-mining-electricity-costs-exceed-price/
 
 - Outlook: Bearish
   2026-11-29 |
-  §VIEW§{"stance": "bearish", "text": "Heavy ETF outflows, whale distribution and Extreme Fear readings point to further downside toward $50,000. A hawkish Fed and a looming death cross keep pressure on, though oversold RSI may bring a short-lived bounce."}
+  §VIEW§{"stance": "bearish", "text": "Whale distribution and mining costs above price signal near-term weakness. Extreme fear and macro headwinds keep pressure on, though oversold conditions may bring a bounce."}
 
 [Gold]
 
 - ~
   29 Nov 2026 | https://www.livemint.com/money/gold-prices-gain-short-term-what-experts-feel-about-move-towards-4500-levels-silver-rates-fed-rate-hike-oil-cost-markets-11795934019483.html
-  • Spot gold rose 2.1% to $3,639.61 per ounce on Friday, its first weekly gain of nearly 3% after two weeks of losses. ¶ • India's gold reserves fell $4.095 billion to $94.519 billion in the week ended November 20, driving 92% of a $4.44 billion drop in forex reserves to $700.90 billion. ¶ • Gold in Delhi rose ₹3,100 to ₹1,30,600 per 10 grams on Friday, while silver jumped 9% to ₹1,63,500 per kg. ¶ • HSBC analyst James Steel warned continued equity weakness risks gold breaking support at $3,400 per ounce, with bullion below $4,000 since November 11. ¶ • Technical analyst AG Thorson said gold's correction may have ended November 25 after a 104-day cycle, projecting $10,000 per ounce by 2030. ¶ ↗ livemint.com|https://www.livemint.com/money/gold-prices-gain-short-term-what-experts-feel-about-move-towards-4500-levels-silver-rates-fed-rate-hike-oil-cost-markets-11795934019483.html ;; livemint.com|https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-29-november-city-wise-retail-rates-bangalore-chennai-delhi-mumbai-kolkata-11795922965315.html ;; livemint.com|https://www.livemint.com/money/personal-finance/gold-price-forecast-analyst-spots-a-major-bottom-after-104-day-cycle-sees-prices-hitting-10-000-by-2030-11795873403964.html ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/business/india-business/gold-price-crash-drops-value-of-indias-gold-reserves-by-over-4-billion-in-a-week-dragging-indias-forex-reserves-to-a-16-week-low-of-700-90-billion/articleshow/136247901.cms
+  • Spot gold rose 2.1% to $3,639.61 an ounce on Friday, its first weekly gain of nearly 3% after two weeks of losses. ¶ • India's gold reserves fell $4.095 billion to $94.519 billion in the week ended November 20, driving 92% of a $4.44 billion forex drop. ¶ • Analyst Zain Vawda called the bounce short-covering, saying Fed hikes and high real yields could bring sellers at $3,750-$3,800. ¶ • HSBC's James Steel warned continued equity weakness risks gold breaking support at $3,400 an ounce, with near-term weakness likely. ¶ • FXEmpire analyst AG Thorson said gold may have bottomed on November 25 after a 104-day cycle, projecting $10,000 an ounce by 2030. ¶ ↗ livemint.com|https://www.livemint.com/money/gold-prices-gain-short-term-what-experts-feel-about-move-towards-4500-levels-silver-rates-fed-rate-hike-oil-cost-markets-11795934019483.html ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/business/india-business/gold-price-crash-drops-value-of-indias-gold-reserves-by-over-4-billion-in-a-week-dragging-indias-forex-reserves-to-a-16-week-low-of-700-90-billion/articleshow/136247901.cms ;; livemint.com|https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-29-november-city-wise-retail-rates-bangalore-chennai-delhi-mumbai-kolkata-11795922965315.html ;; livemint.com|https://www.livemint.com/money/personal-finance/gold-price-forecast-analyst-spots-a-major-bottom-after-104-day-cycle-sees-prices-hitting-10-000-by-2030-11795873403964.html
 
 - Outlook: Bearish
   2026-11-29 |
-  §VIEW§{"stance": "bearish", "text": "Gold's bounce is short-covering, not a trend change, with the Fed still hiking and real yields high. A break below $3,400 support looks more likely than a sustained recovery."}
+  §VIEW§{"stance": "bearish", "text": "The bounce is short-covering, not a trend change: the Fed is still hiking, real yields are high and the dollar is near multi-month highs. India's gold reserves fell $4.095 billion in a week, and HSBC sees $3,400 support at risk."}
 
 ============================================================
 
@@ -115,11 +119,15 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   29 Nov 2026 | https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece
   • The U.S. Trade Representative proposed tariffs of up to 25% on India under a Section 301 investigation into structural excess manufacturing capacity, with a concession if a trade deal is signed. ¶ • The report alleges India's Make in India programme and reliance on Chinese imports fuel excess capacity, as talks on a trade deal have dragged on for nearly two years.
 
-[[Company announcements]]
+- Changes in global garment sourcing trend to bring orders to Tiruppur
+  28 Nov 2026 | https://www.thehindu.com/news/cities/Coimbatore/changes-in-global-garment-sourcing-trend-to-bring-orders-to-tiruppur/article71755368.ece
+  • Orders worth over ₹200 crore moved out of Bangladesh in November after labour unrest, with a substantial part expected to reach India. ¶ • Tiruppur exporters say large factories are winning the business now, while SME units need at least 500 machines to qualify as new suppliers.
 
-- JLR announces 5th edition of Defender Journeys
-  29 Nov 2026 | https://www.thehindu.com/business/jlr-announces-5thedition-of-defender-journeys/article71755523.ece
-  • JLR will run the fifth Defender Journeys from March 2027 with 8 itineraries and 38 rotations across India, including Ladakh, Thar, Upper Mustang and Bhutan. ¶ • The programme has sold over 9,000 Defenders in India since its 2023 launch, and an expanded fleet will add rotations rather than larger convoys.
+- India poised to gain from global ship recycling surge amid maritime disruptions
+  28 Nov 2026 | https://www.thehindu.com/business/Industry/india-poised-to-gain-from-global-ship-recycling-surge-amid-maritime-disruptions/article71755358.ece
+  • UNCTAD's 2026 review records a nearly 95% decline in traffic through the Strait of Hormuz by early March, a route that normally carries 37% of global seaborne crude oil shipments. ¶ • India topped ship recycling in 2025 with a 35.4% share against Bangladesh's 32.3%, recycling about three million gross tonnes, though the European Parliament voted against approving two Alang yards.
+
+[[Corporate and board news]]
 
 - Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter
   29 Nov 2026 | https://www.thehindu.com/business/Industry/tata-sonsnov-30board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-lone-dissenter/article71755318.ece
@@ -133,33 +141,31 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   28 Nov 2026 | https://www.thehindu.com/news/cities/Coimbatore/technosport-to-expand-retail-footprint/article71754966.ece
   • Techno Sportswear opened its 100th exclusive branded outlet in Tiruppur and plans to reach 130 EBOs by the end of FY 2026-2027. ¶ • The company closed FY26 with ₹600 crore revenue and targets ₹1,000 crore revenue and 35 million apparel units this financial year.
 
-- Sun Siyam eyes India rebound, plans expansion beyond Maldives
-  28 Nov 2026 | https://www.thehindu.com/business/Industry/sun-siyam-eyes-india-rebound-plans-expansion-beyond-maldives/article71754583.ece
-  • Sun Siyam expects India to return as its third-largest source market after diplomatic tensions with New Delhi in 2024 pushed it to fourth, behind the UK, Russia and China. ¶ • The group, which runs five Maldives resorts and one in Sri Lanka, is considering expansion into India over the next three to five years.
-
-[[Manufacturing and exports]]
-
-- Changes in global garment sourcing trend to bring orders to Tiruppur
-  28 Nov 2026 | https://www.thehindu.com/news/cities/Coimbatore/changes-in-global-garment-sourcing-trend-to-bring-orders-to-tiruppur/article71755368.ece
-  • Orders worth over ₹200 crore moved out of Bangladesh in November after labour unrest, with a substantial part expected to reach India. ¶ • Tiruppur exporters say large factories are winning the business now, while SME units need at least 500 machines to qualify as new suppliers.
-
-- India poised to gain from global ship recycling surge amid maritime disruptions
-  28 Nov 2026 | https://www.thehindu.com/business/Industry/india-poised-to-gain-from-global-ship-recycling-surge-amid-maritime-disruptions/article71755358.ece
-  • UNCTAD's 2026 review records a nearly 95% decline in traffic through the Strait of Hormuz by early March, a route that normally carries 37% of global seaborne crude oil shipments. ¶ • India topped ship recycling in 2025 with a 35.4% share against Bangladesh's 32.3%, recycling about three million gross tonnes, though the European Parliament voted against approving two Alang yards.
-
-- Jute Commissioner caps raw jute stockholding, sets December 10 deadline to offload excess stocks
-  28 Nov 2026 | https://www.thehindu.com/business/jute-commissioner-caps-raw-jute-stockholding-sets-december-10-deadline-to-offload-excess-stocks/article71755019.ece
-  • The Jute Commissioner ordered entities holding raw jute above new ceilings to sell and physically deliver the excess by December 10. ¶ • Registered balers with on-site presses may hold 1,000 quintals, other stockists 100 quintals, unregistered stockists and balers five quintals, and mills 90 days' consumption.
-
-[[Technology and AI]]
+[[AI and cybercrime]]
 
 - Cybercrime takes a darker turn: Deepfakes, revenge and stalking fuel surge in online abuse
-  28 Nov 2026 | https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece
+  29 Nov 2026 | https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece
   • Delhi Police report at least double the cyberstalking and technology-driven revenge cases in the past year, while the National Cybercrime Reporting Portal logged a 118.4% rise in online crimes against women, from 22,188 in 2020 to 48,475 in 2024. ¶ • Meri Trustline helpline received 626 calls from August 2024 to July 2025, logged 253 instances of online harm and reported 1,137 harmful links, a 112% increase from 537, with 981 taken down.
 
 - India must build domestic AI infrastructure to manufacture tokens: Sarvam AI co-founder
   28 Nov 2026 | https://www.thehindu.com/business/Industry/india-must-build-domestic-ai-infrastructure-to-manufacture-tokens-sarvam-ai-co-founder/article71754741.ece
   • Sarvam AI co-founder Pratyush Kumar said India needs domestic token manufacturing and inference infrastructure to cut reliance on overseas AI providers. ¶ • He said a single frontier model costs about $200 million, and India should run the best available models, including open-weight ones, on its own infrastructure.
+
+[[Commodities and agriculture]]
+
+- Jute Commissioner caps raw jute stockholding, sets December 10 deadline to offload excess stocks
+  28 Nov 2026 | https://www.thehindu.com/business/jute-commissioner-caps-raw-jute-stockholding-sets-december-10-deadline-to-offload-excess-stocks/article71755019.ece
+  • The Jute Commissioner ordered entities holding raw jute above new ceilings to sell and physically deliver the excess by December 10. ¶ • Registered balers with on-site presses may hold 1,000 quintals, other stockists 100 quintals, unregistered stockists and balers five quintals, and mills 90 days' consumption.
+
+[[Travel and tourism]]
+
+- JLR announces 5th edition of Defender Journeys
+  29 Nov 2026 | https://www.thehindu.com/business/jlr-announces-5thedition-of-defender-journeys/article71755523.ece
+  • JLR will run the fifth Defender Journeys from March 2027 with 8 itineraries and 38 rotations across India, including Ladakh, Thar, Upper Mustang and Bhutan. ¶ • The programme has sold over 9,000 Defenders in India since its 2023 launch, and an expanded fleet will add rotations rather than larger convoys.
+
+- Sun Siyam eyes India rebound, plans expansion beyond Maldives
+  28 Nov 2026 | https://www.thehindu.com/business/Industry/sun-siyam-eyes-india-rebound-plans-expansion-beyond-maldives/article71754583.ece
+  • Sun Siyam expects India to return as its third-largest source market after diplomatic tensions with New Delhi in 2024 pushed it to fourth, behind the UK, Russia and China. ¶ • The group, which runs five Maldives resorts and one in Sri Lanka, is considering expansion into India over the next three to five years.
 
 ============================================================
 
@@ -242,7 +248,87 @@ SOURCE 3: The Hindu - International (headlines + summary)
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Snabbit, Swish and FirstClub spend big to build demand in their first full year
+27 Nov 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/quick-services-startups-burn-cash-gccs-step-up-ai-hiring/articleshow/136206795.cms
+
+• Snabbit spent ₹194.8 crore against revenue of ₹12.2 crore in the fiscal year ended March 31, 2026.
+
+• Swish reported expenses of ₹144.8 crore, compared with operating revenue of ₹47.6 crore.
+
+• FirstClub reported operating revenue of ₹64 crore and expenses of ₹169.4 crore.
+
+• Marketing and promotions were among the biggest costs for all three, with Snabbit spending ₹48.7 crore, or 25% of total expenses.
+
+### Nearly 65% of new GCC fresher jobs require AI skills
+27 Nov 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/quick-services-startups-burn-cash-gccs-step-up-ai-hiring/articleshow/136206795.cms
+
+• AI-related talent demand for freshers in global capability centres (GCCs) grew 45% in the ten months of 2026.
+
+• Nearly 65% of the new GCC positions require AI capabilities, according to Adecco India data shared with ET.
+
+• Overall fresher hiring at GCCs grew 20-25%, compared with 10-15% in IT services and a 5-10% decline in BPM.
+
+• Over the next six to 12 months, fresher hiring is expected to grow 10-15% in GCCs, against 5-10% in IT services and 0-5% in BPM.
+
+### Kaynes Semicon plans fourfold capacity expansion through Vishay joint venture
+27 Nov 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/quick-services-startups-burn-cash-gccs-step-up-ai-hiring/articleshow/136206795.cms
+
+• Kaynes Semicon plans about fourfold expansion in annual outsourced semiconductor assembly and test (OSAT) capacity to about 8-9 billion devices over the next five years.
+
+• The expansion will be through a joint venture with Pennsylvania-based Vishay Intertechnology and by seeking government fiscal support under the India Semiconductor Mission (ISM) 2.0.
+
+• Vishay will invest $56.4 million for a 49% stake in an existing Kaynes Technology unit, with Kaynes retaining 51%.
+
+• Kaynes Semicon has completed its first unit, while the second is nearly 90% complete, and the third unit will add 2.3 billion devices a year.
+
+### Tiger Global sells Groww stakes
+27 Nov 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/quick-services-startups-burn-cash-gccs-step-up-ai-hiring/articleshow/136206795.cms
+
+• US investment firm Tiger Global has sold a 2.72% stake in stockbroking platform Groww through open market transactions over the past six months.
+
+• Tiger Global joins other early investors such as Peak XV Partners, Ribbit Capital and Y Combinator in monetising their investments in the company following its stock market debut.
+
+### India must catch up in AI race
+27 Nov 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/quick-services-startups-burn-cash-gccs-step-up-ai-hiring/articleshow/136206795.cms
+
+• India cannot afford to stay on the sidelines of the artificial intelligence revolution even as it falls behind the US and China in developing frontier technologies, said Aakrit Vaish, founder of Activate.
+
+• Vaish believes the country will risk missing out on a significant economic and productivity opportunity if it does not work on AI.
+
+### Finnable raises Rs 405 crore
+27 Nov 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/quick-services-startups-burn-cash-gccs-step-up-ai-hiring/articleshow/136206795.cms
+
+• Digital lending firm Finnable has raised ₹405 crore in a fresh funding round from new investors.
+
+• The investors include Bharat Value Fund (part of Pantomath Group), Pratithi Investments (the investment firm of Infosys co-founder Kris Gopalakrishnan), and NKSquared (the investment arm of Zerodha co-founders Nithin and Nikhil Kamath).
+
+### Global pick: Nvidia halts chip shipments to south-east Asia
+FT | https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1
+
+[Could not read the article, possibly paywalled]
+
+### Global pick: AI is great, but it can't deliver a lamb, say students
+BBC | https://www.bbc.com/news/articles/cmwy9qw244r3o
+
+• Students voted to keep the historic name of the Magee campus, named after Martha Magee, who gave money in the mid-1800s to start a theological college in Derry.
+
+• Poultry farmers say they face constant anxiety over bird flu amid the latest housing order for bird keepers.
+
+• Five scientists from Harper Adams University are joining a European climate change study to learn lessons from farmers.
+
+• A Christmas tractor run organiser, Martin Brandreth, says his baby son's months in hospital after a cardiac arrest give the event personal meaning.
+
+### Global pick: How foreign AI romance apps are reshaping youth intimacy in Africa
+Rest of World | https://restofworld.org/2026/ai-companion-apps-africa-character-ai/
+
+• African youth, some under 10, are turning to foreign AI companion apps for intimacy as U.S. and Chinese firms chase emerging markets, experts told Rest of World.
+
+• More than 4 million South Africans and Nigerians downloaded AI companion apps last year, nearly 60% more than in 2024, per AppMagic.
+
+• Most African countries have no dedicated rules for AI companion apps, unlike China, which banned them for minors in July.
+
+• In Nigeria, school girls form attachments to Character.AI boyfriends, sometimes withdrawing from friends and family as chats turn sexual, Internet Safe Kids Africa said.
 
 ============================================================
 
