@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "starlink": {
   "name": "Starlink",
@@ -452,7 +452,7 @@
   "sector": "Crypto exchange",
   "description": "US cryptocurrency exchange acting as custodian for US government seized crypto assets.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "alamedaresearch": {
   "name": "Alameda Research",
@@ -837,7 +837,7 @@
   "sector": "E-commerce",
   "description": "Indian e-commerce marketplace; cofounder Vidit Aatrey spoke at the ET Startup Awards.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "pixxel": {
   "name": "Pixxel",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -2636,7 +2636,7 @@
   "sector": "Banking",
   "description": "Global bank; its Asia Pacific insurance arm holds 26% of Canara HSBC Life Insurance.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "ubs": {
   "name": "UBS",
@@ -3462,14 +3462,14 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "swiggy": {
   "name": "Swiggy",
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "cdot": {
   "name": "C-DoT",
@@ -4974,7 +4974,7 @@
   "sector": "Technology",
   "description": "Technology company hosting Think 2026 and partnering on quantum computing in Andhra Pradesh.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-11-30"
  },
  "andhrapradesh": {
   "name": "Andhra Pradesh",
@@ -14270,7 +14270,7 @@
   "sector": "Ride-hailing",
   "description": "Indian bike-taxi and ride-hailing platform whose annualised gross order value hit $4 billion.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-11-30"
  },
  "mobikwik": {
   "name": "MobiKwik",
@@ -16139,7 +16139,7 @@
   "sector": "Enterprise AI",
   "description": "Enterprise AI and analytics firm; appointed Vijay Raj to its advisory board.",
   "first_added": "2026-11-08",
-  "last_mentioned": "2026-11-09"
+  "last_mentioned": "2026-11-30"
  },
  "avendus": {
   "name": "Avendus",
@@ -19597,7 +19597,7 @@
   "sector": "Retail",
   "description": "Runs FirstCry, an online and offline retailer of mother, baby and kids products in India.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-11-30"
  },
  "signatureglobalindia": {
   "name": "Signatureglobal India",
@@ -25077,6 +25077,41 @@
   "name": "SP Group",
   "sector": "Holding company",
   "description": "Holds just over 18% of Tata Sons; asked for a Rs 25,000 crore buyback to cut debt secured against shares.",
+  "first_added": "2026-11-30",
+  "last_mentioned": "2026-11-30"
+ },
+ "nec": {
+  "name": "NEC",
+  "sector": "IT and telecom",
+  "description": "Japanese technology firm supplying 5G massive MIMO radios with Tejas Networks.",
+  "first_added": "2026-11-30",
+  "last_mentioned": "2026-11-30"
+ },
+ "tigeranalytics": {
+  "name": "Tiger Analytics",
+  "sector": "AI analytics",
+  "description": "AI and data analytics firm winning larger enterprise contracts as clients deploy AI.",
+  "first_added": "2026-11-30",
+  "last_mentioned": "2026-11-30"
+ },
+ "rocket": {
+  "name": "Rocket",
+  "sector": "AI",
+  "description": "Accel-backed AI app-building startup shutting down on December 31, 2026 amid governance concerns.",
+  "first_added": "2026-11-30",
+  "last_mentioned": "2026-11-30"
+ },
+ "sap": {
+  "name": "SAP",
+  "sector": "Enterprise software",
+  "description": "German enterprise software company; proposed global job cuts could hit about 1,000 India staff.",
+  "first_added": "2026-11-30",
+  "last_mentioned": "2026-11-30"
+ },
+ "sakanaai": {
+  "name": "Sakana AI",
+  "sector": "AI",
+  "description": "Japanese AI startup building its own foundation model Sawara, with defence research contracts.",
   "first_added": "2026-11-30",
   "last_mentioned": "2026-11-30"
  }
