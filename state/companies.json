@@ -207,7 +207,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm and early Flipkart investor that has exited with large returns.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-01"
  },
  "tigerglobal": {
   "name": "Tiger Global",
@@ -837,7 +837,7 @@
   "sector": "E-commerce",
   "description": "Indian e-commerce marketplace; cofounder Vidit Aatrey spoke at the ET Startup Awards.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-01"
  },
  "pixxel": {
   "name": "Pixxel",
@@ -1761,7 +1761,7 @@
   "sector": "AI",
   "description": "Indian AI startup that appointed former Google Cloud India MD Sashikumar Sreedharan as President.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-01"
  },
  "otpless": {
   "name": "OTPless",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-01"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -2510,7 +2510,7 @@
   "sector": "Fintech",
   "description": "Flipkart's lending and credit platform; former staff joined the ESOP petition.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-12"
+  "last_mentioned": "2026-12-01"
  },
  "anscommerce": {
   "name": "ANS Commerce",
@@ -5499,7 +5499,7 @@
   "sector": "Food regulator",
   "description": "India's food safety regulator that issued notices to Flipkart, BigBasket and Gemini Edibles.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-01"
  },
  "bigbasket": {
   "name": "BigBasket",
@@ -25078,7 +25078,7 @@
   "sector": "Holding company",
   "description": "Holds just over 18% of Tata Sons; asked for a Rs 25,000 crore buyback to cut debt secured against shares.",
   "first_added": "2026-11-30",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-01"
  },
  "nec": {
   "name": "NEC",
@@ -25399,6 +25399,83 @@
   "name": "Zydus",
   "sector": "Pharmaceuticals",
   "description": "Indian drugmaker producing generics, vaccines and specialty medicines.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "houseofabhinandanlodha": {
+  "name": "House of Abhinandan Lodha",
+  "sector": "Real estate",
+  "description": "Indian plotted-development firm; will invest Rs 2,000 crore to expand operations.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "gokwik": {
+  "name": "GoKwik",
+  "sector": "E-commerce",
+  "description": "E-commerce enablement platform; D2C brands on its network saw 58% GMV growth over Black Friday weekend.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "snapmint": {
+  "name": "Snapmint",
+  "sector": "Fintech",
+  "description": "Indian consumer lending platform; loan volumes rose 40-50% over the Black Friday weekend.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "snitch": {
+  "name": "Snitch",
+  "sector": "Fashion",
+  "description": "Indian D2C menswear brand; quick-commerce orders rose 240% over the previous weekend.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "kiwi": {
+  "name": "Kiwi",
+  "sector": "Fintech",
+  "description": "Indian UPI app; spent Rs 105 crore on advertising and promotions in 2025-26.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "amazonpayindia": {
+  "name": "Amazon Pay India",
+  "sector": "Fintech",
+  "description": "Amazon's Indian payments arm; promotional bill reached Rs 1,768 crore.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "ambak": {
+  "name": "Ambak",
+  "sector": "Fintech",
+  "description": "Home loan distribution startup; raised $15 million to expand into construction finance.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "ripikai": {
+  "name": "Ripik.ai",
+  "sector": "AI",
+  "description": "Physical AI startup; raised $14 million led by Gaja Capital for industrial vision technology.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "gajacapital": {
+  "name": "Gaja Capital",
+  "sector": "Private equity",
+  "description": "Indian private equity firm; led Ripik.ai's $14 million funding round.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "forceventures": {
+  "name": "Force Ventures",
+  "sector": "Venture capital",
+  "description": "Venture capital firm; existing investor in Ripik.ai's $14 million round.",
+  "first_added": "2026-12-01",
+  "last_mentioned": "2026-12-01"
+ },
+ "googlepay": {
+  "name": "Google Pay",
+  "sector": "Fintech",
+  "description": "Google's payments app; newer UPI apps are spending to attract its users.",
   "first_added": "2026-12-01",
   "last_mentioned": "2026-12-01"
  }
