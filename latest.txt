@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 21.09 | 1 Dec 2026 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,25,990 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,893.25 (+0.29%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹55,16,903 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $59,737 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹55,36,272 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $59,784 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -12,12 +12,12 @@ SOURCE 6: Watchlist (headlines + summary)
 [Jio Platforms]
 
 - ~
-  01 Dec 2026 | https://www.livemint.com/market/stock-market-news/jio-platforms-shares-jump-27-so-far-from-ipo-price-band-after-a-month-of-listing-buy-sell-or-hold-what-experts-say-11796100635556.html
-  • Jio Platforms shares rose over 27% from the IPO price of ₹1,119, trading at an intraday high of ₹1,429.70 after one month of listing. ¶ • Q2 FY27 gross revenue rose 11.3% YoY to ₹47,485 crore, PAT rose 14% to ₹8,389 crore, and EBITDA margin expanded 250 bps to 54.1%. ¶ • The customer base grew 7.1% YoY to 542.4 million with 9.1 million additions in the quarter, and ARPU improved to ₹218.8 from ₹211.4 a year ago. ¶ • Fixed broadband subscribers reached 30 million, including 15.1 million AirFiber users, and AirFiber contributed over 75% of incremental fixed broadband additions in the last 12 months. ¶ • Jio plans to introduce 6G through a software upgrade, but NGMN said on December 1 it lacks enough information to conclude on hardware impact or total cost. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/jio-platforms-shares-jump-27-so-far-from-ipo-price-band-after-a-month-of-listing-buy-sell-or-hold-what-experts-say-11796100635556.html ;; telecomtalk.info|https://telecomtalk.info/reliancejio-upgrade-6g-software-5g-radios-switch/1014602/
+  01 Dec 2026 | https://upstox.com/stocks/jio-platforms-share-price/
+  • Jio Platforms reported revenue of ₹41,453 crore in the September 2026 quarter, up 3.12% from ₹40,198 crore in the June quarter. ¶ • Operating profit rose 7.98% quarter-on-quarter to ₹11,259 crore in the September quarter, from ₹10,427 crore in the June quarter. ¶ • Net profit increased 8.02% quarter-on-quarter to ₹8,387 crore in the September quarter, from ₹7,764 crore in the June quarter. ¶ • For FY26, revenue rose 15.79% to ₹1,49,759 crore and net profit rose 15.06% to ₹30,053 crore, both year-on-year. ¶ • The stock closed at ₹1,403.10 on 1 December 2026, down 0.28% for the day, and has declined 1.02% over the past year. ¶ ↗ upstox.com|https://upstox.com/stocks/jio-platforms-share-price/
 
-- Outlook: Bullish
+- Outlook: Neutral
   2026-12-02 |
-  §VIEW§{"stance": "bullish", "text": "Q2 FY27 showed double-digit revenue and profit growth, expanding margins, and rising ARPU and broadband subscribers. The 6G software upgrade plan remains uncertain on hardware and cost, but operations are strong."}
+  §VIEW§{"stance": "neutral", "text": "Quarterly and annual profit growth are solid, but the stock trades near its 52-week low and has fallen 1.02% over a year. The split between improving earnings and weak price momentum keeps the near-term view neutral."}
 
 [Reliance Intelligence]
 
@@ -26,13 +26,12 @@ SOURCE 6: Watchlist (headlines + summary)
 
 [Reliance]
 
-- ~
+- Reliance Industries receives ₹1.40 crore GST penalty in Jamnagar
   01 Dec 2026 | https://scanx.trade/stock-market-news/companies/reliance-industries-receives-1-40-crore-gst-penalty-jamnagar/57668286
-  • Reliance Industrial Infrastructure notified exchanges that its registrar KFin Technologies will move its corporate office from Hyderabad's Financial District to Kokapet on December 1, 2026. ¶ • Reliance Industries received a ₹1.40 crore GST penalty in Jamnagar, according to the headline. ¶ • Jio Platforms, Jio Financial Services, Den Networks and Lotus Chocolate also notified the same KFin registrar address change. ¶ • KFin's contact details for investors remain unchanged despite the office relocation. ¶ • Filings for the KFin change were signed by company secretaries of Reliance Industrial Infrastructure, Jio Financial Services, Den Networks and Lotus Chocolate on November 30, 2026. ¶ ↗ scanx.trade|https://scanx.trade/stock-market-news/companies/reliance-industries-receives-1-40-crore-gst-penalty-jamnagar/57668286
+  Reliance Industrial Infrastructure Limited has joined Lotus Chocolate Company Limited, Den Networks, Jio Platforms, and Jio Financial Services in notifying stock exchanges that their Registrar and Transfer Agent (RTA), KFin Technologies…
 
-- Outlook: Neutral
-  2026-12-02 |
-  §VIEW§{"stance": "neutral", "text": "The Rs 1.40 crore GST penalty is small and administrative, and the KFin office move is routine. Neither changes earnings or strategy, so the flow is neutral."}
+- Gayatri Yadav, Rohit Bansal to take Reliance's campaign and reputation lessons to development communicators today
+  01 Dec 2026 | https://bestmediainfo.com/mediainfo/mediainfo-marketing/gayatri-yadav-rohit-bansal-reliance-amplifying-impact-conference-12855173
 
 [Flipkart]
 
@@ -58,29 +57,21 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   01 Dec 2026 | https://www.business-standard.com/markets/news/hindustan-aeronautics-share-price-surges-10-in-2-days-hits-over-2-year-high-126120100318_1.html
-  • GE Aerospace will deliver five more F404-IN20 engines by December 31, 2026, taking its 2026 total to 20, supporting HAL's Tejas Mk-1A production. ¶ • HAL shares hit an over two-year high of ₹5,423.10, up 10% in two trading days and 56% from the 52-week low of ₹3,479.20. ¶ • The IAF will accept a squadron of delayed Tejas Mk-1A fighters by March 31, 2027, with HAL committing to 16-18 aircraft by then. ¶ • Defence Acquisition Council approvals worth ₹3.2 trillion since September 2026 include helicopter proposals where HAL is a key potential beneficiary. ¶ • HAL CMD Kota Ravi received additional charge of Director (Engineering, R&D) for three months from December 1, 2026. ¶ ↗ business-standard.com|https://www.business-standard.com/markets/news/hindustan-aeronautics-share-price-surges-10-in-2-days-hits-over-2-year-high-126120100318_1.html ;; psuwatch.com|https://psuwatch.com/psu-appointments/hal-cmd-kota-ravi-given-additional-charge-of-director-engineering-rd ;; ssbcrack.com|https://www.ssbcrack.com/2026/12/ge-aerospace-to-deliver-five-more-f404-engines-for-tejas-lca-mk-1a-by-december-31.html ;; scanx.trade|https://scanx.trade/stock-market-news/companies/hal-cmd-kota-ravi-takes-additional-charge-er-d-director/57658119
+  • HAL shares hit a 52-week high of ₹5,423.10, up 3% intraday, extending a two-day gain of 10% on expectations of a healthy business outlook. ¶ • GE Aerospace will deliver five more F404-IN20 engines for Tejas Mk-1A by December 31, 2026, taking total 2026 deliveries to 20. ¶ • The IAF is prepared to accept a squadron's worth of delayed Tejas Mk-1A fighters by March 31, 2027, with HAL committed to delivering 16-18 aircraft by then. ¶ • Defence Acquisition Council approvals worth ₹3.2 trillion since September 2026 include ₹1.1 trillion in September and ₹2.1 trillion in October, with 98% and 82% earmarked for domestic industry. ¶ • HAL CMD Kota Ravi received additional charge of Director (Engineering, R&D) for three months from December 1, 2026, ensuring continuity during the vacancy. ¶ ↗ business-standard.com|https://www.business-standard.com/markets/news/hindustan-aeronautics-share-price-surges-10-in-2-days-hits-over-2-year-high-126120100318_1.html ;; psuwatch.com|https://psuwatch.com/psu-appointments/hal-cmd-kota-ravi-given-additional-charge-of-director-engineering-rd ;; scanx.trade|https://scanx.trade/stock-market-news/companies/hal-cmd-kota-ravi-takes-additional-charge-er-d-director/57658119 ;; marketsmojo.com|https://www.marketsmojo.com/news/stocks-in-action/hindustan-aeronautics-ltd-hits-intraday-high-with-301-surge-on-1-dec-2026-4280431
 
 - Outlook: Bullish
   2026-12-02 |
-  §VIEW§{"stance": "bullish", "text": "Engine deliveries and IAF's March 2027 acceptance plan ease Tejas execution risk, while Rs 3.2 trillion of DAC approvals point to order flow. Software clearance and firm order conversion remain the watch items."}
+  §VIEW§{"stance": "bullish", "text": "Engine deliveries and IAF's willingness to accept delayed Tejas Mk-1A fighters ease production bottlenecks, while large DAC approvals signal order visibility. The stock's record high reflects this improving outlook."}
 
 [Tejas Networks]
 
-- Tata Sons Channels Rs 30,000 Cr Into Strategic Group Businesses
+- ~
   01 Dec 2026 | https://www.tradingview.com/news/moodys:c8d3f6a5cef69:0-tata-sons-channels-rs-30-000-cr-into-strategic-group-businesses/
-  Tata Sons’ latest capital allocation includes around Rs 11,000 crore for Air India, while Agratas and Tejas Networks are also set to receive funding to support expansion
+  • Tata Sons approved ₹1,800 crore for Tejas Networks, part of a ₹29,000 crore group capital infusion, with funds due by March 2027. ¶ • Tejas Networks shares surged 17% intraday to ₹468.95 on the NSE, against a previous close of ₹400.80. ¶ • The capital infusion was approved at a Tata Sons board meeting on Monday, alongside allocations for Air India, Agratas and Tata AIG. ¶ • Tejas Networks is expanding its telecom equipment portfolio, including 4G and 5G wireless solutions and optical networking products. ¶ • The board also set in motion a Tata Sons IPO, with Noel Tata dissenting and Chandrasekaran using his casting vote. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:c8d3f6a5cef69:0-tata-sons-channels-rs-30-000-cr-into-strategic-group-businesses/ ;; livemint.com|https://www.livemint.com/companies/news/inside-tata-sons-29-000-cr-capital-infusion-plan-air-india-to-get-23-000-cr-agratas-and-tejas-networks-also-in-line-11796122001906.html ;; tradingview.com|https://www.tradingview.com/news/moneycontrol:592f0c241094b:0-tejas-networks-shares-surge-17-as-tata-sons-plans-fresh-capital-infusion/ ;; m.rediff.com|https://m.rediff.com/amp/business/report/tata-sons-capital-infusion-rs-29000-crore-boost-for-air-india-agratas-tejas-networks/20261201.htm
 
-- Inside Tata Sons’ ₹29,000 cr capital infusion plan: Air India to get ₹23,000 cr, Agratas and Tejas Networks also in line
-  01 Dec 2026 | https://www.livemint.com/companies/news/inside-tata-sons-29-000-cr-capital-infusion-plan-air-india-to-get-23-000-cr-agratas-and-tejas-networks-also-in-line-11796122001906.html
-  Tata Sons has approved a capital infusion of more than ₹ 29,000 crore across its group companies, with loss-making Air India set to receive the largest share of ₹ 23,000 crore, according to a PTI report citing people familiar with the…
-
-- Tejas Networks shares surge 17% as Tata Sons plans fresh capital infusion
-  01 Dec 2026 | https://www.tradingview.com/news/moneycontrol:592f0c241094b:0-tejas-networks-shares-surge-17-as-tata-sons-plans-fresh-capital-infusion/
-  Shares of Tejas Networks Limited, a part of the Tata Group, gained over 17 percent intraday on Tuesday, December 1, amid investor optimism over a potential fresh equity infusion by Tata Sons into the telecom equipment manufacturer.
-
-- Tata Group stocks rise up to 12 pc after Tata Sons board sets IPO plan in motion
-  01 Dec 2026 | https://bfsi.economictimes.indiatimes.com/articles/tata-group-stocks-rise-up-to-12-pc-after-tata-sons-board-sets-ipo-plan-in-motion/136331494
-  New Delhi, Tata Group stocks Tejas Networks , Tata Investment Corporation and Tata Chemicals rallied sharply on Tuesday, after the Tata Sons board set in motion a plan to list the holding company of the country's largest corporate house,…
+- Outlook: Bullish
+  2026-12-02 |
+  §VIEW§{"stance": "bullish", "text": "The Rs 1,800 crore infusion, due by March 2027, funds Tejas Networks' 4G, 5G and optical expansion without near-term dilution concerns. The 17% share jump shows the market reads it as a vote of confidence."}
 
 [Dmart]
 
@@ -88,33 +79,29 @@ SOURCE 6: Watchlist (headlines + summary)
 
 [Infoedge/Naukri]
 
-- ~
-  01 Dec 2026 | https://www.livemint.com/newsletters/company-outsider/succession-planning-in-india-info-edge-infosys-11795949198678.html
-  • Founder Sanjeev Bikhchandani took back executive control of Info Edge after more than a decade, following CEO Hitesh Oberoi's decision to step down. ¶ • White-collar hiring grew 2% in October-November 2026 versus the same two months last year, per the Naukri Jobspeak Index. ¶ • Recruitment recorded the highest sector growth at 53%, while consumer durables rose 31% and auto and auto parts rose 16%. ¶ • Education, teaching and training saw the steepest decline at 27%, with legal down 25% and IT software and software services down 5%. ¶ • Bengaluru hiring rose 2% and Hyderabad 6%, while Delhi-NCR and Mumbai each fell 3% and Pune slipped 1%. ¶ ↗ livemint.com|https://www.livemint.com/newsletters/company-outsider/succession-planning-in-india-info-edge-infosys-11795949198678.html ;; businessupturn.com|https://businessupturn.com/business/info-edge-india-releases-naukri-jobspeak-index-report-for-november-2026/ ;; cnbctv18.com|https://www.cnbctv18.com/education/india-hiring-october-november-2026-naukri-sector-wise-trends-20045713.htm
-
-- Outlook: Neutral
-  2026-12-02 |
-  §VIEW§{"stance": "neutral", "text": "Hiring grew just 2% in October-November 2026, with IT software down 5%, capping the core portal's upside. The founder's return adds leadership uncertainty, so the news flow splits."}
+- Info Edge publishes Naukri Jobspeak Index report for November 2026
+  01 Dec 2026 | https://scanx.trade/stock-market-news/companies/info-edge-publishes-naukri-jobspeak-index-report-november-2026/57667784
+  Info Edge (India) Ltd will host a Non-Deal Roadshow (NDR) in Singapore from December 1 to December 3, 2026. The company plans to engage with institutional investors through both one-on-one meetings and group sessions during this period.
 
 [Bitcoin]
 
 - ~
-  02 Dec 2026 | https://finance.yahoo.com/markets/crypto/articles/invested-1-000-bitcoin-gold-000000258.html
-  • Bitcoin traded near $61,216 on Tuesday, down about 28% from $84,958 on April 2, 2025, while gold rose about 16% over the same period. ¶ • November was Bitcoin's worst month since June 2022, with a 24% drop, and investors pulled over $5 billion from BlackRock's iShares Bitcoin Trust. ¶ • Bitcoin's bear market has lasted over 400 days, the longest ever, but the deepest decline was just over 50% on Nov. 21, shallower than past 75% drawdowns. ¶ • Coinbase said Anthropic's quantum research poses no practical threat to Bitcoin or Ethereum, and crypto stocks like Coinbase, Strategy and Robinhood rose more than 5% on Tuesday. ¶ • Hut 8 will pay $460.7 million to take over American Bitcoin's mining sites and signed a $7.2 billion AI data center lease, as American Bitcoin's mining costs rose to $42,100 per Bitcoin. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/invested-1-000-bitcoin-gold-000000258.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/coinbase-says-anthropics-quantum-research-232400292.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html ;; investors.com|https://www.investors.com/news/hut-8-ai-data-center-lease-american-bitcoin-deal-miner-ai-stocks-hut/
+  01 Dec 2026 | https://www.investors.com/news/robinhood-markets-coinbase-bitcoin-price-anthropic-cryptography/
+  • Bitcoin traded at $61,216.47 on Tuesday morning, down about 28% from $84,957.70 on April 2, 2025, while gold rose about 16% over the same period. ¶ • Anthropic said its new algorithm solves math problems behind post-quantum standards ML-KEM and ML-DSA faster, but the results have no practical consequences for today's security systems. ¶ • Crypto stocks including Coinbase, Strategy and the iShares Bitcoin Trust ETF lagged as bitcoin dodged speculation that Anthropic cracked a key cryptography standard. ¶ • Hut 8 agreed to pay $460.7 million to take over American Bitcoin's mining sites in Texas and Alberta, with $25 million due by Jan. 15, 2027 and $410.7 million over three years. ¶ • American Bitcoin's third-quarter mining costs rose to $42,100 per Bitcoin from $36,500, while production slipped to 891 BTC from 932 BTC quarter-over-quarter. ¶ ↗ investors.com|https://www.investors.com/news/robinhood-markets-coinbase-bitcoin-price-anthropic-cryptography/ ;; finance.yahoo.com|https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/invested-1-000-bitcoin-gold-000000258.html ;; investors.com|https://www.investors.com/news/hut-8-ai-data-center-lease-american-bitcoin-deal-miner-ai-stocks-hut/
 
 - Outlook: Bearish
   2026-12-02 |
-  §VIEW§{"stance": "bearish", "text": "Bitcoin is down 28% since April 2025, November saw a 24% drop and $5 billion left BlackRock's ETF. The longest bear market persists, with analysts eyeing $50,000, though quantum fears eased."}
+  §VIEW§{"stance": "bearish", "text": "Bitcoin is down about 28% since April 2025 and fell 24% in November alone, its sharpest monthly drop since June 2022. Quantum research and miner cost pressures add to the weak flow."}
 
 [Gold]
 
 - ~
-  01 Dec 2026 | https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes
-  • October US job openings rose to 7.74 million, beating the 7.44 million forecast, giving the Fed room to hike rates and pressuring gold near $3,600 an ounce. ¶ • ISM Manufacturing PMI dipped to 55.4 in November from 55.5 in October, above the 55 forecast, and gold slid to $3,619.36 an ounce, down 0.19%. ¶ • Strategist Chris Vermeulen expects gold to rebound to $4,000 before falling to $3,150, holding his portfolio in US dollars after selling above $5,000. ¶ • China's central bank bought 26 tonnes of gold in October, its biggest monthly purchase in three years and a 24th straight month of additions. ¶ • Gold traded at $3,643 an ounce at 9 a.m. ET, up $20 from yesterday but $606 lower than a year ago, with the dollar up 2.4% in November. ¶ ↗ kitco.com|https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes ;; fortune.com|https://fortune.com/article/current-price-of-gold-12-01-2026/ ;; livemint.com|https://www.livemint.com/money/personal-finance/gold-price-forecast-why-this-strategist-sold-gold-above-5-000-and-expects-prices-to-fall-to-3-150-after-a-rebound-11796122552670.html ;; kitco.com|https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices
+  01 Dec 2026 | https://fortune.com/article/current-price-of-gold-12-01-2026/
+  • UBS cut its 2026 year-end gold forecast to $4,250 per ounce from $4,500, citing higher real rates and weak investment demand. ¶ • October U.S. job openings rose to 7.74 million from 7.54 million in September, beating the 7.44 million forecast and supporting Fed rate hikes. ¶ • Gold traded near $3,626 an ounce, roughly flat on the day, after briefly dipping below $3,600. ¶ • Central banks bought an estimated net 321 tonnes of gold in the third quarter, taking purchases through September to 675 tonnes, 6% above a year earlier. ¶ • Strategist Chris Vermeulen expects gold to rebound to $4,000 an ounce before falling to $3,150, calling the recovery a bear-market rally. ¶ ↗ kitco.com|https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz ;; kitco.com|https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes ;; fortune.com|https://fortune.com/article/current-price-of-gold-12-01-2026/ ;; mining.com|https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/
 
 - Outlook: Bearish
   2026-12-02 |
-  §VIEW§{"stance": "bearish", "text": "Strong US jobs and factory data keep the Fed on a hiking path, lifting the dollar and bond yields against gold. Central bank buying and dip-buying cushion the fall but do not reverse it."}
+  §VIEW§{"stance": "bearish", "text": "Strong U.S. jobs data keeps the Fed on a hiking path, lifting the dollar and bond yields, which pressures gold. UBS cut its year-end target and futures positioning sits near 2026 lows, though central bank buying offers support."}
 
 ============================================================
 
@@ -224,21 +211,11 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   01 Dec 2026 | https://www.thehindu.com/business/tata-steel-scraps-28000-crore-business-transfer-scales-back-apl-apollo-deal/article71765935.ece
   • Tata Steel scrapped its ₹28,000-crore transfer of tubes and colour-coated steel businesses to APL Apollo Tubes after shareholder backlash over the debt APL Apollo would assume. ¶ • Tata Steel will keep its 9.91% APL Apollo stake and cut its second promoter stake tranche to 6.57%, while its open offer for 26% at ₹2,301.40 a share stays unchanged.
 
-[[Commodity and energy demand]]
+[[Buffett and markets]]
 
-- Diesel consumption falls 3.2% in November; petrol demand rises 9.7%
-  01 Dec 2026 | https://www.thehindu.com/business/Economy/diesel-consumption-falls-32-in-november-petrol-demand-rises-97/article71766348.ece
-  • India's diesel consumption fell 3.21% year-on-year to about 8.3 million metric tonnes in November, which ICRA attributed to a higher base from last year's state elections and weak industrial demand. ¶ • Petrol demand rose 9.7% to roughly 3.86 MMT, while LPG fell 13.2% to 2.47 MMT and aviation turbine fuel dropped 2.24% to 0.77 MMT.
-
-- NMDC’s iron ore output rose 20% in Nov., sales 8%
-  01 Dec 2026 | https://www.thehindu.com/business/Industry/nmdcs-iron-ore-output-rose-20-in-oct-sales-8/article71766146.ece
-  • NMDC's November iron ore production rose nearly 20% year-on-year to 6.01 million tonne, while sales increased more than 8% to 4.52 MT. ¶ • For the eight months ended November, production was 21.75% higher at 38.33 MT, but sales slipped to 30.18 MT from 30.29 MT.
-
-- Coal India’s power-sector supplies surge 12% in November amid elevated festive demand
-  01 Dec 2026 | https://www.thehindu.com/business/Economy/coal-indias-power-sector-supplies-surge-12-in-november-amid-elevated-festive-demand/article71766008.ece
-  • Coal India raised coal supplies to the power sector 12% year-on-year to 55.8 million tonnes in November as power consumption rose 11% to 136.54 billion units. ¶ • Production grew 5% to 71.2 MT and overall supplies rose 9% to 69.2 MT, with the company expecting further momentum in its December-March peak season.
-
-[[Markets and economy]]
+- Warren Buffett, investing titan who appealed to the masses, dies at 96
+  02 Dec 2026 | https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece
+  • Buffett died Tuesday at 96, after retiring as Berkshire Hathaway CEO at the end of 2025 and as chairman in September 2026. ¶ • He built Berkshire into a $1 trillion conglomerate owning nearly 200 businesses and donated over $76 billion of stock to charity.
 
 - Rupee settles unchanged at 92.40 against U.S. dollar
   01 Dec 2026 | https://www.thehindu.com/business/Industry/rupee-settles-unchanged-at-9240-against-us-dollar/article71764969.ece
@@ -248,21 +225,31 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   01 Dec 2026 | https://www.thehindu.com/business/markets/stock-markets-decline-amid-profit-taking-after-november-rally-sensex-falls-538-points/article71764942.ece
   • The Sensex fell 537.94 points, or 0.63%, to 84,483.08 and the Nifty dropped 257.30 points, or 0.98%, to 25,893.25 on Tuesday. ¶ • The decline followed November gains of 14.18% for the Sensex and 13.43% for the Nifty, their strongest monthly show since 2020.
 
-- Centre’s GST collections jump 27% to ₹2.16 lakh crore in November, reflecting festive season activity
-  01 Dec 2026 | https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece
-  • Gross GST collections rose 27.2% year-on-year to about ₹2.16 lakh crore in November 2026, with import revenue up 40.7% and domestic up 22.2%. ¶ • Refunds jumped over three-fold, so net GST collections grew 16.8% to ₹1.78 lakh crore and net domestic revenue growth slipped to 8.2%.
-
-[[Fuel prices]]
+[[Fuel prices and demand]]
 
 - Commercial LPG prices hiked ₹20 per cylinder, ATF slashed ₹23.58 per litre
   01 Dec 2026 | https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece
   • State-owned oil marketing companies raised commercial LPG by about ₹20 per cylinder, the fourth hike since August, and the 5-kg free trade cylinder by ₹5. ¶ • ATF for domestic airlines fell about ₹23.58 per litre to ₹115.01, the first cut after four months of hikes, while domestic LPG prices stayed unchanged.
 
-- Auto industry posts modest 5% growth as GST-led surge fades
-  01 Dec 2026 | https://www.thehindu.com/business/Industry/auto-industry-posts-modest-5-growth-as-gst-led-surge-fades/article71765947.ece
-  • India's passenger vehicle wholesales rose about 5-5.5% in November 2026 to an estimated 4.40-4.45 lakh units, as last year's GST 2.0 demand surge created a high base. ¶ • Maruti Suzuki led with domestic wholesales up 10.61% to 1,89,223 units, while Tata Motors crossed 4 lakh cumulative EV sales and Hyundai's exports rose 13.3% to 18,700 units.
+- Diesel consumption falls 3.2% in November; petrol demand rises 9.7%
+  01 Dec 2026 | https://www.thehindu.com/business/Economy/diesel-consumption-falls-32-in-november-petrol-demand-rises-97/article71766348.ece
+  • India's diesel consumption fell 3.21% year-on-year to about 8.3 million metric tonnes in November, which ICRA attributed to a higher base from last year's state elections and weak industrial demand. ¶ • Petrol demand rose 9.7% to roughly 3.86 MMT, while LPG fell 13.2% to 2.47 MMT and aviation turbine fuel dropped 2.24% to 0.77 MMT.
 
-[[Regulation and policy]]
+[[Energy and commodities output]]
+
+- NMDC’s iron ore output rose 20% in Nov., sales 8%
+  01 Dec 2026 | https://www.thehindu.com/business/Industry/nmdcs-iron-ore-output-rose-20-in-oct-sales-8/article71766146.ece
+  • NMDC's November iron ore production rose nearly 20% year-on-year to 6.01 million tonne, while sales increased more than 8% to 4.52 MT. ¶ • For the eight months ended November, production was 21.75% higher at 38.33 MT, but sales slipped to 30.18 MT from 30.29 MT.
+
+- Coal India’s power-sector supplies surge 12% in November amid elevated festive demand
+  01 Dec 2026 | https://www.thehindu.com/business/Economy/coal-indias-power-sector-supplies-surge-12-in-november-amid-elevated-festive-demand/article71766008.ece
+  • Coal India raised coal supplies to the power sector 12% year-on-year to 55.8 million tonnes in November as power consumption rose 11% to 136.54 billion units. ¶ • Production grew 5% to 71.2 MT and overall supplies rose 9% to 69.2 MT, with the company expecting further momentum in its December-March peak season.
+
+- Energy-efficient buildings can cut power bills by 40%: Saint-Gobain India CEO
+  01 Dec 2026 | https://www.thehindu.com/business/Industry/energy-efficient-buildings-can-cut-power-bills-by-40-saint-gobain-india-ceo/article71765918.ece
+  • Saint-Gobain India CEO Sreedhar N said better insulation and energy-efficient construction can cut building electricity bills by up to 40%. ¶ • Saint-Gobain has committed over ₹11,000 crore in India over five years, and operates 82 plants plus an IIT Madras Research Park centre with about 300 scientists.
+
+[[Regulation and listings]]
 
 - SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3
   01 Dec 2026 | https://www.thehindu.com/business/sebi-eyes-faster-reit-invit-listings-to-accelerate-asset-monetisation-reduce-listing-timeline-to-t3/article71765535.ece
@@ -276,19 +263,21 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   01 Dec 2026 | https://www.thehindu.com/business/united-forum-calls-for-strikeon-3-decemberagainst-idbi-bank-privatisation/article71764376.ece
   • The United Forum of IDBI Officers and Employees has called a one-day nationwide strike on December 3, 2026, with over 15,000 IDBI employees and officers set to join. ¶ • The strike opposes the government's October 14 decision to sell a controlling stake in IDBI Bank to a Fairfax group company, and the Forum wants the sale suspended pending a Joint Parliamentary Committee inquiry.
 
-[[Other]]
+[[Auto and pharma]]
 
-- Warren Buffett dies at 96, tributes pour in for the investor and philanthropist
-  02 Dec 2026 | https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece
-  • Buffett died Tuesday at 96, after retiring as Berkshire CEO at the end of 2025 and as chairman in September 2026. ¶ • He gave over $76 billion of Berkshire stock to four family charities and the Gates Foundation, and built Berkshire into a conglomerate worth more than $1 trillion.
+- Auto industry posts modest 5% growth as GST-led surge fades
+  01 Dec 2026 | https://www.thehindu.com/business/Industry/auto-industry-posts-modest-5-growth-as-gst-led-surge-fades/article71765947.ece
+  • India's passenger vehicle wholesales rose about 5-5.5% in November 2026 to an estimated 4.40-4.45 lakh units, as last year's GST 2.0 demand surge created a high base. ¶ • Maruti Suzuki led with domestic wholesales up 10.61% to 1,89,223 units, while Tata Motors crossed 4 lakh cumulative EV sales and Hyundai's exports rose 13.3% to 18,700 units.
 
 - Dr. Reddy’s resumes commercial supplies of semaglutide
   01 Dec 2026 | https://www.thehindu.com/business/Industry/dr-reddys-resumes-commercial-supplies-of-semaglutide/article71766173.ece
   • Dr. Reddy's Laboratories resumed commercial supplies of generic semaglutide after resolving an issue with the active pharmaceutical ingredient that had halted supplies for nearly five months. ¶ • The company said the product is expected to be available across markets in due course, after executives had projected fresh despatches for late October or early November.
 
-- Energy-efficient buildings can cut power bills by 40%: Saint-Gobain India CEO
-  01 Dec 2026 | https://www.thehindu.com/business/Industry/energy-efficient-buildings-can-cut-power-bills-by-40-saint-gobain-india-ceo/article71765918.ece
-  • Saint-Gobain India CEO Sreedhar N said better insulation and energy-efficient construction can cut building electricity bills by up to 40%. ¶ • Saint-Gobain has committed over ₹11,000 crore in India over five years, and operates 82 plants plus an IIT Madras Research Park centre with about 300 scientists.
+[[Other]]
+
+- The MBA is not dying. But who stands to gain from its obituary?
+  01 Dec 2026 | https://www.thehindu.com/education/the-mba-is-not-dying-but-who-stands-to-gain-from-its-obituary/article71764303.ece
+  • A New York Times essay by Chris Marquis in October 2026 calling to shut business schools sparked debate, though he clarified the next day he meant reinvention, not abolition. ¶ • Critics cite rising MBA tuition outpacing starting salary gains, but the article argues the need to organise human effort endures beyond any salary premium.
 
 - Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls
   01 Dec 2026 | https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece
@@ -298,25 +287,37 @@ SOURCE 5: The Hindu - Business (headlines + summary)
 
 SOURCE 3: The Hindu - International (headlines + summary)
 
-[[Warren Buffett death]]
-
-- Warren Buffett dies at 96, tributes pour in for the investor and philanthropist
-  02 Dec 2026 | https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece
-  • Buffett died Tuesday at 96, after retiring as Berkshire CEO at the end of 2025 and as chairman in September 2026. ¶ • He gave over $76 billion of Berkshire stock to four family charities and the Gates Foundation, and built Berkshire into a conglomerate worth more than $1 trillion.
-
-[[Russia Ukraine war]]
+[[Ukraine war]]
 
 - U.K. Ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones, missiles
   02 Dec 2026 | https://www.thehindu.com/news/international/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-missiles/article71767462.ece
   • Russian drone and missile strikes on Kyiv and other Ukrainian cities on December 1, 2026 killed six people and wounded 54, damaging the U.K. Ambassador's residence. ¶ • The U.K. summoned Russia's charge d'affaires over the drone fragments, while a U.S. official said about $10 billion in American weaponry has been sold to European allies for transfer to Ukraine since last year.
 
-[[Brazil fiscal policy]]
+[[West Asia conflict]]
+
+- Lebanon government hardens stance on Hezbollah despite street protests
+  02 Dec 2026 | https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece
+  • Lebanon's cabinet referred the October seizure of half a tonne of Hezbollah explosives to the judicial council, the country's highest exceptional criminal court, whose rulings are final. ¶ • A soldier was killed by a car during Hezbollah protests that blocked roads around Beirut, and two Hezbollah-affiliated ministers walked out of the cabinet session.
+
+[[US politics]]
+
+- Nvidia CEO Jensen Huang grilled by Congress over affair with suspected Chinese spy
+  02 Dec 2026 | https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece
+  • Huang testified for about 12 hours behind closed doors on December 1, 2026, denying he gave sensitive information to Alice Huang or knew she was a Chinese intelligence asset. ¶ • Republican chairs Brian Mast and John Moolenaar accused Huang of "willful blindness" on national security, while Senator Tim Scott threatened a subpoena after Commerce Secretary Howard Lutnick backed out of testifying.
+
+[[Company results]]
+
+- Warren Buffett, investing titan who appealed to the masses, dies at 96
+  02 Dec 2026 | https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece
+  • Buffett died Tuesday at 96, after retiring as Berkshire Hathaway CEO at the end of 2025 and as chairman in September 2026. ¶ • He built Berkshire into a $1 trillion conglomerate owning nearly 200 businesses and donated over $76 billion of stock to charity.
+
+[[Brazil politics]]
 
 - Lula picks banker Trabuco to balance fiscal discipline with social spending
   02 Dec 2026 | https://www.thehindu.com/news/international/lula-picks-banker-trabuco-to-balance-fiscal-discipline-with-social-spending/article71764712.ece
   • Lula named Bradesco chairman Luiz Carlos Trabuco, 75, as Finance Minister on November 26, weeks before his fourth term begins. ¶ • The real has since become the world's best-performing currency and the benchmark stock index has risen 6%, after the real lost about 19% against the dollar following Lula's win.
 
-[[Canada cyber breach]]
+[[Cybersecurity breaches]]
 
 - Hackers breached some Canadian government data: PM Carney
   02 Dec 2026 | https://www.thehindu.com/news/international/hackers-breached-some-canadian-government-data-pm-carney/article71767572.ece
@@ -325,7 +326,89 @@ SOURCE 3: The Hindu - International (headlines + summary)
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Deloitte in talks to acquihire Rocket
+02 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deloittes-acquiring-rocket-it-firms-pivot-to-new-geographies/articleshow/136353956.cms
+
+• Deloitte is in talks to acquihire around 50 employees of Accel and Salesforce Ventures-backed vibe-coding startup Rocket, which is shutting down.
+
+• Deloitte, a client of the Surat-based startup, wants to absorb its workforce barring the three founders and acquire some IT hardware.
+
+• Alleged revenue overstatement surfaced during EY's financial due diligence for Rocket's proposed $40-50 million fundraise.
+
+• Rocket, which raised $25 million in all, will shut its platform on December 31 as fresh funding failed and cash ran low.
+
+### Indian IT firms find growth in Europe, ER&D players chase US wave
+02 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deloittes-acquiring-rocket-it-firms-pivot-to-new-geographies/articleshow/136353956.cms
+
+• Large IT firms grew 0.8% year-on-year in North America in Q2 FY27, compared with 4.5% in Europe and 7% in other markets.
+
+• North America accounts for 55% of their revenue.
+
+• Six ER&D players, including Persistent Systems, Tata Technologies, Tata Elxsi, Cyient DET, L&T Technology Services and KPIT Technologies, recorded 14.9% growth in the Americas.
+
+• In Europe, a 7.5% fall in their growth was tied to car makers that cancelled or delayed programs.
+
+### Ola Electric's market share slips below 4%
+02 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deloittes-acquiring-rocket-it-firms-pivot-to-new-geographies/articleshow/136353956.cms
+
+• Ola Electric's market share in electric two-wheelers fell below 4% for the first time in November, pushing it out of the top five manufacturers by monthly registrations.
+
+• Ola's market share fell to 3.9% in November from 5.4% in October and nearly 7% a year ago, while registrations declined 28% month-on-month to 8,771 units.
+
+• TVS Motor led the market with a 26.2% share, followed by Bajaj Auto, Ather Energy, Hero MotoCorp, and Greaves Electric Mobility.
+
+• Ola plans to expand to 450 stores by December and more than 700 by March 2027, shifting from direct-to-consumer to dealer-led distribution.
+
+### Byju's, Aakash settle dispute
+02 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deloittes-acquiring-rocket-it-firms-pivot-to-new-geographies/articleshow/136353956.cms
+
+• The Ranjan Pai-led Manipal Education and Medical Group (MEMG), Think & Learn Pvt Ltd (TLPL), the insolvent parent of Byju's, and Glas Trust, which represents the company's US lenders, have formally announced a settlement.
+
+• The settlement ends their long-running shareholding dispute over test preparation company Aakash Educational Services.
+
+### Paytm investor plans stake sale
+02 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deloittes-acquiring-rocket-it-firms-pivot-to-new-geographies/articleshow/136353956.cms
+
+• Resilient Asset Management, which holds shares in Paytm parent One 97 Communications, is looking to sell up to 1.98% stake in the fintech company through a block market transaction.
+
+• The stake being sold would be worth ₹2,310 crore as of December 1's closing price.
+
+### UPI transactions dip
+02 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deloittes-acquiring-rocket-it-firms-pivot-to-new-geographies/articleshow/136353956.cms
+
+• India's UPI processed 24.7 billion transactions worth ₹31.1 lakh crore in November, slipping from record festive highs.
+
+• Transaction volumes dipped about 3% from 25.47 billion in October, while transaction value also fell marginally month on month.
+
+• Transaction volumes rose 21% YoY, while value increased 18%.
+
+### Global pick: OpenAI investor doubts grow over valuation and cash needs
+FT | https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1
+
+[Could not read the article, possibly paywalled]
+
+### Global pick: Congress Wants to Know What Jensen Huang Knew, and When
+Wired | https://www.bbc.com/news/articles/cj5y12ge4rd3o
+
+• Canada warned some public websites may go offline after AI cyber threats, following unauthorised activity detected on a government web-based system last week.
+
+• Burnham said AI tools were likely used in a cyber attack on the DWP that began Thursday, leaving online pensions and benefits systems offline.
+
+• Burnham warned AI is reaching a 'tipping point' and called for new safeguards.
+
+• Oxford University Press named 'slopaganda', low quality AI-generated propaganda distributed online, its word of the year 2026.
+
+### Global pick: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
+BBC | https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/
+
+• Nvidia CEO Jensen Huang will face a closed-door deposition Tuesday before the House Foreign Affairs Committee and House China Select Committee, his first direct questioning by House investigators.
+
+• Investigators will ask whether Huang ignored concerns that Singaporean tech company Megaspeed smuggled Nvidia chips to China, and why Nvidia kept shipping to its subsidiaries after adding Megaspeed to its no-sell list in 2025.
+
+• The New York Times reported $800 million of export-controlled Blackwell and H200 chips reached a Megaspeed subsidiary in Malaysia between October 2025 and February 2026.
+
+• US export rules updated in May 2025 require AI chip sellers like Nvidia to verify customers and ownership structures, and bar liability claims from willful blindness to suspected smuggling.
 
 ============================================================
 
@@ -342,24 +425,24 @@ SOURCE 7: Dynamic Watchlist (headlines + summary)
 
 - ~
   01 Dec 2026 | https://www.business-standard.com/markets/news/multibagger-stock-mtar-technologies-zooms-20-on-spacex-bloom-deal-126120100229_1.html
-  ## What the sector does ¶ • Precision engineering for clean energy, defence, aerospace and nuclear makes money by fabricating critical assemblies and components on long-term contracts for original equipment makers. ¶ • Revenue is driven by order flow from fuel-cell, nuclear and defence programmes, while cost is dominated by raw materials, machining and skilled labour; key players include MTAR, Bharat Forge and L&T Precision Engineering. ¶ ## What the company does ¶ • MTAR Technologies makes precision components and equipment for clean energy, defence, aerospace and nuclear customers from seven units in Hyderabad. ¶ • It earns mainly from Bloom Energy, which contributes over 55% of revenue, supplying hot boxes, power units and developing hydrogen boxes and electrolysers. ¶ ## Why it moved today ¶ • The stock hit its 20% upper circuit at ₹7,047.50 on the NSE after Bloomberg reported SpaceX plans to use Bloom Energy fuel cells for a 4.3 GW AI data centre in Texas. ¶ • Bloom Energy is MTAR's largest customer, contributing more than 55% of revenue, so the SpaceX-Bloom deal raised expectations of higher fuel-cell component orders for MTAR. ¶ ## The numbers (Screener) ¶ • MTAR trades at a P/E of 159 and 26.4 times book value, with ROCE of 15.1% and ROE of 12.4%, on a market cap of ₹21,678 crore. ¶ • Revenue rose from ₹136 crore in the September 2025 quarter to ₹361 crore in the June 2026 quarter, while net profit grew from ₹4 crore to ₹50 crore. ¶ ## What the numbers say ¶ • At 159 times earnings and 26.4 times book, MTAR is far more expensive than the peer median, pricing in rapid growth that has not yet shown in a 12.4% ROE. ¶ • The June 2026 quarter's 24% operating margin and ₹50 crore profit mark a sharp recovery from a year earlier, but the 20% move is driven by a single customer's news rather than a change in MTAR's own earnings. ¶ ↗ business-standard.com|https://www.business-standard.com/markets/news/multibagger-stock-mtar-technologies-zooms-20-on-spacex-bloom-deal-126120100229_1.html ;; moneycontrol.com|https://www.moneycontrol.com/news/business/markets/mtar-tech-shares-hit-20-upper-circuit-on-spacex-bloom-energy-deal-here-s-why-14092369.html ;; flipit.money|https://flipit.money/flips/mtar-technologies-shares-soar-20-after-strong-order-win-announcement
+  ## What the sector does ¶ • Precision engineering firms make mission-critical components and assemblies for defence, aerospace, nuclear and clean energy customers, selling to government programmes and global equipment makers. ¶ • Revenue comes from long-cycle orders and repeat supplies, while cost is driven by raw materials, skilled labour and certification, with players such as MTAR, Bharat Forge and Astra Microwave competing. ¶ ## What the company does ¶ • MTAR Technologies makes precision-engineered components and equipment for defence, aerospace, nuclear and clean energy, from seven Hyderabad units and a dedicated export facility. ¶ • It supplies hot boxes, ball screws, water-lubricated bearings and electro-mechanical actuation systems, with Bloom Energy contributing more than 55% of revenue, per Business Standard. ¶ ## Why it moved today ¶ • The stock hit its 20% upper circuit at ₹7,047.50 on December 1 after Bloomberg reported SpaceX plans to use Bloom Energy fuel cells for a 4.3-gigawatt AI data centre in Texas, per Moneycontrol. ¶ • Context, not the cause: MTAR's September 2025 quarter revenue was ₹136 crore with net profit of ₹4 crore, and the stock had already risen 191.88% in 2026 before this session. ¶ ## The numbers (Screener) ¶ • MTAR trades at a P/E of 159 and 26.4 times book value, with a market cap of ₹21,678 crore and a current price of ₹7,048, per Screener data. ¶ • Revenue rose from ₹136 crore in September 2025 to ₹361 crore in June 2026, while net profit grew from ₹4 crore to ₹50 crore over the same quarters. ¶ ## What the numbers say ¶ • The P/E of 159 and 26.4 times book value are far above the peer median, pricing in high growth, while ROCE of 15.1% and ROE of 12.4% show moderate returns on capital. ¶ • Revenue and net profit have risen for four straight quarters, with operating margin improving from 13% to 24%, but the 20% move already reflects much of that optimism. ¶ ↗ business-standard.com|https://www.business-standard.com/markets/news/multibagger-stock-mtar-technologies-zooms-20-on-spacex-bloom-deal-126120100229_1.html ;; moneycontrol.com|https://www.moneycontrol.com/news/business/markets/mtar-tech-shares-hit-20-upper-circuit-on-spacex-bloom-energy-deal-here-s-why-14092369.html ;; kotakneo.com|https://www.kotakneo.com/news/stocks/mtar-technologies-shares-hit-20-upper-circuit-on-spacex-bloom-energy-deal/
 
 [Heg Advanced Materials Ltd (HEGAM, +19.62%)]
 
 - ~
   01 Dec 2026 | https://www.tradingview.com/news/moodys:6b4de202665bf:0-heg-advanced-materials-shares-surge-20-as-replus-signs-battery-supply-mou-with-eka-mobility/
-  ## What the sector does ¶ • Graphite electrodes are conductive columns that carry current into electric arc furnaces, sold mainly to steelmakers running scrap-based melting. ¶ • Revenue tracks global steel output and electric-arc-furnace share, while cost is dominated by needle coke and power; key players include Showa Denko, GrafTech and HEG. ¶ ## What the company does ¶ • HEG Advanced Materials, part of the LNJ Bhilwara Group, runs the world's largest single-site integrated graphite electrode plant and exports to steel producers. ¶ • After demerging the graphite electrode business in September 2026, it has refocused on battery materials through subsidiaries TACC (anode active material) and Replus Engitech (lithium-ion packs and energy storage). ¶ ## Why it moved today ¶ • The stock hit its 20% upper circuit after subsidiary Replus Engitech signed an MoU with EKA Mobility covering supply of up to 3 GWh of battery packs for about 9,000 electric commercial vehicles in FY28. ¶ • The MoU is non-binding and subject to definitive agreements; the same session also followed promoter purchases of 638,860 shares, or 0.19% stake, for ₹16.55 crore on November 25, 2026. ¶ ## The numbers (Screener) ¶ • Stock P/E is 30.2, price to book is 4.37 times, ROCE is 8.35%, ROE is 7.42% and dividend yield is 1.02%, per Screener data. ¶ • September 2026 quarter sales were ₹430 crore with net profit of ₹306 crore and 46% operating margin, against June 2026 sales of ₹296 crore and profit of ₹155 crore. ¶ ## What the numbers say ¶ • At 4.37 times book and a 30.2 P/E, the stock is priced well above the 8.35% ROCE and 7.42% ROE it currently earns, so the market is paying for the battery transition rather than present returns. ¶ • The September 2026 quarter's ₹306 crore profit included ₹576 crore of other income, so operating profit of ₹196 crore on ₹430 crore of sales is the cleaner read on a business still building scale. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:6b4de202665bf:0-heg-advanced-materials-shares-surge-20-as-replus-signs-battery-supply-mou-with-eka-mobility/ ;; finance.biggo.com|https://finance.biggo.com/news/588468f7-6165-4cfe-863e-50539c2e8b91 ;; business-standard.com|https://www.business-standard.com/markets/news/heg-advanced-materials-zooms-15-hits-new-high-here-s-why-126120100236_1.html
+  ## What the sector does ¶ • Graphite electrode makers sell ultra-high-power electrodes to electric arc furnace steel mills, where they conduct current and are consumed in the melt. ¶ • Revenue tracks global steel output and electrode prices, while cost is set by needle coke, power and pitch; the main players are HEG, Graphite India and overseas producers like Showa Denko and SGL Carbon. ¶ ## What the company does ¶ • HEG Advanced Materials runs the world's largest single-site integrated graphite electrode plant and, through subsidiaries TACC and Replus Engitech, makes battery anode materials and lithium-ion battery packs. ¶ • It earns from electrode exports to steelmakers and from emerging battery-material and energy-storage sales, with revenue of ₹430 crore in the September 2026 quarter. ¶ ## Why it moved today ¶ • The stock hit its 20% upper circuit on December 1 after subsidiary Replus Engitech signed an MoU with EKA Mobility to explore supplying up to 3 GWh of battery packs for about 9,000 electric buses and trucks in FY28. ¶ • Promoters bought 638,860 shares, or 0.19% of the company, for ₹16.55 crore on November 25, 2026, and TACC holds a ₹609.50 crore incentive approval under the Electronics Component Manufacturing Scheme. ¶ ## The numbers (Screener) ¶ • The stock trades at a P/E of 30.3 and 4.37 times book value of ₹76.0, with ROCE of 8.35% and ROE of 7.42%, against a market cap of ₹10,943 crore. ¶ • September 2026 quarter sales were ₹430 crore with operating profit of ₹196 crore at a 46% margin and net profit of ₹306 crore, after a March 2026 quarter loss of ₹114 crore. ¶ ## What the numbers say ¶ • At 4.37 times book and a P/E of 30.3, the stock is priced well above the modest 8.35% ROCE and 7.42% ROE, and the September quarter's ₹306 crore profit included ₹576 crore of other income. ¶ • Sales fell from ₹656 crore in December 2025 to ₹430 crore in September 2026, so the 20% move rests on the EKA battery MoU and promoter buying rather than on the current earnings trend. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:6b4de202665bf:0-heg-advanced-materials-shares-surge-20-as-replus-signs-battery-supply-mou-with-eka-mobility/ ;; business-standard.com|https://www.business-standard.com/markets/news/heg-advanced-materials-zooms-15-hits-new-high-here-s-why-126120100236_1.html ;; moneycontrol.com|https://www.moneycontrol.com/news/business/markets/heg-advanced-materials-shares-hit-20-upper-circuit-touch-52-week-high-here-s-what-triggered-the-rally-14092620.html
 
 [[Top Losers]]
 
 [Tvs Motor Company Ltd (TVSMOTOR, -5.26%)]
 
 - ~
-  01 Dec 2026 | https://www.tradingview.com/news/moneycontrol:5b393930f094b:0-auto-stocks-slide-as-november-sales-miss-estimates-tvs-motor-m-m-hero-motocorp-fall-up-to-5/
-  ## What the sector does ¶ • India's two-wheeler industry sells motorcycles and scooters to domestic buyers and exports to Africa, Latin America and South Asia, with volumes driven by rural demand, financing and fuel prices. ¶ • Revenue comes from vehicle sales and spares; costs are dominated by steel, aluminium, rubber and other commodities, so operating margin moves with input prices and currency. ¶ ## What the company does ¶ • TVS Motor Company makes two-wheelers and three-wheelers, including the Apache, Jupiter, NTORQ and iQube electric scooter, and sells in India and over 80 export markets. ¶ • It earned ₹19,474 crore of sales in the September 2026 quarter, with a market capitalisation of ₹2,07,661 crore, placing it among India's largest two-wheeler makers. ¶ ## Why it moved today ¶ • TVS Motor fell 5.26% after November sales of 5.81 lakh units, up 12% year on year, missed the CNBC-TV18 poll estimate of 6.2 lakh units, Moneycontrol reported. ¶ • The Nifty Auto index dropped 2.2% as November volumes at TVS Motor, M&M, Maruti Suzuki, Hyundai and Tata Motors missed poll estimates, with TVS Motor leading the losses. ¶ ## The numbers (Screener) ¶ • The stock trades at a P/E of 53.8 and 18.3 times book value of ₹239, with a dividend yield of 0.27%, against a current price of ₹4,371. ¶ • September 2026 quarter sales rose to ₹19,474 crore from ₹16,296 crore in June 2026, with net profit of ₹1,219 crore and EPS of ₹25.14. ¶ ## What the numbers say ¶ • ROCE of 17.4% and ROE of 33.6% show strong returns on capital, but the P/E of 53.8 and 18.3 times book value are rich for a volume-driven two-wheeler maker. ¶ • September 2026 quarter net profit of ₹1,219 crore rose 15% from ₹1,058 crore in June 2026, so the 5.26% fall reflects a sales miss against poll estimates rather than weak reported earnings. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moneycontrol:5b393930f094b:0-auto-stocks-slide-as-november-sales-miss-estimates-tvs-motor-m-m-hero-motocorp-fall-up-to-5/ ;; tradingview.com|https://www.tradingview.com/news/moodys:f84a342fbe2cb:0-tvs-motor-sales-rise-12-to-5-81-lakh-units-in-november/ ;; autopunditz.com|https://www.autopunditz.com/post/tvs-motor-november-2026-sales-growth
+  01 Dec 2026 | https://www.autopunditz.com/post/tvs-motor-november-2026-sales-growth
+  ## What the sector does ¶ • India's two-wheeler industry sells motorcycles and scooters to retail buyers, mostly domestic, with exports to Africa, Latin America and South Asia adding volume. ¶ • Revenue comes from vehicle sales and spares; costs are steel, aluminium, rubber and batteries, so commodity prices and discounts drive margins. ¶ ## What the company does ¶ • TVS Motor makes motorcycles, scooters and three-wheelers, plus accessories, selling through dealers in India and exporting to over 60 countries. ¶ • It sold 5,81,063 units in November 2026, with electric two-wheelers at 58,950 units and exports at 1,72,522 units, making it one of India's largest two-wheeler makers. ¶ ## Why it moved today ¶ • The news articles on the November 2026 sales release do not explain the 5.26% fall; they report 12% year-on-year volume growth, so the drop is not tied to a stated cause in the input. ¶ • Context only: November sales of 5,81,063 units were about 17% lower than October 2026, a post-festive sequential decline, and the stock trades at 18.3 times book value. ¶ ## The numbers (Screener) ¶ • Stock P/E is 53.8, price to book is 18.3 times, ROCE is 17.4%, ROE is 33.6%, dividend yield is 0.27% and market cap is ₹2,07,661 crore, per Screener data. ¶ • September 2026 quarter: sales ₹19,474 crore, operating profit ₹2,721 crore, net profit ₹1,219 crore and EPS ₹25.14, versus ₹14,756 crore sales and ₹891 crore profit in December 2025. ¶ ## What the numbers say ¶ • At 53.8 times earnings and 18.3 times book, TVS trades at a premium to the auto peer set, so the fall looks like profit-taking in a richly valued stock rather than a reaction to weak November volumes. ¶ • ROE of 33.6% and ROCE of 17.4% show strong returns on capital, and September 2026 net profit of ₹1,219 crore rose 36.8% from ₹891 crore a year earlier, so the operating trend remains intact. ¶ ↗ autopunditz.com|https://www.autopunditz.com/post/tvs-motor-november-2026-sales-growth ;; business-standard.com|https://www.business-standard.com/companies/news/tvs-motor-sales-rise-12-year-on-year-to-581-000-units-in-november-126120100578_1.html ;; indiatoday.in|https://www.indiatoday.in/auto/bikes/story/tvs-motor-sales-rise-12-in-november-ev-sales-jump-54-3051146-2026-12-01
 
 [Hero Motocorp Ltd (HEROMOTOCO, -4.92%)]
 
 - ~
-  2026-12-02 |
-  ## What the sector does ¶ • India's two-wheeler industry sells motorcycles and scooters to retail buyers, mostly in rural and semi-urban areas, through dealer networks. ¶ • Revenue rises with volumes and prices, while costs are dominated by raw materials like steel and components, plus dealer margins and marketing. ¶ ## What the company does ¶ • Hero MotoCorp is India's largest motorcycle maker by volume, selling Splendor, Passion, Glamour and Xtreme models plus Vida electric scooters. ¶ • It earns from vehicle sales and spare parts, with a market cap of ₹1,09,088 crore and 28.1% ROE, competing with Honda, TVS, Bajaj and Royal Enfield. ¶ ## Why it moved today ¶ • Hero MotoCorp fell 4.92% to ₹5,450 on December 1 as November sales missed Street estimates, with the Nifty Auto index down 2.2%. ¶ • The stock had closed at ₹5,732 on November 30 and opened at ₹5,621 before sliding to ₹5,450 on volume of 961,129 shares. ¶ ## The numbers (Screener) ¶ • September 2026 quarter revenue was ₹14,970 crore, up 23% year-on-year, with net profit of ₹1,861 crore and EPS of ₹93.00. ¶ • The stock trades at a P/E of 17.9, price-to-book of 4.7, ROCE of 35.2%, ROE of 28.1% and dividend yield of 3.39%. ¶ ## What the numbers say ¶ • At a P/E of 17.9, Hero is priced above the industry P/E of 14.87, even after the 4.92% fall, so the market still pays a premium for its scale and returns. ¶ • ROCE of 35.2% and ROE of 28.1% show strong capital efficiency, but five-year sales growth of 8.9% lags the 23% September quarter growth, so the move reflects sales miss concerns.
+  01 Dec 2026 | https://powersportsbusiness.com/news/motorcycle/2026/12/01/harley-hero-outline-india-growth-strategy-with-new-dealerships-expanded-lineup/
+  ## What the sector does ¶ • India's two-wheeler industry sells motorcycles and scooters, mostly to domestic buyers, with the 100-125cc commuter segment forming the bulk of volumes. ¶ • Revenue comes from vehicle sales and spares; costs are dominated by steel, aluminium and other raw materials, plus dealer discounts. ¶ ## What the company does ¶ • Hero MotoCorp, formerly Hero Honda, makes motorcycles and scooters, with the Splendor and Passion commuter models as its largest volume sellers. ¶ • It sells mainly in India through a large dealer network, plus exports and the VIDA electric scooter brand, and has a market capitalisation of ₹1,10,650 crore. ¶ ## Why it moved today ¶ • The stock fell 4.92% after November dispatches dropped 8% to 5,57,335 units from 6,04,490 a year earlier, missing Street estimates, with exports down 17%, per CNBC TV18. ¶ • Context, not the cause: September-quarter sales rose to ₹14,970 crore and net profit to ₹1,861 crore, while Harley-Davidson and Hero outlined India expansion plans on November 27. ¶ ## The numbers (Screener) ¶ • Stock P/E is 18.2, book value ₹1,170, dividend yield 3.39%, ROCE 35.2% and ROE 28.1%, per Screener data. ¶ • Sales rose from ₹12,487 crore in December 2025 to ₹14,970 crore in September 2026; net profit rose from ₹1,275 crore to ₹1,861 crore over the same quarters. ¶ ## What the numbers say ¶ • At a P/E of 18.2, Hero trades at a discount to Bajaj Auto and TVS Motor, which typically command higher multiples, though its five-year sales growth of 8.90% lags peers. ¶ • ROCE of 35.2% and ROE of 28.1% show strong returns on capital, but the 8% November dispatch decline and 13% operating margin suggest growth is slowing, which the 4.92% fall reflects. ¶ ↗ powersportsbusiness.com|https://powersportsbusiness.com/news/motorcycle/2026/12/01/harley-hero-outline-india-growth-strategy-with-new-dealerships-expanded-lineup/ ;; linkedin.com|https://www.linkedin.com/posts/cnbc-tv18_hero-motocorp-november-sales-fall-8-miss-activity-7533495429196402689-f_1R ;; hdfcsky.com|https://hdfcsky.com/news/hero-motocorp-crosses-one-million-festive-retail-sales-reports-5-57-lakh-dispatches-in-november-2026
