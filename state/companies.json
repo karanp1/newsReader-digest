@@ -578,7 +578,7 @@
   "sector": "Crypto treasury",
   "description": "Sold 10,000 BTC and rebought 11,000, ending with 44,000 BTC on its balance sheet.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-13"
+  "last_mentioned": "2026-12-03"
  },
  "firstsourcesolutions": {
   "name": "Firstsource Solutions",
@@ -9566,7 +9566,7 @@
   "sector": "Dating apps",
   "description": "Match Group's dating app; a Senate report blamed outdated machine learning for failed scam detection.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-10-26"
+  "last_mentioned": "2026-12-03"
  },
  "hinge": {
   "name": "Hinge",
@@ -18960,7 +18960,7 @@
   "sector": "Consumer goods",
   "description": "Reliance's FMCG arm selling Campa and Independence biscuits, with FY26 gross sales of Rs 22,000 crore.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-03"
  },
  "bharatsemi": {
   "name": "Bharat Semi",
@@ -25917,6 +25917,41 @@
   "name": "Belgian Investment Company for Developing Countries",
   "sector": "Development finance",
   "description": "Investor in FarMart's $35 million funding round.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "schmooze": {
+  "name": "Schmooze",
+  "sector": "Dating app",
+  "description": "Meme-based dating app whose AI technology Info Edge agreed to acquire; raised $4 million Series A in 2024.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "superplanet": {
+  "name": "Superplanet",
+  "sector": "Bitcoin treasury",
+  "description": "Formerly Super League; begins Nasdaq trading with 2,155 BTC after Metaplanet's investment.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "upstage": {
+  "name": "Upstage",
+  "sector": "AI",
+  "description": "Korean AI company; released Ko-FreshQA and Ko-RealtimeQA benchmarks for Korean-language AI freshness.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "bumble": {
+  "name": "Bumble",
+  "sector": "Dating app",
+  "description": "Agreed in October to go private in a $1.3 billion deal, far below its peak valuation.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "unblocked": {
+  "name": "Unblocked",
+  "sector": "AI developer tools",
+  "description": "Builds a context engine for AI coding agents; co-founder Peter Werry spoke at an AI Engineer workshop.",
   "first_added": "2026-12-03",
   "last_mentioned": "2026-12-03"
  }
