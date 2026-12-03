@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -158,14 +158,14 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
   "sector": "Conglomerate",
   "description": "Indian conglomerate spanning energy, retail and telecom; majority owner of Jio Platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "bhartiairtel": {
   "name": "Bharti Airtel",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "walmart": {
   "name": "Walmart",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -333,7 +333,7 @@
   "sector": "Engineering construction",
   "description": "Indian infrastructure and engineering major; won initial nod for Jharkhand thermal power plant package.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-03"
+  "last_mentioned": "2026-12-03"
  },
  "damodarvalley": {
   "name": "Damodar Valley Corporation",
@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "naukri": {
   "name": "Naukri",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "godigit": {
   "name": "Go Digit",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -1026,7 +1026,7 @@
   "sector": "Pharmaceuticals",
   "description": "Drugmaker; its Andhra Pradesh plant received two U.S. FDA observations.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "paramount": {
   "name": "Paramount",
@@ -1096,7 +1096,7 @@
   "sector": "Crypto analytics",
   "description": "On-chain data firm; noted bitcoin's sell wall at $86,500 and buy orders near $81,000.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-03"
  },
  "kraken": {
   "name": "Kraken",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1761,7 +1761,7 @@
   "sector": "AI",
   "description": "Indian AI startup that appointed former Google Cloud India MD Sashikumar Sreedharan as President.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-03"
  },
  "otpless": {
   "name": "OTPless",
@@ -2062,7 +2062,7 @@
   "sector": "E-commerce",
   "description": "Parent company of quick-commerce platform Blinkit.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "bernstein": {
   "name": "Bernstein",
@@ -2790,14 +2790,14 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "accenture": {
   "name": "Accenture",
   "sector": "IT services",
   "description": "Consulting and technology firm; a founding partner in Anthropic's Critical Infrastructure Defense Program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-03"
  },
  "crowdstrike": {
   "name": "CrowdStrike",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-03"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3126,7 +3126,7 @@
   "sector": "Defence electronics",
   "description": "State-run defence electronics maker; among the Sensex gainers on Monday.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-03"
  },
  "mahindraandmahindra": {
   "name": "Mahindra and Mahindra",
@@ -3154,7 +3154,7 @@
   "sector": "Banking",
   "description": "Private sector bank; among the Sensex laggards on Monday.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-03"
  },
  "karnatakaplantersassociation": {
   "name": "Karnataka Planters' Association",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -4813,7 +4813,7 @@
   "sector": "E-commerce",
   "description": "Indian beauty and fashion e-commerce platform seeing stronger festive user growth.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-03"
  },
  "asus": {
   "name": "Asus",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5590,7 +5590,7 @@
   "sector": "AI",
   "description": "Chinese AI lab that released the DeepSeek-V4.1-Flash-1017 model and search APIs.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-03"
  },
  "amazonconnect": {
   "name": "Amazon Connect",
@@ -7900,7 +7900,7 @@
   "sector": "Networking",
   "description": "Networking equipment maker; its president used personal AI agents to cut subscription costs.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "digitalsun": {
   "name": "Digital Sun",
@@ -8075,7 +8075,7 @@
   "sector": "AI",
   "description": "Personal AI agent startup that raised $1 billion in a Series C at a $10 billion valuation.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-03"
  },
  "7x24exchangeinternational": {
   "name": "7x24 Exchange International",
@@ -10021,7 +10021,7 @@
   "sector": "Enterprise software",
   "description": "US enterprise software company whose platform hosts AI agent deployments at customers.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-11-20"
+  "last_mentioned": "2026-12-03"
  },
  "lulasarmy": {
   "name": "Lula's Army",
@@ -11197,7 +11197,7 @@
   "sector": "Pharmaceuticals",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-28",
-  "last_mentioned": "2026-11-13"
+  "last_mentioned": "2026-12-03"
  },
  "divislabs": {
   "name": "Divi's Labs",
@@ -11232,7 +11232,7 @@
   "sector": "Pharmaceuticals",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-28",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-03"
  },
  "indegene": {
   "name": "Indegene",
@@ -13283,7 +13283,7 @@
   "sector": "Electric vehicles",
   "description": "Electric bus and commercial vehicle maker planning Rs 1,000 crore of R&D investment.",
   "first_added": "2026-11-01",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "live2ai": {
   "name": "Live2.ai",
@@ -14130,7 +14130,7 @@
   "sector": "Insurance",
   "description": "Life insurance arm of Go Digit; part of Fairfax's planned IDBI-funded purchase.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-11-03"
+  "last_mentioned": "2026-12-03"
  },
  "mercadobitcoin": {
   "name": "Mercado Bitcoin",
@@ -14186,7 +14186,7 @@
   "sector": "Grocery delivery",
   "description": "US grocery delivery platform being acquired by DoorDash at $65.00 per share.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-11-03"
+  "last_mentioned": "2026-12-03"
  },
  "petronetlng": {
   "name": "Petronet LNG",
@@ -14599,7 +14599,7 @@
   "sector": "Advanced materials",
   "description": "Runs graphite electrode, anode materials and green power businesses; Q2 revenue rose 144%.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "fractalanalytics": {
   "name": "Fractal Analytics",
@@ -15978,7 +15978,7 @@
   "sector": "Logistics",
   "description": "Keeps its finance-agent development team to two or three people; uses Oracle Document IO.",
   "first_added": "2026-11-07",
-  "last_mentioned": "2026-11-07"
+  "last_mentioned": "2026-12-03"
  },
  "insightenterprises": {
   "name": "Insight Enterprises",
@@ -18323,7 +18323,7 @@
   "sector": "Power infrastructure",
   "description": "Provides power transmission EPC, smart metering and data centre services; shares fell 5.62%.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2026-12-03"
  },
  "caecanada": {
   "name": "CAE Canada",
@@ -20878,7 +20878,7 @@
   "sector": "Design software",
   "description": "Design collaboration software company among overseas firms expanding in India.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-03"
  },
  "rippling": {
   "name": "Rippling",
@@ -24084,7 +24084,7 @@
   "sector": "Computing research",
   "description": "Indian government computing research centre; targeting an indigenous 32,000-core GPU by mid-2028.",
   "first_added": "2026-11-27",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-03"
  },
  "ivca": {
   "name": "IVCA",
@@ -24133,7 +24133,7 @@
   "sector": "Telecom",
   "description": "US telecom operator; a partner in WhatsApp's in-app travel eSIM feature.",
   "first_added": "2026-11-27",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-03"
  },
  "geojitinvestments": {
   "name": "Geojit Investments",
@@ -24469,7 +24469,7 @@
   "sector": "Cybersecurity",
   "description": "Password manager; confirmed backend breach via compromised employee GitHub account, said encrypted vaults stayed secure.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-03"
  },
  "abraxascapital": {
   "name": "Abraxas Capital",
@@ -24896,7 +24896,7 @@
   "sector": "Advanced materials",
   "description": "HEG's wholly owned subsidiary making advanced carbon materials, with an analyst plant visit in Dewas on December 4.",
   "first_added": "2026-11-29",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "tokaicarbon": {
   "name": "Tokai Carbon",
@@ -25505,7 +25505,7 @@
   "sector": "Cybersecurity",
   "description": "Startup securing AI agents across corporate systems, backed by Accel and Dell Technologies Capital.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "delltechnologiescapital": {
   "name": "Dell Technologies Capital",
@@ -25526,7 +25526,7 @@
   "sector": "Cybersecurity",
   "description": "Developer that fixed the ARTEX prompt-injection vulnerability in version 0.7.1.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "scaleai": {
   "name": "Scale AI",
@@ -25568,7 +25568,7 @@
   "sector": "Conglomerate",
   "description": "US holding company owning insurance, rail, energy and consumer businesses.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "fairfax": {
   "name": "Fairfax",
@@ -25638,7 +25638,7 @@
   "sector": "Battery manufacturing",
   "description": "HEG subsidiary making lithium-ion battery packs and energy storage systems.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "harleydavidson": {
   "name": "Harley-Davidson",
@@ -25646,5 +25646,222 @@
   "description": "US motorcycle maker expanding its India dealership network and lineup.",
   "first_added": "2026-12-02",
   "last_mentioned": "2026-12-02"
+ },
+ "hensoldt": {
+  "name": "Hensoldt",
+  "sector": "Defence electronics",
+  "description": "German defence electronics firm transferring helicopter obstacle-avoidance design and manufacturing IP to HAL.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "pinakaaerospace": {
+  "name": "PINAKA Aerospace",
+  "sector": "Defence aerospace",
+  "description": "Indian firm working with Hensoldt on missile warning technology for the helicopter fleet.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "telecomegypt": {
+  "name": "Telecom Egypt",
+  "sector": "Telecom",
+  "description": "Egyptian telecom operator that deployed Tejas Networks' optical transport platform on its network.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "mps": {
+  "name": "MPS",
+  "sector": "Publishing, Edtech",
+  "description": "Appointed Ramneek Thukral, former Info Edge engineering head, as Chief Technology Officer.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "subquadratic": {
+  "name": "Subquadratic",
+  "sector": "AI",
+  "description": "Released Savant, a large language model with a 4-million-token context window and low pricing.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "netskope": {
+  "name": "Netskope",
+  "sector": "Cybersecurity",
+  "description": "Launched Netskope One SSE for AWS and AI Guardrails integration with Amazon Bedrock AgentCore.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "finalyticsai": {
+  "name": "Finalytics.ai",
+  "sector": "Fintech, AI",
+  "description": "Provides AI personalization and decisioning to credit unions; partnered with AmeriCU Credit Union.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "americucreditunion": {
+  "name": "AmeriCU Credit Union",
+  "sector": "Banking",
+  "description": "New York credit union with $3 billion in assets adopting Finalytics.ai's personalization platform.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "koed": {
+  "name": "Koed",
+  "sector": "AI developer tools",
+  "description": "Gives AI coding agents persistent local project memory, cutting coding time and token use.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "hondacarsindia": {
+  "name": "Honda Cars India",
+  "sector": "Automotive",
+  "description": "Launched the ALPHA, its first Made-in-India electric SUV, at Rs 18.99 lakh.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "bangaloreinternationalairport": {
+  "name": "Bangalore International Airport",
+  "sector": "Airports",
+  "description": "Awarded L&T the Terminal 2 Phase II expansion contract at Kempegowda International Airport.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "emcurepharmaceuticals": {
+  "name": "Emcure Pharmaceuticals",
+  "sector": "Pharmaceuticals",
+  "description": "Makes branded generics in women's health, cardiology and oncology; promoters sold a 2.87% stake.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "acmesolarholdings": {
+  "name": "ACME Solar Holdings",
+  "sector": "Renewable energy",
+  "description": "Develops and operates solar, wind and hybrid projects; secured a Rs 2,553.64 crore IIFCL loan.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "iifcl": {
+  "name": "IIFCL",
+  "sector": "Infrastructure finance",
+  "description": "Indian infrastructure lender that extended a Rs 2,553.64 crore project loan to ACME Solar.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "hmd": {
+  "name": "HMD",
+  "sector": "Consumer electronics",
+  "description": "Launched the HMD Rise smartphone on Flipkart at Rs 9,999 with Indus by Sarvam AI.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "vaseline": {
+  "name": "Vaseline",
+  "sector": "Personal care",
+  "description": "Ran the 'Flip the Ick' campaign with Flipkart Beauty for its Gluta-Hya serum-in-lotion.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "affle": {
+  "name": "Affle",
+  "sector": "Adtech",
+  "description": "Mobile advertising company cited as a potential winner in India's next internet growth cycle.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "aira": {
+  "name": "Aira",
+  "sector": "Accessibility tech",
+  "description": "Connects blind or low-vision users with remote visual interpreters; testing Gemini proactive video.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "fo": {
+  "name": "Fo",
+  "sector": "AI",
+  "description": "AI assistant named as a rival to OpenAI's Dots agent.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "endorlabs": {
+  "name": "Endor Labs",
+  "sector": "Cybersecurity",
+  "description": "Reproduced command execution and credential recovery on ARTEX 0.7.0 with OpenAI's gpt-4.1.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "bitfinex": {
+  "name": "Bitfinex",
+  "sector": "Crypto exchange",
+  "description": "Estimated roughly 41% of recent Bitcoin ETF selling is hedge funds closing a basis trade.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "coinshares": {
+  "name": "CoinShares",
+  "sector": "Digital asset management",
+  "description": "Forecasts Bitcoin trading between $60,000 and $90,000 in 2027 until inflation clearly falls.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "slack": {
+  "name": "Slack",
+  "sector": "Enterprise software",
+  "description": "Workplace messaging platform whose plug-in OpenAI's Dots agent can use.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "opentable": {
+  "name": "OpenTable",
+  "sector": "Restaurant tech",
+  "description": "Restaurant booking platform whose plug-in OpenAI's Dots agent can use to book tables.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "chime": {
+  "name": "Chime",
+  "sector": "Fintech",
+  "description": "Digital bank cited as a fintech already acting on member data in the moment.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "sofi": {
+  "name": "SoFi",
+  "sector": "Fintech",
+  "description": "Digital financial services firm cited as a fintech acting on member data in the moment.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "showadenko": {
+  "name": "Showa Denko",
+  "sector": "Chemicals, Materials",
+  "description": "One of the main global graphite electrode producers.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "graftech": {
+  "name": "GrafTech",
+  "sector": "Graphite electrodes",
+  "description": "One of the main global producers of graphite electrodes for electric arc furnaces.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "sglcarbon": {
+  "name": "SGL Carbon",
+  "sector": "Carbon materials",
+  "description": "One of the main global producers of graphite electrodes.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "fangdacarbon": {
+  "name": "Fangda Carbon",
+  "sector": "Carbon materials",
+  "description": "One of the main global producers of graphite electrodes.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "lnjbhilwaragroup": {
+  "name": "LNJ Bhilwara Group",
+  "sector": "Conglomerate",
+  "description": "Indian group whose HEG Advanced Materials unit runs the world's largest single-site graphite electrode plant.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
  }
 }
