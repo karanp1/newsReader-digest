@@ -116,7 +116,7 @@
   "sector": "Consumer electronics",
   "description": "South Korean conglomerate making memory chips, smartphones and displays; competing in high-bandwidth memory.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-03"
  },
  "skhynix": {
   "name": "SK Hynix",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "starlink": {
   "name": "Starlink",
@@ -193,7 +193,7 @@
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "myntra": {
   "name": "Myntra",
@@ -207,7 +207,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm and early Flipkart investor that has exited with large returns.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "tigerglobal": {
   "name": "Tiger Global",
@@ -347,7 +347,7 @@
   "sector": "Mining",
   "description": "State-owned coal mining company; joint venture partner in the Chandrapura thermal project.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "geaerospace": {
   "name": "GE Aerospace",
@@ -361,7 +361,7 @@
   "sector": "Defence aerospace",
   "description": "Indian state-owned aircraft maker producing Tejas fighters; awaiting GE engines for deliveries.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-10-15"
+  "last_mentioned": "2026-12-03"
  },
  "lupin": {
   "name": "Lupin",
@@ -837,7 +837,7 @@
   "sector": "E-commerce",
   "description": "Indian e-commerce marketplace; cofounder Vidit Aatrey spoke at the ET Startup Awards.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-03"
  },
  "pixxel": {
   "name": "Pixxel",
@@ -2895,7 +2895,7 @@
   "sector": "Eyewear retail",
   "description": "Omnichannel eyewear brand; fell 4.5% as Alpha Wave sold a ₹1,895 crore block stake.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-03"
  },
  "avenuesupermarts": {
   "name": "Avenue Supermarts",
@@ -3469,7 +3469,7 @@
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "cdot": {
   "name": "C-DoT",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-03"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -7039,7 +7039,7 @@
   "sector": "Investment",
   "description": "Japanese technology investment group.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-03"
  },
  "certin": {
   "name": "CERT-In",
@@ -14746,7 +14746,7 @@
   "sector": "Graphite electrodes",
   "description": "Indian maker of graphite electrodes used in electric arc furnaces; cited as a peer comparison for HEGAM.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-03"
  },
  "indianenergyexchange": {
   "name": "Indian Energy Exchange",
@@ -15866,7 +15866,7 @@
   "sector": "Pharma",
   "description": "Indian CRDMO and API maker; peer cited in Sai Life Sciences comparison.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-11-06"
+  "last_mentioned": "2026-12-03"
  },
  "syngene": {
   "name": "Syngene",
@@ -18967,7 +18967,7 @@
   "sector": "Deep tech semiconductors",
   "description": "Indian deeptech startup making programmable sensors for surveillance, automotive, UAVs and IoT.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-03"
  },
  "redstart": {
   "name": "Redstart",
@@ -22047,7 +22047,7 @@
   "sector": "Real estate",
   "description": "US online real estate marketplace; uses Canvas Worldwide AI agents to target actual renters.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-03"
  },
  "canvasworldwide": {
   "name": "Canvas Worldwide",
@@ -23475,7 +23475,7 @@
   "sector": "Defence aerospace",
   "description": "Indian aerospace startup in a joint $25 million fundraising effort.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-03"
  },
  "parsecaerospace": {
   "name": "Parsec Aerospace",
@@ -24623,7 +24623,7 @@
   "sector": "Software",
   "description": "Collaboration software maker; named Swapna Bapat as Head of Sales for India.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-03"
  },
  "wefastindia": {
   "name": "WeFast India",
@@ -25512,14 +25512,14 @@
   "sector": "Venture capital",
   "description": "Venture arm of Dell Technologies investing in enterprise and infrastructure startups.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "picturecapital": {
   "name": "Picture Capital",
   "sector": "Venture capital",
   "description": "Investment firm that backed AI agent security startup Mint Security.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-03"
  },
  "baarai": {
   "name": "BaaRai",
@@ -25861,6 +25861,62 @@
   "name": "LNJ Bhilwara Group",
   "sector": "Conglomerate",
   "description": "Indian group whose HEG Advanced Materials unit runs the world's largest single-site graphite electrode plant.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "banyangold": {
+  "name": "Banyan Gold",
+  "sector": "Gold mining",
+  "description": "Canadian gold miner; AurMac study shows C$3.3 billion after-tax value at US$3,600 gold.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "telegram": {
+  "name": "Telegram",
+  "sector": "Messaging",
+  "description": "Messaging platform; launched Dictator AI agent in beta for macOS.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "spinny": {
+  "name": "Spinny",
+  "sector": "Used car marketplace",
+  "description": "IPO-bound used car platform; laid off 50-60 tech staff as AI adoption rose.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "farmart": {
+  "name": "FarMart",
+  "sector": "Agritech",
+  "description": "Agrifood supply chain startup; raised $35 million led by Impact Fund Denmark and Orios Capital.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "orioscapital": {
+  "name": "Orios Capital",
+  "sector": "Venture capital",
+  "description": "Indian VC firm; led FarMart's $35 million funding round.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "awayai": {
+  "name": "Away AI",
+  "sector": "Travel tech",
+  "description": "Bengaluru travel booking platform using agentic AI to negotiate airline fares; raised $1.1 million.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "impactfunddenmark": {
+  "name": "Impact Fund Denmark",
+  "sector": "Impact investing",
+  "description": "Investor leading FarMart's $35 million funding round.",
+  "first_added": "2026-12-03",
+  "last_mentioned": "2026-12-03"
+ },
+ "belgianinvestmentcompanyfordevelopingcountries": {
+  "name": "Belgian Investment Company for Developing Countries",
+  "sector": "Development finance",
+  "description": "Investor in FarMart's $35 million funding round.",
   "first_added": "2026-12-03",
   "last_mentioned": "2026-12-03"
  }
