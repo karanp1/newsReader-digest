@@ -305,7 +305,7 @@
   "sector": "Defence research",
   "description": "India's Defence Research and Development Organisation developing military technology and systems.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "bhartihexacom": {
   "name": "Bharti Hexacom",
@@ -445,7 +445,7 @@
   "sector": "Professional services",
   "description": "Global consulting and audit firm advising on GST and tax policy matters.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-04"
  },
  "coinbase": {
   "name": "Coinbase",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-04"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1432,14 +1432,14 @@
   "sector": "Banking",
   "description": "Investment bank; has an overweight rating on Info Edge with Rs 1,500 target.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-04"
  },
  "citi": {
   "name": "Citi",
   "sector": "Banking",
   "description": "Investment bank; maintains Buy on Info Edge with up to 27% upside.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-19"
+  "last_mentioned": "2026-12-04"
  },
  "nuvama": {
   "name": "Nuvama",
@@ -1572,7 +1572,7 @@
   "sector": "Cloud computing",
   "description": "Google's cloud unit, which appointed an interim India head this week.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "beyondappliances": {
   "name": "Beyond Appliances",
@@ -1859,7 +1859,7 @@
   "sector": "Venture capital",
   "description": "Venture fund partnering on the DeepVerse deeptech policy platform.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-10-12"
+  "last_mentioned": "2026-12-04"
  },
  "climatecollectivefoundation": {
   "name": "Climate Collective Foundation",
@@ -1908,7 +1908,7 @@
   "sector": "Financial services",
   "description": "Investment bank appointed for Jio Platforms' IPO.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2026-12-04"
  },
  "bankofamerica": {
   "name": "Bank of America",
@@ -2167,7 +2167,7 @@
   "sector": "Telecom",
   "description": "Reliance's telecom operator with 524.4 million customers; up to Rs 27,500 crore of Jio IPO proceeds will repay its borrowings.",
   "first_added": "2026-10-11",
-  "last_mentioned": "2026-11-01"
+  "last_mentioned": "2026-12-04"
  },
  "persistentsystems": {
   "name": "Persistent Systems",
@@ -2636,7 +2636,7 @@
   "sector": "Banking",
   "description": "Global bank; its Asia Pacific insurance arm holds 26% of Canara HSBC Life Insurance.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-04"
  },
  "ubs": {
   "name": "UBS",
@@ -2930,7 +2930,7 @@
   "sector": "Financial services",
   "description": "Brokerage; stayed positive on DMart after its September-quarter results.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-24"
+  "last_mentioned": "2026-12-04"
  },
  "marketsmojo": {
   "name": "MarketsMOJO",
@@ -3266,14 +3266,14 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-04"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-04"
  },
  "gartner": {
   "name": "Gartner",
@@ -3357,7 +3357,7 @@
   "sector": "Credit rating",
   "description": "Rating agency; its economist expects another RBI rate hike in December.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-04"
  },
  "eutelsat": {
   "name": "Eutelsat",
@@ -4155,7 +4155,7 @@
   "sector": "AI",
   "description": "Anthropic's AI assistant, adopted by GovTech Singapore and 15 federal agencies.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "claudecode": {
   "name": "Claude Code",
@@ -4169,7 +4169,7 @@
   "sector": "AI",
   "description": "OpenAI's model used by Higgsfield AI to generate instructional videos over 10 minutes.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-28"
+  "last_mentioned": "2026-12-04"
  },
  "gptimage25": {
   "name": "GPT-Image-2.5",
@@ -4379,14 +4379,14 @@
   "sector": "Media",
   "description": "Indian newspaper carrying the editorials, international and business coverage in this digest.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "entrackr": {
   "name": "Entrackr",
   "sector": "Media",
   "description": "Indian startup news outlet that publishes a weekly funding report.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "openclawnewsletter": {
   "name": "Open Claw Newsletter",
@@ -4400,7 +4400,7 @@
   "sector": "Finance",
   "description": "Market watchlist source providing top gainers and losers headlines and summaries.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "moneycontrol": {
   "name": "Moneycontrol",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-04"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -5205,7 +5205,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm in talks to invest in Skyroot Aerospace.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2026-12-04"
  },
  "benchmark": {
   "name": "Benchmark",
@@ -5961,7 +5961,7 @@
   "sector": "Venture capital",
   "description": "US venture firm; led Even Healthcare's $50 million funding round.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-04"
  },
  "alphawave": {
   "name": "Alpha Wave",
@@ -6479,7 +6479,7 @@
   "sector": "AI",
   "description": "Meta's AI agent that generates explicit text in private chats with adult users.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-31"
+  "last_mentioned": "2026-12-04"
  },
  "gpt61sol": {
   "name": "GPT-6.1 Sol",
@@ -6493,7 +6493,7 @@
   "sector": "AI",
   "description": "Earlier OpenAI model that scored 26.8% on MultiLangBench and 5.4% on COBOL migration.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-04"
  },
  "multilangbench": {
   "name": "MultiLangBench",
@@ -7109,7 +7109,7 @@
   "sector": "AI",
   "description": "Google's AI model family; its transcription model was compared with Voxtral 3.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-04"
  },
  "scribe": {
   "name": "Scribe",
@@ -7130,7 +7130,7 @@
   "sector": "AI",
   "description": "OpenAI's AI assistant; its Work version is used by a restaurant franchisee.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-04"
  },
  "himadri": {
   "name": "Himadri",
@@ -7151,7 +7151,7 @@
   "sector": "Telecom",
   "description": "Reliance's telecom brand, India's largest mobile network by subscribers.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-04"
  },
  "airtel": {
   "name": "Airtel",
@@ -7823,7 +7823,7 @@
   "sector": "Newsletter",
   "description": "Economic Times newsletter covering Indian tech and business news.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "constructionworld": {
   "name": "Construction World",
@@ -8278,7 +8278,7 @@
   "sector": "AI",
   "description": "OpenAI personal AI agent used by Cisco's president.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-10-22"
+  "last_mentioned": "2026-12-04"
  },
  "copilotstudio": {
   "name": "Copilot Studio",
@@ -10224,7 +10224,7 @@
   "sector": "Cloud computing",
   "description": "AWS service hosting Claude Opus 4.8 for Rescale's triage agent.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "amazoneks": {
   "name": "Amazon EKS",
@@ -10875,35 +10875,35 @@
   "sector": "Financial data",
   "description": "Headlines and summary source cited in today's digest.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-04"
  },
  "entrackrweeklyfundingreport": {
   "name": "Entrackr Weekly Funding Report",
   "sector": "Media",
   "description": "Weekly Indian startup funding report cited in today's digest.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-04"
  },
  "thehindubusiness": {
   "name": "The Hindu Business",
   "sector": "Media",
   "description": "Business section of The Hindu cited in today's digest.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-04"
  },
  "thehinduinternational": {
   "name": "The Hindu International",
   "sector": "Media",
   "description": "International section of The Hindu cited in today's digest.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-04"
  },
  "thehindueditorials": {
   "name": "The Hindu Editorials",
   "sector": "Media",
   "description": "Editorial section of The Hindu cited in today's digest.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-04"
  },
  "vatechwabag": {
   "name": "VA Tech Wabag",
@@ -11743,7 +11743,7 @@
   "sector": "Consumer surveys",
   "description": "Indian community platform running consumer surveys and polls.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-04"
  },
  "sucdenfinancial": {
   "name": "Sucden Financial",
@@ -12023,7 +12023,7 @@
   "sector": "Media",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-04"
  },
  "contractpharma": {
   "name": "Contract Pharma",
@@ -12751,7 +12751,7 @@
   "sector": "AI",
   "description": "Cognition's AI software engineering agent, used by Mercor engineers for long-running coding tasks.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-04"
  },
  "cognition": {
   "name": "Cognition",
@@ -14963,7 +14963,7 @@
   "sector": "News media",
   "description": "Financial news site that carried the Jio-Comcast-Charter licensing report.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-11-05"
+  "last_mentioned": "2026-12-04"
  },
  "spglobal": {
   "name": "S&P Global",
@@ -15285,7 +15285,7 @@
   "sector": "Media technology",
   "description": "Trump's media company; moved 4,259 Bitcoin worth $343.67 million to Crypto.com as collateral for convertible notes.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-04"
  },
  "cryptocom": {
   "name": "Crypto.com",
@@ -16902,7 +16902,7 @@
   "sector": "Renewable energy finance",
   "description": "Indian Renewable Energy Development Agency, a state-run lender to renewable energy projects.",
   "first_added": "2026-11-09",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-04"
  },
  "saudiarabia": {
   "name": "Saudi Arabia",
@@ -17175,7 +17175,7 @@
   "sector": "NBFC",
   "description": "Indian non-bank lender focused on gold loans and secured retail credit.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-04"
  },
  "mrf": {
   "name": "MRF",
@@ -18561,7 +18561,7 @@
   "sector": "Payments",
   "description": "Payments company working with OpenAI on agent commerce.",
   "first_added": "2026-11-14",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-04"
  },
  "shield": {
   "name": "Shield",
@@ -20115,7 +20115,7 @@
   "sector": "AI",
   "description": "Anthropic model compared against OpenAI's new GPT-6.2 models on benchmarks.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "mtf": {
   "name": "MTF",
@@ -22383,7 +22383,7 @@
   "sector": "AI",
   "description": "Microsoft's AI assistant across its products.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "autopilot": {
   "name": "Autopilot",
@@ -26421,6 +26421,692 @@
   "name": "Newton Farm Ecology Park",
   "sector": "Geography",
   "description": "Park in Harrow, London; an Indian woman's body was found buried there.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "sabi": {
+  "name": "Sabi",
+  "sector": "Neurotechnology",
+  "description": "Neurotechnology startup that launched BrainLLM, decoding EEG signals into structured data.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "0glabs": {
+  "name": "0G Labs",
+  "sector": "AI",
+  "description": "Zero Gravity Labs; unveiled 0GM-2.0, a 35B-parameter model with 120M-token memory.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "blsinternational": {
+  "name": "BLS International",
+  "sector": "Business services",
+  "description": "Indian visa and citizen services outsourcer; appointed Scott Morrison as global advisor.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "iiflcapitalservices": {
+  "name": "IIFL Capital Services",
+  "sector": "Financial services",
+  "description": "Indian financial services firm; asset Fairfax may transfer to fund the IDBI deal.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "modernwealthmanagement": {
+  "name": "Modern Wealth Management",
+  "sector": "Wealth management",
+  "description": "US advisory firm; launched the AI-enabled Modern Confidence Score for clients.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "qwen": {
+  "name": "Qwen",
+  "sector": "AI",
+  "description": "Alibaba's AI model team; released the Qwen4-35B-A3B multimodal model.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "mythos": {
+  "name": "Mythos",
+  "sector": "AI",
+  "description": "Anthropic's advanced AI model; over a dozen Indian entities have access.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "medgemma2": {
+  "name": "MedGemma 2",
+  "sector": "AI",
+  "description": "Google's open healthcare AI that runs offline on phones and local computers.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "brainllm": {
+  "name": "BrainLLM",
+  "sector": "AI",
+  "description": "Sabi's language model that decodes EEG brain signals into structured information.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "agentanomalydetection": {
+  "name": "Agent Anomaly Detection",
+  "sector": "AI",
+  "description": "Google's tool for catching token misuse by AI agents on its enterprise platform.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "wizaidr": {
+  "name": "Wiz AIDR",
+  "sector": "Cloud security",
+  "description": "Wiz's AI detection and response capabilities for AI apps, agents and coding assistants.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "secace": {
+  "name": "Sec-ACE",
+  "sector": "Cybersecurity",
+  "description": "Cisco's open benchmark for testing autonomous AI agents on cybersecurity tasks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "ndmbench": {
+  "name": "NDM Bench",
+  "sector": "AI",
+  "description": "Scale AI and CSIS benchmark testing frontier models on nuclear policy scenarios.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "compass": {
+  "name": "COMPASS",
+  "sector": "Healthcare",
+  "description": "ASMBS's free online tool for comparing personalized obesity treatment options.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "modernconfidencescore": {
+  "name": "Modern Confidence Score",
+  "sector": "Wealth management",
+  "description": "Modern Wealth Management's AI questionnaire scoring client financial confidence.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "agentidentity": {
+  "name": "Agent Identity",
+  "sector": "Software",
+  "description": "Salesforce feature giving AI agents scoped access and permissions.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "agentmemory": {
+  "name": "Agent Memory",
+  "sector": "Software",
+  "description": "Salesforce feature capturing and sharing information across AI agents.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "cliptostudio": {
+  "name": "Clipto Studio",
+  "sector": "AI",
+  "description": "Clipto's local-first memory layer that indexes recordings for Claude and ChatGPT.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "0gm20": {
+  "name": "0GM-2.0",
+  "sector": "AI",
+  "description": "0G Labs' 35B-parameter model with up to 120 million tokens of memory.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "qwen435ba3b": {
+  "name": "Qwen4-35B-A3B",
+  "sector": "AI",
+  "description": "Alibaba's natively multimodal Mixture-of-Experts model released on Hugging Face.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "tj1600": {
+  "name": "TJ1600",
+  "sector": "Telecom equipment",
+  "description": "Tejas Networks' optical transport platform supporting up to 1.2 Tbps per channel.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "ether": {
+  "name": "Ether",
+  "sector": "AI",
+  "description": "Enterprise AI platform built by Zomato engineers and opened globally by Eternal.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "jswcombat": {
+  "name": "JSW Combat",
+  "sector": "Automotive",
+  "description": "JSW Motors' first vehicle, a plug-in hybrid SUV priced from Rs 40.99 lakh.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "lineo": {
+  "name": "LINEO",
+  "sector": "Electronics",
+  "description": "Panasonic's wiring device range launched under the Anchor by Panasonic brand.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "geminienterprise": {
+  "name": "Gemini Enterprise",
+  "sector": "AI",
+  "description": "Google Cloud's enterprise AI platform being deployed by Tech Mahindra.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "geminienterpriseagentplatform": {
+  "name": "Gemini Enterprise Agent Platform",
+  "sector": "AI",
+  "description": "Google platform hosting the Token Misuse detector in private preview.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "wizdefend": {
+  "name": "Wiz Defend",
+  "sector": "Cloud security",
+  "description": "Wiz's security product extended by AIDR to cover AI applications and agents.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "wizsecuritygraph": {
+  "name": "Wiz Security Graph",
+  "sector": "Cloud security",
+  "description": "Wiz's graph mapping cloud and AI assets for security analysis.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "wizguardrails": {
+  "name": "Wiz Guardrails",
+  "sector": "Cloud security",
+  "description": "Wiz feature blocking harmful model inputs and outputs inline.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "blueagent": {
+  "name": "Blue Agent",
+  "sector": "Cloud security",
+  "description": "Wiz tool helping teams confirm true positives and contain AI threats.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "agentcard": {
+  "name": "Agent Card",
+  "sector": "Cloud security",
+  "description": "Wiz record of an AI agent's intended purpose and real scope.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "clickhouse": {
+  "name": "ClickHouse",
+  "sector": "Data analytics",
+  "description": "Database used by Splunk for metrics analytics alongside log analytics.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "mcp": {
+  "name": "MCP",
+  "sector": "AI",
+  "description": "Model Context Protocol, the standard interface for agents reaching Splunk.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "gpt6cyber": {
+  "name": "GPT-6 Cyber",
+  "sector": "AI",
+  "description": "OpenAI model that topped Cisco's Sec-ACE CTF and exploitation tasks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "claudeopus55": {
+  "name": "Claude Opus 5.5",
+  "sector": "AI",
+  "description": "Anthropic model that led defense tasks on Cisco's Sec-ACE benchmark.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "claudefable51": {
+  "name": "Claude Fable 5.1",
+  "sector": "AI",
+  "description": "Anthropic model that led remediation tasks on Cisco's Sec-ACE benchmark.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "claudeopus5": {
+  "name": "Claude Opus 5",
+  "sector": "AI",
+  "description": "Anthropic model that outperformed MedGemma 2 on some medical benchmarks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "gemma4": {
+  "name": "Gemma 4",
+  "sector": "AI",
+  "description": "Google's open model family that MedGemma 2 is built on.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "qwen4": {
+  "name": "Qwen4",
+  "sector": "AI",
+  "description": "Alibaba's Qwen model family; Qwen4-35B-A3B released on Hugging Face.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "devinbots": {
+  "name": "Devin Bots",
+  "sector": "AI",
+  "description": "Cognition's planned product line funded by its $3 billion raise.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "mythosdefender": {
+  "name": "Mythos Defender",
+  "sector": "AI",
+  "description": "Anthropic's model variant that several hundred Indian entities can access.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "anchorbypanasonic": {
+  "name": "Anchor by Panasonic",
+  "sector": "Electronics",
+  "description": "Panasonic's Indian wiring devices brand launching the LINEO range.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "foundersfund": {
+  "name": "Founders Fund",
+  "sector": "Venture capital",
+  "description": "Investor leading Cognition's $3 billion funding round.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "avenir": {
+  "name": "Avenir",
+  "sector": "Venture capital",
+  "description": "Investor in Cognition's $3 billion funding round.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "commercetools": {
+  "name": "Commercetools",
+  "sector": "Software",
+  "description": "Commerce platform JD Sports partnered with for AI purchases.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "blockchaincom": {
+  "name": "Blockchain.com",
+  "sector": "Crypto",
+  "description": "Crypto firm that lent to Trump Media against Bitcoin collateral.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "coinbasecredit": {
+  "name": "Coinbase Credit",
+  "sector": "Crypto",
+  "description": "Coinbase's lending arm that lent to Trump Media against Bitcoin.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "ollama": {
+  "name": "Ollama",
+  "sector": "AI",
+  "description": "Platform hosting Google's MedGemma 2 models for local use.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "inferenceproviders": {
+  "name": "Inference Providers",
+  "sector": "AI",
+  "description": "Hugging Face service offering day-0 support for Qwen4.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "inferenceendpoints": {
+  "name": "Inference Endpoints",
+  "sector": "AI",
+  "description": "Hugging Face service offering day-0 support for Qwen4.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "transformers": {
+  "name": "transformers",
+  "sector": "AI",
+  "description": "Hugging Face library with day-0 support for Qwen4.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "llamacpp": {
+  "name": "llama.cpp",
+  "sector": "AI",
+  "description": "Open-source inference project with day-0 support for Qwen4.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "vllm": {
+  "name": "vLLM",
+  "sector": "AI",
+  "description": "Open-source inference engine with day-0 support for Qwen4.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "sglang": {
+  "name": "SGLang",
+  "sector": "AI",
+  "description": "Open-source inference framework with day-0 support for Qwen4.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "mlx": {
+  "name": "MLX",
+  "sector": "AI",
+  "description": "Apple's machine learning framework with day-0 support for Qwen4.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "openaicodex": {
+  "name": "OpenAI Codex",
+  "sector": "AI",
+  "description": "OpenAI's coding platform Salesforce plans to share context packs with.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "googlectf": {
+  "name": "Google CTF",
+  "sector": "Cybersecurity",
+  "description": "Google's capture-the-flag competition used in Cisco's Sec-ACE benchmark.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "dicectf": {
+  "name": "DiceCTF",
+  "sector": "Cybersecurity",
+  "description": "Capture-the-flag competition used in Cisco's Sec-ACE benchmark.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "seccon": {
+  "name": "SECCON",
+  "sector": "Cybersecurity",
+  "description": "Japanese capture-the-flag competition used in Cisco's Sec-ACE benchmark.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "githubsecurityadvisories": {
+  "name": "GitHub Security Advisories",
+  "sector": "Software",
+  "description": "GitHub's vulnerability database used for Sec-ACE remediation tasks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "musique": {
+  "name": "MuSiQue",
+  "sector": "AI",
+  "description": "Long-memory benchmark where 0G Labs' 0GM-2.0 scored 4.48 out of 5.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "conversationalmemorysparseattention": {
+  "name": "Conversational Memory Sparse Attention",
+  "sector": "AI",
+  "description": "0G Labs' method for pulling relevant information from built-in memory.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "cmsa": {
+  "name": "CMSA",
+  "sector": "AI",
+  "description": "0G Labs' Conversational Memory Sparse Attention method for long-memory models.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "androidauto": {
+  "name": "Android Auto",
+  "sector": "Automotive",
+  "description": "Google's in-car platform receiving Gemini Personal Intelligence.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "androidautomotive": {
+  "name": "Android Automotive",
+  "sector": "Automotive",
+  "description": "Google's car operating system expected to get Personal Intelligence.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "carplay": {
+  "name": "CarPlay",
+  "sector": "Automotive",
+  "description": "Apple's in-car platform where iPhone users gain Gemini in Google Maps.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "googlemaps": {
+  "name": "Google Maps",
+  "sector": "Technology",
+  "description": "Google's mapping service gaining Gemini for CarPlay users.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "gmail": {
+  "name": "Gmail",
+  "sector": "Technology",
+  "description": "Google's email service whose data Personal Intelligence can draw on.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "googlecalendar": {
+  "name": "Google Calendar",
+  "sector": "Technology",
+  "description": "Google's calendar service whose data Personal Intelligence can draw on.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "googlephotos": {
+  "name": "Google Photos",
+  "sector": "Technology",
+  "description": "Google's photo service whose data Personal Intelligence can draw on.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "googlesearch": {
+  "name": "Google Search",
+  "sector": "Technology",
+  "description": "Google's search service whose data Personal Intelligence can draw on.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "infoedgenaukri": {
+  "name": "Infoedge/Naukri",
+  "sector": "Internet",
+  "description": "Indian internet classifieds firm operating Naukri job portal.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "newmodellaunches": {
+  "name": "New model launches",
+  "sector": "AI",
+  "description": "Digest section covering new AI model releases.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "aiassistants": {
+  "name": "AI assistants",
+  "sector": "AI",
+  "description": "Digest section covering AI assistant products and partnerships.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "aiguardrails": {
+  "name": "AI guardrails",
+  "sector": "AI",
+  "description": "Digest section covering AI safety and security tools.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "aievals": {
+  "name": "AI evals",
+  "sector": "AI",
+  "description": "Digest section covering AI evaluation benchmarks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "aipersonalization": {
+  "name": "AI personalization",
+  "sector": "AI",
+  "description": "Digest section covering personalized AI features.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "aimemory": {
+  "name": "AI memory",
+  "sector": "AI",
+  "description": "Digest section covering AI memory and context tools.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "topgainers": {
+  "name": "Top Gainers",
+  "sector": "Markets",
+  "description": "Digest section listing top stock gainers.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "thedecoder": {
+  "name": "The Decoder",
+  "sector": "Media",
+  "description": "Technology news outlet covering AI developments.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "siliconangle": {
+  "name": "SiliconANGLE",
+  "sector": "Media",
+  "description": "Technology news outlet covering enterprise tech.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "modaes": {
+  "name": "Modaes",
+  "sector": "Media",
+  "description": "Spanish fashion and retail business news outlet.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "financebiggocom": {
+  "name": "finance.biggo.com",
+  "sector": "Media",
+  "description": "Financial news outlet covering technology and markets.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "googlefordevelopersblog": {
+  "name": "Google for Developers Blog",
+  "sector": "Media",
+  "description": "Google's developer blog announcing new tools and features.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "wizio": {
+  "name": "wiz.io",
+  "sector": "Media",
+  "description": "Wiz's official blog announcing security products.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "theelec": {
+  "name": "THE ELEC",
+  "sector": "Media",
+  "description": "Korean electronics industry news outlet.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "journalarta": {
+  "name": "JournalArta",
+  "sector": "Media",
+  "description": "Technology news outlet covering Google features.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "newsmedical": {
+  "name": "News-Medical",
+  "sector": "Media",
+  "description": "Medical and life sciences news outlet.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "pulse20": {
+  "name": "Pulse 2.0",
+  "sector": "Media",
+  "description": "Business news outlet covering product launches.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "citybiz": {
+  "name": "citybiz",
+  "sector": "Media",
+  "description": "Business news outlet covering company news.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source6": {
+  "name": "SOURCE 6",
+  "sector": "Media",
+  "description": "Digest source section.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source8": {
+  "name": "SOURCE 8",
+  "sector": "Media",
+  "description": "Digest source section.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source2": {
+  "name": "SOURCE 2",
+  "sector": "Media",
+  "description": "Digest source section.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source5": {
+  "name": "SOURCE 5",
+  "sector": "Media",
+  "description": "Digest source section.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source3": {
+  "name": "SOURCE 3",
+  "sector": "Media",
+  "description": "Digest source section.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source1": {
+  "name": "SOURCE 1",
+  "sector": "Media",
+  "description": "Digest source section.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source4": {
+  "name": "SOURCE 4",
+  "sector": "Media",
+  "description": "Digest source section.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "source7": {
+  "name": "SOURCE 7",
+  "sector": "Media",
+  "description": "Digest source section.",
   "first_added": "2026-12-04",
   "last_mentioned": "2026-12-04"
  }
