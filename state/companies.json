@@ -60,7 +60,7 @@
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -158,14 +158,14 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
   "sector": "Conglomerate",
   "description": "Indian conglomerate spanning energy, retail and telecom; majority owner of Jio Platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "bhartiairtel": {
   "name": "Bharti Airtel",
@@ -186,14 +186,14 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "walmart": {
   "name": "Walmart",
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "myntra": {
   "name": "Myntra",
@@ -361,7 +361,7 @@
   "sector": "Defence aerospace",
   "description": "Indian state-owned aircraft maker producing Tejas fighters; awaiting GE engines for deliveries.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "lupin": {
   "name": "Lupin",
@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "naukri": {
   "name": "Naukri",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "godigit": {
   "name": "Go Digit",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -2062,7 +2062,7 @@
   "sector": "E-commerce",
   "description": "Parent company of quick-commerce platform Blinkit.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "bernstein": {
   "name": "Bernstein",
@@ -2587,7 +2587,7 @@
   "sector": "IT services",
   "description": "Indian IT services firm; cited as a peer for Persistent Systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-05"
+  "last_mentioned": "2026-12-04"
  },
  "honeywellauto": {
   "name": "Honeywell Auto",
@@ -2790,14 +2790,14 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "accenture": {
   "name": "Accenture",
   "sector": "IT services",
   "description": "Consulting and technology firm; a founding partner in Anthropic's Critical Infrastructure Defense Program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "crowdstrike": {
   "name": "CrowdStrike",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3245,7 +3245,7 @@
   "sector": "Holding company",
   "description": "Holding company controlling the Tata group; reportedly in early talks with banks about a potential listing.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-04"
  },
  "birlasoft": {
   "name": "Birlasoft",
@@ -3448,7 +3448,7 @@
   "sector": "Healthcare",
   "description": "Runs hospitals and diagnostics chain SRL across India, Nepal, Dubai and Sri Lanka.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-13"
+  "last_mentioned": "2026-12-04"
  },
  "nomura": {
   "name": "Nomura",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -3840,7 +3840,7 @@
   "sector": "Banking",
   "description": "Private-sector bank taking deposits and lending to retail, small business and corporate customers.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-04"
  },
  "cholamandalaminvestment": {
   "name": "Cholamandalam Investment",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -5835,7 +5835,7 @@
   "sector": "Banking",
   "description": "Tamil Nadu-based private sector bank offering commercial banking, retail advances and treasury operations.",
   "first_added": "2026-10-19",
-  "last_mentioned": "2026-10-20"
+  "last_mentioned": "2026-12-04"
  },
  "hfcl": {
   "name": "HFCL",
@@ -7900,7 +7900,7 @@
   "sector": "Networking",
   "description": "Networking equipment maker; its president used personal AI agents to cut subscription costs.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "digitalsun": {
   "name": "Digital Sun",
@@ -10021,7 +10021,7 @@
   "sector": "Enterprise software",
   "description": "US enterprise software company whose platform hosts AI agent deployments at customers.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "lulasarmy": {
   "name": "Lula's Army",
@@ -11687,7 +11687,7 @@
   "sector": "Electronics",
   "description": "Japanese electronics group whose unit said a member uploaded HR data on 334,000 people to banned AI.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-04"
  },
  "cityunionbank": {
   "name": "City Union Bank",
@@ -12758,7 +12758,7 @@
   "sector": "AI",
   "description": "Developer of the Devin coding agent and the FrontierCode benchmark.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-04"
  },
  "robinson": {
   "name": "Robinson",
@@ -14186,7 +14186,7 @@
   "sector": "Grocery delivery",
   "description": "US grocery delivery platform being acquired by DoorDash at $65.00 per share.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "petronetlng": {
   "name": "Petronet LNG",
@@ -18960,7 +18960,7 @@
   "sector": "Consumer goods",
   "description": "Reliance's FMCG arm selling Campa and Independence biscuits, with FY26 gross sales of Rs 22,000 crore.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "bharatsemi": {
   "name": "Bharat Semi",
@@ -19107,7 +19107,7 @@
   "sector": "Electronics manufacturing",
   "description": "Indian EMS company making PCBs and box-build electronics for auto, industrial and defence clients.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "rhimagnesitaindia": {
   "name": "RHI Magnesita India",
@@ -25533,7 +25533,7 @@
   "sector": "AI",
   "description": "US company providing data labelling and post-training services for AI models.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-04"
  },
  "openevidence": {
   "name": "OpenEvidence",
@@ -25575,7 +25575,7 @@
   "sector": "Financial services",
   "description": "Canadian investment group buying a controlling stake in India's IDBI Bank.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-04"
  },
  "salesforceventures": {
   "name": "Salesforce Ventures",
@@ -25652,7 +25652,7 @@
   "sector": "Defence electronics",
   "description": "German defence electronics firm transferring helicopter obstacle-avoidance design and manufacturing IP to HAL.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "pinakaaerospace": {
   "name": "PINAKA Aerospace",
@@ -25666,7 +25666,7 @@
   "sector": "Telecom",
   "description": "Egyptian telecom operator that deployed Tejas Networks' optical transport platform on its network.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "mps": {
   "name": "MPS",
@@ -25954,5 +25954,40 @@
   "description": "Builds a context engine for AI coding agents; co-founder Peter Werry spoke at an AI Engineer workshop.",
   "first_added": "2026-12-03",
   "last_mentioned": "2026-12-03"
+ },
+ "aside": {
+  "name": "Aside",
+  "sector": "AI",
+  "description": "Startup building an AI browser agent, raised a $6 million seed round.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "clipto": {
+  "name": "Clipto",
+  "sector": "AI",
+  "description": "Startup offering Clipto Studio, a local-first memory layer for Claude and ChatGPT.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "irel": {
+  "name": "IREL",
+  "sector": "Mining",
+  "description": "Indian state-run miner of rare earths, planning to source samples from Vietnam.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "jswmotors": {
+  "name": "JSW Motors",
+  "sector": "Automotive",
+  "description": "JSW group's new automaker, launched the Combat plug-in hybrid SUV.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "cromptongreavesconsumerelectricals": {
+  "name": "Crompton Greaves Consumer Electricals",
+  "sector": "Consumer durables",
+  "description": "Indian maker of fans, pumps, geysers and lighting; its group CFO resigned.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
  }
 }
