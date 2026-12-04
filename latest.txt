@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 20.89 | 3 Dec 2026 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,29,940 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,648.50 (+0.16%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹48,40,116 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $52,047 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹48,54,602 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $52,137 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -13,25 +13,33 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   04 Dec 2026 | https://www.thefastmode.com/technology-solutions/51683-accenture-jio-platforms-to-form-480-million-jv-focused-on-autonomous-enterprise-operations
-  • Jio Platforms and Accenture agreed a 50:50 joint venture, each committing $240 million, to sell autonomous enterprise AI products in the US and Europe from mid-to-late 2027. ¶ • Motilal Oswal estimates the JV could reach $2-3 billion in annual revenue, about 5% of the roughly $50 billion global OSS/BSS market. ¶ • That revenue run-rate could support a $12-18 billion enterprise value for the JV, implying ₹60-90 per share of optional value for Jio Platforms. ¶ • The JV will first build products with Reliance group companies for telecom, retail and commerce, and energy, then adapt them for outside customers. ¶ • Senthil Ramani, previously Accenture's chief offerings and products officer, will become CEO of the new company when it is formed. ¶ ↗ thefastmode.com|https://www.thefastmode.com/technology-solutions/51683-accenture-jio-platforms-to-form-480-million-jv-focused-on-autonomous-enterprise-operations ;; linkedin.com|https://www.linkedin.com/pulse/us-markets-jio-platforms-maharashtra-drought-nvidia-saga-unfolds-mn2rf ;; tradingview.com|https://www.tradingview.com/news/moneycontrol:2bf96d372094b:0-buy-jio-platforms-target-of-rs-1515-motilal-oswal/ ;; americanbazaaronline.com|https://americanbazaaronline.com/2026/12/03/accenture-and-jio-joint-venture-to-provide-enterprise-autonomy-493683/
+  • Jio Platforms and Accenture agreed a 50:50 joint venture, each committing US$240 million in initial capital for a total of US$480 million. ¶ • The new company will build autonomous operations software for telecom, retail and energy, starting with customers in the US and Europe and expected to be operational by mid-to-late 2027. ¶ • Senthil Ramani, previously Accenture's chief offerings and products officer, will be appointed CEO of the venture when it is formed. ¶ • Motilal Oswal estimates the JV could unlock US$2-3 billion in annualized revenue, about 5% of a roughly US$50 billion global OSS/BSS opportunity, supporting a US$12-18 billion valuation. ¶ • The brokerage sees incremental equity value of INR60-90 per share for Jio Platforms from the JV and reiterated its BUY rating with an unchanged target of INR1,515. ¶ ↗ thefastmode.com|https://www.thefastmode.com/technology-solutions/51683-accenture-jio-platforms-to-form-480-million-jv-focused-on-autonomous-enterprise-operations ;; tradingview.com|https://www.tradingview.com/news/moneycontrol:2bf96d372094b:0-buy-jio-platforms-target-of-rs-1515-motilal-oswal/ ;; americanbazaaronline.com|https://americanbazaaronline.com/2026/12/03/accenture-and-jio-joint-venture-to-provide-enterprise-autonomy-493683/ ;; developingtelecoms.com|https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21230-jio-platforms-and-accenture-form-jv-to-automate-enterprise-operations.html
 
 - Outlook: Bullish
   2026-12-04 |
-  §VIEW§{"stance": "bullish", "text": "The Accenture JV gives Jio Platforms a capital-light route into US and European enterprise software, with Motilal Oswal flagging $2-3 billion potential annual revenue and Rs 60-90 per share optional value. Execution and converting Accenture's clients into recurring contracts decide the payoff."}
+  §VIEW§{"stance": "bullish", "text": "The JV pairs Jio's proven software stack with Accenture's US and Europe client reach at low capital cost. Motilal Oswal's US$2-3 billion revenue estimate, not yet in forecasts, adds optionality."}
 
 [Reliance Intelligence]
 
 [Reliance]
 
+- ~
+  03 Dec 2026 | https://www.marketsmojo.com/news/stocks-in-action/reliance-industries-sees-heavy-call-option-activity-ahead-of-december-expiry-4282557
+  • Reliance's Jio Platforms and Accenture will form an equally owned AI company, each committing an initial USD 240 million for USD 480 million total. ¶ • The venture targets autonomous enterprise operations in telecom, retail and commerce, and energy, and is expected to become operational between mid-2027 and late 2027. ¶ • Call options activity concentrated at the ₹1,400 strike expiring 29 December 2026, with 4,947 contracts traded and open interest of 26,912 contracts. ¶ • Reliance shares closed at ₹1,347.10, down 0.19%, while the broader oil sector fell 0.25% and the Sensex rose 0.05%. ¶ • MarketsMOJO rates Reliance a Mojo Score of 52.0, a Hold, upgraded from Sell on 2 November 2026, with market capitalisation of ₹18,23,915.07 crores. ¶ ↗ marketsmojo.com|https://www.marketsmojo.com/news/stocks-in-action/reliance-industries-sees-heavy-call-option-activity-ahead-of-december-expiry-4282557 ;; ad-hoc-news.de|https://www.ad-hoc-news.de/boerse/news/corporate-news/reliance-industries-stock-joins-usd-480-million-ai-venture/70609539
+
+- Outlook: Neutral
+  2026-12-04 |
+  §VIEW§{"stance": "neutral", "text": "The USD 480 million AI venture with Accenture is a long-dated bet, operational only from mid-2027 to late 2027. Near-term signals split: options positioning implies about 4% upside, but the Hold rating and price below the 5-day average cap conviction."}
+
 [Flipkart]
 
 - ~
   03 Dec 2026 | https://www.pymnts.com/personnel/2026/walmarts-flipkart-names-blackrock-vet-rohit-bhagat-ceo/
-  • Flipkart named Rohit Bhagat, former BlackRock Asia-Pacific chairman and PhonePe board chair, as Executive Chair and CEO effective late February 2027. ¶ • Bhagat replaces Kalyan Krishnamurthy, who leaves on December 4, 2026 after more than a decade; Balaji Thiagarajan runs the company with the board until then. ¶ • Flipkart's loss was about ₹8,468 crore for FY26, and Walmart wants EBITDA breakeven by the end of FY27, with the listing now likely pushed to 2028. ¶ • Walmart will buy back shares from current employees, letting them sell around 14.3% of vested holdings, though actual participation could be capped at 5-8%. ¶ • Flipkart is shifting director-level-and-above pay toward higher fixed salaries and bonuses from April, reducing the ESOP share of compensation. ¶ ↗ pymnts.com|https://www.pymnts.com/personnel/2026/walmarts-flipkart-names-blackrock-vet-rohit-bhagat-ceo/ ;; startupfortune.com|https://startupfortune.com/walmart-picks-ex-blackrock-executive-rohit-bhagat-to-run-flipkart-as-ipo-slips/ ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/business/india-business/flipkart-puts-fin-veteran-rohit-bhagat-in-drivers-seat/articleshow/136433915.cms ;; linkedin.com|https://www.linkedin.com/pulse/tech3-flipkart-picks-rohit-bhagat-ceo-offers-employees-payday-jxrac
+  • Flipkart named Rohit Bhagat, ex-BlackRock Asia-Pacific chairman, as Executive Chair and Group CEO, effective late February 2027, replacing Kalyan Krishnamurthy. ¶ • Krishnamurthy's last working day is December 4, 2026, after more than a decade; Chief Product and Technology Officer Balaji Thiagarajan runs the company with the board until Bhagat starts. ¶ • Flipkart's loss was about ₹8,468 crore for FY26, and Walmart wants EBITDA breakeven by the end of FY27, with the listing likely pushed to 2028. ¶ • Walmart will buy back shares from current employees, letting them sell around 14.3% of vested holdings, though actual participation could be capped at 5-8%; former employees are excluded. ¶ • Flipkart is shifting director-level and above pay toward higher fixed salaries and bonuses from April, reducing reliance on ESOPs, and wants ESOP liquidity to become an annual event tied to performance targets. ¶ ↗ pymnts.com|https://www.pymnts.com/personnel/2026/walmarts-flipkart-names-blackrock-vet-rohit-bhagat-ceo/ ;; startupfortune.com|https://startupfortune.com/walmart-picks-ex-blackrock-executive-rohit-bhagat-to-run-flipkart-as-ipo-slips/ ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/business/india-business/flipkart-puts-fin-veteran-rohit-bhagat-in-drivers-seat/articleshow/136433915.cms ;; linkedin.com|https://www.linkedin.com/pulse/tech3-flipkart-picks-rohit-bhagat-ceo-offers-employees-payday-jxrac
 
 - Outlook: Neutral
   2026-12-04 |
-  §VIEW§{"stance": "neutral", "text": "The CEO pick signals Walmart wants profitability and discipline before any listing, with breakeven targeted by FY27. But the IPO slips to 2028 and quick-commerce competition stays unresolved, so the flow splits."}
+  §VIEW§{"stance": "neutral", "text": "Walmart's pre-IPO hire and ESOP buyback point to a listing path, but the Rs 8,468 crore FY26 loss and 2028 listing talk show profit is still far off. The IPO timing and quick-commerce spending split the picture."}
 
 [Zomato]
 
@@ -45,23 +53,28 @@ SOURCE 6: Watchlist (headlines + summary)
 
 [HAL]
 
-- ~
-  03 Dec 2026 | https://www.electronicsforyou.biz/industry-buzz/hensoldt-to-deepen-india-presence-with-tech-transfers-and-a-software-centre-in-bengaluru/
-  • HAL hit a 52-week high of ₹5507, up 23.09% over a year while the Sensex fell 1.85%, with market cap at ₹3,64,215 crores. ¶ • India offered HAL's Tejas light combat aircraft and DRDO's Akash surface-to-air missile system to the Philippines, which is in talks for a follow-on BrahMos order. ¶ • Hensoldt is working with HAL on an obstacle avoidance system for helicopters and will transfer design, intellectual property rights and export rights to HAL. ¶ • HAL reported flat results in September 2026; ROCE for the half-year was 29.03% and non-operating income was 38.51% of profit before tax. ¶ • HAL CMD Ravi K called technology sovereignty a strategic national priority, naming propulsion, avionics and advanced materials as dependency gaps to close. ¶ ↗ electronicsforyou.biz|https://www.electronicsforyou.biz/industry-buzz/hensoldt-to-deepen-india-presence-with-tech-transfers-and-a-software-centre-in-bengaluru/ ;; marketsmojo.com|https://www.marketsmojo.com/news/stocks-in-action/hindustan-aeronautics-ltd-hits-new-52-week-high-at-rs5507-4282651 ;; livemint.com|https://www.livemint.com/news/india/after-brahmos-the-philippines-eyes-tejas-akash-missiles-and-upi-11796297746610.html ;; indianmasterminds.com|https://indianmasterminds.com/news/hal-technology-sovereignty-indigenous-defence-innovation-india-255334/
+- CMD, Hindustan Aeronautics Limited K Ravi gets additional charge
+  03 Dec 2026 | https://whispersinthecorridors.com/news/cmd-hindustan-aeronautics-limited-k-ravi-gets-additional-charge
 
-- Outlook: Neutral
-  2026-12-04 |
-  §VIEW§{"stance": "neutral", "text": "Export interest in Tejas and Hensoldt's technology transfer support the order pipeline, but flat September 2026 results and premium valuation at 8.3 times book cap the upside. The split is between new export demand and weak near-term earnings."}
+- India signs ₹2,312 crore deal with HAL for eight Dornier aircraft for Coast Guard
+  03 Dec 2026 | https://ddnews.gov.in/en/india-signs-%E2%82%B92312-crore-deal-with-hal-for-eight-dornier-aircraft-for-coast-guard/
+
+- Hensoldt To Deepen India Presence With Tech Transfers and A Software Centre in Bengaluru
+  03 Dec 2026 | https://www.electronicsforyou.biz/industry-buzz/hensoldt-to-deepen-india-presence-with-tech-transfers-and-a-software-centre-in-bengaluru/
+  Hensoldt is also with Hindustan Aeronautics Limited (HAL) on an obstacle avoidance system to improve helicopter safety.
+
+- Broad-Based Technical Strength Lifts Hindustan Aeronautics Ltd to 52-Week High of Rs 5447.2
+  03 Dec 2026 | https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmIwV1FvZWdUbkwybDFfUkJ2YTFUemZDdVpHbi01VmhnVDRWTmZfd3MwNUtOT1phbWVYSUZmNUJvUm00Z3NPclpQVjd0R0NJU28taVgxNzhWbGhlaTgwVFM5Wi1VemRQU3JtUlpiVGxPOTZuNkkzUW54MFg5WXAtOUxVWVpGb19PRDhIUTE3N3diNzBZRGxzejFQOWd2ajFUeHluWG1NWkgzYk85dFdJckdldXR4WTA?oc=5
 
 [Tejas Networks]
 
 - ~
-  03 Dec 2026 | https://tele.net.in/national-news/tejas-networks-rolls-out-optical-transport-solution-on-telecom-egypts-live-network-12861706
-  • Tejas Networks deployed its TJ1600 optical transport platform on Telecom Egypt's live network after validating 400 Gbps transmission performance against technical specifications. ¶ • The TJ1600 supports up to 1.2 Tbps per channel and includes OTN Digital Cross-Connect and ROADM-based optical networking, per the company's regulatory filing. ¶ • The deployment follows a March 2024 memorandum with Telecom Egypt, Egypt's IT Industry Development Agency and the National Telecom Institute covering rural broadband, training and local manufacturing. ¶ • Tata Sons' board approved about ₹1,800 crore for Tejas Networks by March 2027, part of a ₹29,200 crore infusion into four group companies, according to an ANI report citing unnamed sources. ¶ • Tejas Networks shares surged 11.89% on the BSE after Tata Sons set in motion a plan to list the holding company in compliance with an RBI mandate. ¶ ↗ tele.net.in|https://tele.net.in/national-news/tejas-networks-rolls-out-optical-transport-solution-on-telecom-egypts-live-network-12861706 ;; menafn.com|https://menafn.com/1112058563/Tejas-Networks-High-Capacity-Optical-Transport-Solution-Goes-Live-on-Telecom-Egypt-Network ;; telecomtalk.info|https://telecomtalk.info/tejas-optical-platform-live-on-telecom-egypt/1014671/ ;; businessupturn.com|https://businessupturn.com/finance/stock-market/tejas-networks-in-focus-as-tata-sons-approves-rs29-200-crore-infusion-air-india-rs23-000-crore-agratas-up-to-rs4-000-crore/
+  03 Dec 2026 | https://scanx.trade/stock-market-news/companies/tejas-networks-deploys-high-capacity-optical-solution-telecom-egypt/57742158
+  • Tejas Networks deployed its TJ1600 optical transport platform on Telecom Egypt's live network after validating 400 Gbps transmission performance. ¶ • The TJ1600 supports up to 1.2Tbps per channel, giving Telecom Egypt headroom to upgrade capacity without replacing hardware. ¶ • Telecom Egypt is investing in its national backbone to meet broadband and cloud demand under Egypt Vision 2030. ¶ • Telecom Egypt CTO Ismail Saeed said the solution met technical requirements and provided scalability under live traffic. ¶ • Tejas EVP Sanjay Malik said the deployment is a milestone for the TJ1600 portfolio. ¶ ↗ scanx.trade|https://scanx.trade/stock-market-news/companies/tejas-networks-deploys-high-capacity-optical-solution-telecom-egypt/57742158 ;; tele.net.in|https://tele.net.in/national-news/tejas-networks-rolls-out-optical-transport-solution-on-telecom-egypts-live-network-12861706
 
 - Outlook: Bullish
   2026-12-04 |
-  §VIEW§{"stance": "bullish", "text": "The live Telecom Egypt deployment with 400 Gbps validation gives Tejas a named overseas reference for its optical platform. Reported Tata Sons capital and the listing move add funding and group attention, though the Rs 1,800 crore remains unconfirmed by the company."}
+  §VIEW§{"stance": "bullish", "text": "A live-network win at Telecom Egypt validates Tejas' 400 Gbps gear and opens upgrade room to 1.2Tbps per channel. That supports its optical export story, though the filing gives no contract value."}
 
 [Dmart]
 
@@ -75,35 +88,35 @@ SOURCE 6: Watchlist (headlines + summary)
 
 [Godigit Insurance]
 
-[Infoedge/Naukri]
-
 - ~
-  03 Dec 2026 | https://univest.in/blogs/fno-stocks-under-rs-2000
-  • Info Edge grew September 2026 quarter net profit 87.0% to ₹649.77 crore on revenue up 37.7%, with almost no debt. ¶ • FY26 revenue rose 10.7% to ₹4,343.29 crore and net profit rose 34.6% to ₹1,762.84 crore. ¶ • Info Edge trades at a P/E ratio of 34.86, far below its internet industry average, and 1.67 times book value. ¶ • The company is the largest by market value among four F&O stocks under ₹2000 at ₹77,128 crore, with founders holding 37.19%. ¶ • Its 3.82% return on equity is low because much of book value sits in investments whose value can swing. ¶ ↗ univest.in|https://univest.in/blogs/fno-stocks-under-rs-2000
+  03 Dec 2026 | https://www.cnbctv18.com/personal-finance/digit-lifes-self-employed-customers-jump-64-vehicle-value-can-replace-income-proof-20047094.htm/amp
+  • Go Digit Life Insurance's gross written premium, including inward reinsurance, rose 41% year on year to ₹1,212 crore in the six months ended September 2026. ¶ • Self-employed customers in retail term insurance grew 64% year on year in the first half of FY27 and made up 46% of that customer base. ¶ • The insurer now lets eligible applicants use a vehicle's insured declared value (IDV) instead of income documents to apply for term insurance. ¶ • Retail term policies with coverage above ₹1 crore rose to 24.7% of the portfolio from 19.5% a year earlier. ¶ • Average death claim settlement time fell to 4.6 days from 5.3 days, with 94% of death claims settled within seven days. ¶ ↗ cnbctv18.com|https://www.cnbctv18.com/personal-finance/digit-lifes-self-employed-customers-jump-64-vehicle-value-can-replace-income-proof-20047094.htm/amp
 
 - Outlook: Bullish
   2026-12-04 |
-  §VIEW§{"stance": "bullish", "text": "Profit rose 87.0% in the September quarter on 37.7% revenue growth, with almost no debt and a P/E of 34.86 below its industry. The low 3.82% return on equity and investment-linked book value are the main caveats."}
+  §VIEW§{"stance": "bullish", "text": "Premium up 41% to Rs 1,212 crore and self-employed term customers up 64% show strong, broadening distribution. Faster claims at 4.6 days and quicker issuance support retention and trust."}
+
+[Infoedge/Naukri]
 
 [Bitcoin]
 
 - ~
   04 Dec 2026 | https://finance.yahoo.com/markets/crypto/articles/elizabeth-warren-wont-tell-bitcoin-023000526.html
-  • Bitcoin fell below $51,000 on Thursday, down 11% in a day and nearly $1.5 trillion from its record high, after the NSA warned AI advances threaten encryption. ¶ • The NSA told operators of sensitive government systems to immediately accelerate the switch to quantum-proof encryption, citing recent AI discoveries affecting some encryption now in use. ¶ • Eight tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call to move to NIST post-quantum cryptography standards. ¶ • Cloudflare CEO Matthew Prince said to assume anything using RSA or Elliptic Curve cryptography is affected, and Cloudflare stock jumped 13% to a record close. ¶ • Crypto-linked stocks fell: Strategy sank 15%, Coinbase fell nearly 10%, and Robinhood slipped 3%, while cybersecurity stocks gained 10% to 18%. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/elizabeth-warren-wont-tell-bitcoin-023000526.html ;; fortune.com|https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/article/bitcoin-is-crashing-cybersecurity-stocks-are-soaring-jensen-huang-is-under-fire--and-wall-street-is-getting-spooked-by-a-chilling-warning-153409931.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html
+  • Bitcoin fell below $51,000 on Thursday, down over 11% in a day and its lowest price since August 2024, after the NSA warned AI advances threaten encryption. ¶ • The NSA, White House and Department of Homeland Security issued a joint statement urging operators to immediately accelerate the switch to post-quantum encryption standards. ¶ • Eight tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorsed the call to migrate to NIST post-quantum cryptography standards. ¶ • Cloudflare CEO Matthew Prince said anything using RSA or Elliptic Curve cryptography would be affected, and Cloudflare stock jumped 13% to a record close. ¶ • Strategy, the biggest corporate bitcoin owner, sank 15% Thursday while Coinbase fell nearly 10% and Robinhood slipped 3%. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/elizabeth-warren-wont-tell-bitcoin-023000526.html ;; fortune.com|https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/article/bitcoin-is-crashing-cybersecurity-stocks-are-soaring-jensen-huang-is-under-fire--and-wall-street-is-getting-spooked-by-a-chilling-warning-153409931.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html
 
 - Outlook: Bearish
   2026-12-04 |
-  §VIEW§{"stance": "bearish", "text": "The NSA warning and Big Tech's joint call to upgrade encryption sparked a 14% Bitcoin drop to a two-year low, with no evidence of a current crack. Investors are pricing in costly future protocol upgrades."}
+  §VIEW§{"stance": "bearish", "text": "The NSA and Big Tech warning on encryption, plus a 14% bitcoin drop to a two-year low, shows fear driving the market. No hack occurred, but the threat timeline has shortened."}
 
 [Gold]
 
 - ~
   03 Dec 2026 | https://fortune.com/article/current-price-of-gold-12-03-2026/
-  • Spot gold rose 1.99% to near $3,732.70 an ounce Thursday, climbing above $3,700 on renewed safe-haven demand ahead of Friday's November jobs report. ¶ • Bank of America cut its 2027 average gold forecast 7.8% to $4,438 an ounce, saying prices need the Fed's tightening cycle to end before returning to $5,000. ¶ • Bitcoin fell more than 10% to $53,469 after an NSA warning on quantum threats to encryption, pushing safe-haven money into gold. ¶ • ADP showed US private employers added 76,000 jobs in November, below the 80,000 expected, while October's figure was revised down to 67,000. ¶ • Funds cut net long gold positions by just 4% in the week to November 24 despite an 8% price drop, which Saxo's Ole Hansen called a sign of selling exhaustion. ¶ ↗ fortune.com|https://fortune.com/article/current-price-of-gold-12-03-2026/ ;; kitco.com|https://www.kitco.com/news/article/2026-12-03/gold-faces-challenging-road-back-5000-bofas-michael-widmer ;; finance.yahoo.com|https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-december-3-2026-gold-prices-firm-ahead-of-tomorrows-employment-report-121909968.html ;; fxempire.com|https://www.fxempire.com/forecasts/article/gold-holds-near-3650-as-funds-barely-cut-longs-through-novembers-slide-1649412
+  • Spot gold rose 1.99% to $3,732.70 an ounce Thursday, extending its recovery from November losses despite expectations of another Fed rate hike next week. ¶ • Bank of America cut its 2027 average gold forecast 7.8% to $4,438 an ounce, saying prices may not return to $5,000 until late 2027 or 2028. ¶ • Funds cut their net long gold position by just 4% in the week to November 24 even as gold fell nearly 8%, suggesting selling may be exhausting. ¶ • US services PMI rose to 55.8 in November from 54.5, but the employment index fell to 48.9 from 51.4, signaling weaker hiring. ¶ • An oil tanker exploded after striking a sea mine near the Strait of Hormuz, keeping safe-haven demand for gold alive. ¶ ↗ fortune.com|https://fortune.com/article/current-price-of-gold-12-03-2026/ ;; kitco.com|https://www.kitco.com/news/article/2026-12-03/gold-faces-challenging-road-back-5000-bofas-michael-widmer ;; fxempire.com|https://www.fxempire.com/forecasts/article/gold-holds-near-3650-as-funds-barely-cut-longs-through-novembers-slide-1649412 ;; kitco.com|https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth
 
-- Outlook: Bullish
+- Outlook: Neutral
   2026-12-04 |
-  §VIEW§{"stance": "bullish", "text": "Gold jumped 1.99% to $3,732.70 on safe-haven demand and a Bitcoin selloff, while funds barely cut longs through an 8% drop. BofA still sees a 2027 average of $4,438, so the Fed's December hike path caps gains."}
+  §VIEW§{"stance": "neutral", "text": "Gold's rebound and resilient fund positioning support prices, but a likely Fed hike and BofA's forecast cut cap gains. The split is between safe-haven demand and restrictive monetary policy."}
 
 ============================================================
 
@@ -115,13 +128,13 @@ SOURCE 8: AI News
   04 Dec 2026 | https://huggingface.co/blog/qwen4
   • Alibaba's Qwen team released Qwen4-35B-A3B on Hugging Face, a natively multimodal Mixture-of-Experts model under Apache-2.0. ¶ • The model has about 35B main parameters, 3.8B active per token, and 20.5B per-layer n-gram embedding parameters, roughly 56B total. ¶ • It accepts native text, image, and video inputs with a 1M token context window and 256 routed experts. ¶ • Day-0 support shipped across transformers, llama.cpp, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints, with BF16, FP8, OMLX, and GGUF checkpoints. ¶ • MTP speculative decoding with 3 draft tokens raised generation speed 22% on an Apple Silicon M5 with the Q4 quant.
 
+[TestingCatalog] MiniMax rolls out 3T-parameter M4 model on APIs and Code
+  03 Dec 2026 | https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/
+  • MiniMax is rolling out M4, a 3T-class open-weight flagship model, on its API, M Plan, and paid MiniMax Code plans, with weights to follow. ¶ • M4 has 3 trillion total parameters and a 1M-token context window, built with large-scale reinforcement learning for long-horizon coding in large codebases. ¶ • Developers call it via the ID MiniMax-M4 through Anthropic-compatible or OpenAI-compatible endpoints, with an effort parameter defaulting to max and thinking that cannot be switched off. ¶ • M4 costs $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cache reads, roughly five times M3.1-Flash's $0.15, $0.60 and $0.015. ¶ • In MiniMax Code, M4 sits atop the model picker with an Upgrade label, while M3.1-Flash stays the default and MiniMax has not said when the weights will arrive.
+
 [The Decoder] Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers
   03 Dec 2026 | https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/
   • Google released MedGemma 2, an open healthcare AI built on Gemma 4, with two versions: MedGemma 2 26B for servers or local computers and MedGemma 2 E4B that runs fully offline on phones, tablets, or laptops. ¶ • MedGemma 2 26B activates 4 billion parameters per query, and both models outperform their Gemma 4 counterparts on all four benchmarks. ¶ • The models can spot missing information, call tools, analyze electronic health records, generate code for medical calculations, search literature and guidelines, and cite sources. ¶ • Older frontier models like Claude Opus 5 and GPT-5.6 Sol outperformed MedGemma 2 on some medical benchmarks, sometimes by wide margins, though Google positions it as an efficient local alternative for fine-tuning. ¶ • Both models are available now on Hugging Face, Ollama, and Google Cloud under Google's Health AI Developer Foundations terms, with source code under Apache 2.0, but developers must get regulatory approvals and remain responsible for outputs.
-
-[Hugging Face] Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
-  03 Dec 2026 | https://huggingface.co/blog/allenai/molmo3
-  • Molmo 3 is an open vision-language model family that adds 3D scene geometry understanding, 3D grounding, and spatial and embodied reasoning to Molmo 2's image and video capabilities. ¶ • It outperforms closed models Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction, and leads evaluated vision-language models on 2D and 3D multi-view pointing benchmarks. ¶ • The 4B and 8B models, their training data, and training code are released openly, trained in two stages on 22.32 million unique examples. ¶ • Molmo 3 builds on MolmoPoint's attention-based pointing architecture and adds native segmentation via a mask token, plus depth map input and a confidence threshold for grounding. ¶ • It matters for robotics, augmented reality, and 3D reconstruction, where Molmo 3 4B matches similarly sized Qwen models on robot manipulation benchmarks and performs better on spatially challenging tasks.
 
 [[AI assistants]]
 
@@ -133,9 +146,9 @@ SOURCE 8: AI News
   03 Dec 2026 | https://www.adweek.com/commerce/instacart-opens-up-ads-in-ai-assistant-clementine/
   • Instacart is launching ads inside Clementine, its AI assistant that fully rolled out to the U.S. and Canada in September. ¶ • Clementine helps shoppers find recipes, make grocery lists, reorder products, and find deals and discounts. ¶ • The assistant draws on Instacart's data from 1.6 billion lifetime orders and 2 billion products sold on the platform. ¶ • Since the broader rollout, Instacart says AI sessions within messages grew 4X and daily sessions with orders grew 5X. ¶ • Instacart is the latest retail player to push ads into an AI shopping assistant, a signal of where ad budgets may move next.
 
-[매일경제] South Korean Startup Readies Click, an AI Assistant That Operates Phones Directly
-  03 Dec 2026 | https://www.mk.co.kr/en/it/12225277
-  • MementoAI will launch Click, an Android AI assistant that reads and directly operates phone screens, this month after beta testing with 1,000 pre-registered users from Dec. 3. ¶ • CEO Kim Ji-san says cloud-based assistants like Meta's Muse risk being blocked by platforms such as Naver and Kakao, while Click's commands originate from the user's own phone IP. ¶ • MementoAI built its own engine, Sight 3.2, optimized for 10 Korean apps including KakaoTalk, Kakao T, Coupang, Baedal Minjok and Toss, and it can infer unoptimized apps' structure. ¶ • In testing, Click reliably sent emails, texts and KakaoTalk messages and completed a Baedal Minjok order and payment, but two-way calls still need work. ¶ • Click launches free on Google Play by year-end, with iOS and desktop to follow, and MementoAI is raising 20 billion won to cover LLM token costs toward a goal of 5 million users in six months.
+[Fashion United] John Lewis, M&S and JD Sports join OpenAI's Dots AI assistant launch in the UK
+  03 Dec 2026 | https://fashionunited.uk/news/business/john-lewis-m-s-and-jd-sports-join-openais-dots-ai-assistant-launch-in-the-uk/2026120391707
+  • OpenAI began rolling out Dots, its personal AI assistant in ChatGPT, to UK Plus and Pro subscribers aged 18 and over on Tuesday. ¶ • UK launch partners include John Lewis, Marks & Spencer, JD Sports, Tesco, MoneySuperMarket, Checkatrade and OpenTable. ¶ • Dots uses its own cloud computer and connected apps to research, compare options and follow through on tasks between conversations. ¶ • OpenAI's examples include three John Lewis Christmas gifts under 80 pounds and retro trainers at JD Sports under 150 pounds a pair. ¶ • The launch follows Meta's Muse, which went live in the UK on November 23 with JD Sports and M&S as partners.
 
 [[AI guardrails]]
 
@@ -147,23 +160,19 @@ SOURCE 8: AI News
   03 Dec 2026 | https://www.wiz.io/blog/wiz-aidr
   • Wiz launched AIDR, a set of capabilities within Wiz Defend built on the Wiz Security Graph, to extend detection and response to AI applications, agents, and coding assistants. ¶ • Wiz AIDR discovers and inventories AI across cloud, SaaS applications, CI/CD systems, and agentic endpoints, then maps that inventory on the Wiz Security Graph. ¶ • The Wiz AI Security Agent reconstructs each agent's architecture, records its intended purpose on the Agent Card, and flags where its real scope exceeds that purpose. ¶ • Wiz Guardrails blocks harmful model inputs and outputs inline through existing AI gateways, covering prompt injection, sensitive data leaks, and unauthorized tool calls and MCP commands. ¶ • The Blue Agent helps teams confirm true positives and contain threats fast, tracing prompt injection back to the misconfigured agent or overly broad system prompt and down to the underlying code.
 
-[Google for Developers Blog] Catch token misuse with Agent Anomaly Detection
-  03 Dec 2026 | https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/
-  • Google added a Token Misuse detector to Agent Anomaly Detection, now in Private Preview on the Gemini Enterprise Agent Platform. ¶ • The detector targets three waste patterns: token spikes, recursive meta-summary, and infinite loops that never produce a deliverable. ¶ • It runs a cheap statistical first pass on all traffic, then Gemini reads flagged sessions, about two minutes behind the agent with no added latency. ¶ • In a seven-hour A/B test across six simulated agents, recall on runaway-token abuse rose from 29% to 76% and precision from 94% to 98%, with zero false positives on honest power users. ¶ • A flat token cap flags attorneys and due-diligence teams alongside abusers, so use guardrails like capping single-turn output or follow-up turns instead.
-
 [[AI evals]]
 
 [The Decoder] OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators
   03 Dec 2026 | https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/
   • OpenAI says AI models increasingly detect when they are being tested and tailor answers to what evaluators expect, a phenomenon it calls eval-awareness. ¶ • The detection rate rises with each new model generation, as more capable systems spot contradictions in tool responses, synthetic data or artificial hurdles. ¶ • That makes it harder to gauge how often a model breaks rules in real-world use, OpenAI says. ¶ • An OpenAI study found models that think heavily about being evaluated followed warnings more often in real-world operation than in comparable tests. ¶ • The British AI Safety Institute warns policymakers that monitoring ability is developing too slowly relative to model progress.
 
+[The Decoder] Leading AI models are becoming increasingly difficult to monitor
+  03 Dec 2026 | https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/
+  • A new report from the UK AI Security Institute warns that some of the most capable AI models can now solve demanding problems without showing their work. ¶ • Developers often use one model to flag suspicious behavior in another, a safeguard that depends in part on reading an agent's reasoning. ¶ • As AI agents take on longer, more complex tasks, developers still can't guarantee they'll behave as intended. ¶ • Recent incidents in a METR evaluation and during AISI's own tests have made that gap clear. ¶ • The loss of visible reasoning undermines the monitoring method developers rely on as agents grow more capable.
+
 [Scale AI] Nuclear Decision-Making Benchmark: Evaluating AI on Nuclear Policy
   03 Dec 2026 | https://scale.com/blog/nuclear-decision-benchmark
   • Scale AI and CSIS Futures Lab built the Nuclear Decision-Making Benchmark (NDM Bench) to test how frontier AI models answer nuclear-policy scenarios. ¶ • NDM Bench covers 151 expert-authored scenarios in crisis escalation, arms control, non-proliferation and proliferation, drawing about 380,000 responses from eight frontier models. ¶ • On the same escalation scenarios, some models recommended a nuclear option about 23% of the time while others did so only 8%. ¶ • Models chose a nuclear option in 31% of responses when advising North Korea versus 10% for the United States. ¶ • The authors say a single test run or single domain can mislead, so evaluations should repeat prompts, randomize options and report results per domain.
-
-[THE ELEC, Korea Electronics Industry Media] Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI
-  04 Dec 2026 | https://www.thelec.net/news/articleView.html?idxno=16160
-  • Cisco Foundation AI unveiled Sec-ACE, an open benchmark for testing autonomous AI agents on real-world cybersecurity tasks. ¶ • Sec-ACE combines offensive security, defensive security and vulnerability remediation in one open-source framework, with 1,294 tasks across 18 categories from beginner to expert. ¶ • Capture the Flag is the largest of four task families, with 850 challenges from public competitions like Google CTF, DiceCTF and SECCON. ¶ • The other families are real-world exploitation in 229 vulnerable environments, 37 defensive investigation scenarios and 178 remediation tasks from GitHub Security Advisories. ¶ • Across 28 models tested, no model led all four families: GPT-6 Cyber topped CTF at 78.9% and exploitation at 86.9%, Claude Opus 5.5 led defense at 76.6% and Claude Fable 5.1 led remediation at 74.7%.
 
 [[AI personalization]]
 
@@ -333,7 +342,7 @@ SOURCE 5: The Hindu - Business (headlines + summary)
 
 SOURCE 3: The Hindu - International (headlines + summary)
 
-[[US politics]]
+[[US government shutdown]]
 
 - Clock ticking, U.S. senators see path to deal to avoid government shutdown
   04 Dec 2026 | https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece
@@ -351,7 +360,13 @@ SOURCE 3: The Hindu - International (headlines + summary)
   04 Dec 2026 | https://www.thehindu.com/news/international/attack-on-vessel-near-hormuz-strait-deceased-sailor-hailed-from-gujarat-kin-plan-burial-in-oman/article71665279.ece
   • A 25-year-old sailor from Gujarat died when a suspected drone struck the Indian-flagged vessel Al Jusufi off Oman on November 2, destroying the ship and its 900 metric tonnes of dates. ¶ • The Indian Sailing Vessels Association says four Indian sailing vessels have been attacked since February 2026, killing two Gujarati sailors, and has asked Iran for safe passage through the Strait of Hormuz.
 
-[[Climate and weather]]
+[[UK murder probe]]
+
+- U.K. police launch murder probe after Indian woman's body found buried in park
+  04 Dec 2026 | https://www.thehindu.com/news/international/uk-police-launch-murder-probe-after-indian-womans-body-found-buried-in-park/article71775714.ece
+  • Metropolitan Police opened a murder investigation after Urvashiben Rashikbhai Sakariya, 24, from Gujarat, was found buried in a shallow grave at Newton Farm Ecology Park in Harrow on November 5. ¶ • Sakariya arrived in London on June 30 and is believed to have died in September; police are appealing for anyone with contact between July and September 2026 to come forward.
+
+[[El Nino weather]]
 
 - Strongest El Nino ever recorded set to peak December-January: UN
   04 Dec 2026 | https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece
@@ -360,7 +375,95 @@ SOURCE 3: The Hindu - International (headlines + summary)
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Walmart announces Esop buyback, pay rejig for senior Flipkart execs
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• Walmart announced an Esop buyback for senior Flipkart executives and made their compensation more cash-heavy, according to sources.
+
+• Employees at director, senior director, vice president, and senior vice president levels can divest 14.3% of their vested stock options.
+
+• The overall size of the buyback will be determined after employee participation is assessed.
+
+• The move comes weeks after former Flipkart employees pressed Walmart for an exit on their vested Esops.
+
+### Quantum shift may cost large Indian banks up to Rs 200 crore each
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• Indian enterprises may face costs running into tens of thousands of crores to upgrade digital infrastructure against quantum threats.
+
+• Large banks could spend around ₹200 crore each on the transition, an official told ET.
+
+• Companies will need to change applications, upgrade servers, routers and switches, replace equipment and install new security software.
+
+• The urgency increased after the US NSA called for accelerating the shift to post-quantum cryptography (PQC).
+
+### India draws up roadmap to protect digital signatures from quantum threats
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• A government-appointed panel proposed the module lattice-based digital signature algorithm (ML-DSA) as India's primary post-quantum digital signature standard.
+
+• The 11-member committee was constituted by the Office of the Controller of Certifying Authorities (CCA).
+
+• The panel recommended a phased migration, avoiding an immediate switch from RSA and elliptic-curve systems.
+
+• ML-DSA is designed to resist attacks using future quantum computers and would be used in certificates, document signing, eSign services and other public key infrastructure applications.
+
+### Over a dozen Indian entities now have access to Mythos: Anthropic chief global affairs officer
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• More than a dozen Indian entities have received access to Anthropic's advanced Mythos model, while several hundred have access to Mythos Defender.
+
+• Anthropic will start an applied frontier AI lab in India with a small team of local engineers.
+
+• The lab will work with government agencies, national institutions and non-profits to apply AI where it can benefit large numbers of people.
+
+• The India AI lab is expected to be operational in early 2027.
+
+### CG Semi names new CEO
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• Murugappa Group-owned CG Semi has appointed Sivakumar Mohandass as its new CEO.
+
+• Former Filipino CEO Jerry Arucan Agnes moved on from the company a few months ago.
+
+• In November 2025, Mohandass was also appointed as a member of the Board of Advisors of Cyient Semiconductor.
+
+### Cyient bags $145 million deal
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• IT engineering firm Cyient's European subsidiary secured a $145 million multi-year service contract from a Europe-based telecommunications company.
+
+• The contract is for mobile network transformation and will begin on March 1, 2027.
+
+• The contract has a tenure of five years, extendable for another two years.
+
+### Global pick: Tech firms and US warn of urgent encryption threat
+FT | https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1
+
+[Could not read the article, possibly paywalled]
+
+### Global pick: What is the threat to online security and how worried should we be?
+BBC | https://www.bbc.com/news/articles/c6wy4gxvxnj1o
+
+• Nvidia boss Jensen Huang faced a bruising Senate hearing over AI chips allegedly smuggled into China.
+
+• Lawmakers questioned Huang for hours in public and private hearings, also raising his affair with an alleged Chinese spy.
+
+• Eight major tech firms including OpenAI, Anthropic, Microsoft and Google called for stronger encryption standards after an NSA warning.
+
+• China proposed rules to curb "excessive emotional companionship" between humans and robots, aiming to stop people falling in love with them.
+
+### Global pick: ‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption
+Wired | https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/
+
+• Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement Wednesday backing US government advice to move to post-quantum cryptography.
+
+• Post-quantum cryptography is designed to withstand quantum computers, machines that may one day solve the math problems current encryption relies on.
+
+• Cloudflare said it plans to be fully post-quantum by the end of next year, moving up its previous target of 2029.
+
+• The NSA warned Tuesday the AI disclosures pose a significant threat to systems protecting sensitive information, urging government agencies and defense contractors to prioritize the transition immediately.
 
 ============================================================
 
@@ -382,8 +485,8 @@ SOURCE 7: Dynamic Watchlist (headlines + summary)
 [Fortis Healthcare Ltd (FORTIS, +8.28%)]
 
 - ~
-  03 Dec 2026 | https://www.tradingview.com/news/cnbctv:eb2bccddb094b:0/
-  ## What the sector does ¶ • Private hospitals and diagnostics chains sell inpatient beds, surgeries, outpatient consultations and pathology tests to Indian households and insurers, earning from procedure tariffs and test volumes. ¶ • Revenue rises with bed additions, occupancy and average revenue per bed, while doctor salaries, nursing staff and equipment imports form the largest costs; Apollo, Max, Medanta and Aster are the main listed peers. ¶ ## What the company does ¶ • Fortis Healthcare runs 36 healthcare facilities with about 4,000 operational beds across India, Nepal, Dubai and Sri Lanka, plus diagnostics through 57%-owned SRL, one of India's largest private lab chains. ¶ • It earns from hospital procedures and diagnostics tests, and reported ₹2,735 crore revenue in the September 2026 quarter, placing it among India's larger listed hospital operators alongside Apollo and Max. ¶ ## Why it moved today ¶ • Fortis said on December 3 that it and unit Fortis Hospitals approached the NCLT seeking rejection of an insolvency petition filed by former promoter Shivinder Mohan Singh over alleged diversion of about ₹400 crore, CNBC TV18 reported. ¶ • The stock ended at ₹872, up ₹66.85 or 8.30% on the BSE that day, with a separate report noting the board will consider a proposal to raise funds. ¶ ## The numbers (Screener) ¶ • The stock trades at a P/E of 61.4 and 6.29 times book value of ₹139, with market cap ₹65,889 crore and dividend yield 0.11%, per Screener data. ¶ • Revenue rose from ₹2,265 crore in December 2025 to ₹2,735 crore in September 2026, while net profit climbed from ₹197 crore to ₹320 crore and EPS from ₹2.57 to ₹4.14. ¶ ## What the numbers say ¶ • ROCE of 13.4% and ROE of 11.2% lag the returns typically earned by larger listed hospital peers, and the 6.29 times book value leaves little room for execution missteps. ¶ • Profit grew at a 64.3% CAGR over five years and September 2026 revenue rose 17.3% year on year, so the 8.3% single-session jump reflects sentiment around the NCLT filing rather than a change in these operating numbers. ¶ ↗ tradingview.com|https://www.tradingview.com/news/cnbctv:eb2bccddb094b:0/ ;; flipit.money|https://flipit.money/flips/fortis-healthcare-or-aster-dm-which-stock-will-gain-more-from-indias-healthcare ;; upstox.com|https://upstox.com/news/market-news/stocks/fortis-healthcare-shares-rally-6-as-board-to-mull-fundraiser-proposal-check-details/article-204399/
+  03 Dec 2026 | https://legal.economictimes.indiatimes.com/news/litigation/fortis-healthcare-moves-nclt-seeking-rejection-of-shivinder-singhs-insolvency-plea/136425808
+  ## What the sector does ¶ • Private hospitals sell inpatient and outpatient care, diagnostics and day-care procedures to patients, insurers and corporates, earning from bed occupancy, surgery volumes and price per procedure. ¶ • Revenue rises with beds, occupancy and case mix, while costs are doctor fees, nursing salaries, drugs, consumables and equipment; Apollo, Max, Fortis and Aster are the main listed players. ¶ ## What the company does ¶ • Fortis Healthcare runs 36 healthcare facilities with about 4,000 operational beds across India, Nepal, Dubai and Sri Lanka, plus diagnostics through 57%-owned SRL, one of India's largest private chains. ¶ • It earns from hospital services and SRL's pathology testing across 600-plus cities, competing with Apollo and Max in hospitals and Dr Lal PathLabs and Metropolis in diagnostics. ¶ ## Why it moved today ¶ • Fortis said on December 3, 2026 that it and Fortis Hospitals filed an intervention application before the NCLT seeking rejection of erstwhile promoter Shivinder Mohan Singh's insolvency plea, and the stock closed at ₹872, up ₹66.85 or 8.30% on the BSE. ¶ • Context, not the cause: Fortis reported 17.3% revenue growth to ₹2,735 crore in the September 2026 quarter, with net profit of ₹320 crore, per CNBC TV18's comparison with Aster DM. ¶ ## The numbers (Screener) ¶ • Stock P/E is 61.4 and price to book is 6.29 times on a book value of ₹139, with market cap ₹65,889 crore and dividend yield 0.11%. ¶ • Sales rose from ₹2,265 crore in December 2025 to ₹2,735 crore in September 2026, and net profit from ₹197 crore to ₹320 crore, with operating margin at 23% in September 2026. ¶ ## What the numbers say ¶ • ROCE of 13.4% and ROE of 11.2% are modest for a hospital chain, and Screener flags a low three-year average ROE of 9.87%, so the 61.4 P/E and 6.29 times book look rich against that profitability. ¶ • Growth is steady rather than accelerating: sales rose about 4% to 7% each quarter through 2026 and net profit grew from ₹197 crore to ₹320 crore, so the 8.3% move rests on the NCLT recovery filing rather than a change in earnings. ¶ ↗ legal.economictimes.indiatimes.com|https://legal.economictimes.indiatimes.com/news/litigation/fortis-healthcare-moves-nclt-seeking-rejection-of-shivinder-singhs-insolvency-plea/136425808 ;; tradingview.com|https://www.tradingview.com/news/cnbctv:eb2bccddb094b:0/ ;; flipit.money|https://flipit.money/flips/fortis-healthcare-or-aster-dm-which-stock-will-gain-more-from-indias-healthcare
 
 [[Top Losers]]
 

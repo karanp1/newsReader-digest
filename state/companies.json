@@ -53,7 +53,7 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "google": {
   "name": "Google",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "starlink": {
   "name": "Starlink",
@@ -179,7 +179,7 @@
   "sector": "Financial services",
   "description": "Indian brokerage and financial services firm; values Jio Platforms and rates Reliance Industries a buy.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-04"
  },
  "flipkart": {
   "name": "Flipkart",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -452,7 +452,7 @@
   "sector": "Crypto exchange",
   "description": "US cryptocurrency exchange acting as custodian for US government seized crypto assets.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-04"
  },
  "alamedaresearch": {
   "name": "Alameda Research",
@@ -571,7 +571,7 @@
   "sector": "Fintech",
   "description": "Trading app that added $25 million of bitcoin to its corporate balance sheet, its first proprietary holding.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-04"
  },
  "metaplanet": {
   "name": "Metaplanet",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-04"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -1061,7 +1061,7 @@
   "sector": "Asset management",
   "description": "Asset manager; its IBIT bitcoin ETF led $487.1 million in net outflows.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "fidelity": {
   "name": "Fidelity",
@@ -1201,7 +1201,7 @@
   "sector": "Stock exchange",
   "description": "National Stock Exchange; listed on 24 September at Rs 1,785 per share.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "ntpcgreenenergy": {
   "name": "NTPC Green Energy",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "adobe": {
   "name": "Adobe",
@@ -1320,7 +1320,7 @@
   "sector": "Engineering services",
   "description": "Engineering research and development services company; shares jumped 6%.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-10-26"
+  "last_mentioned": "2026-12-04"
  },
  "tvsmotor": {
   "name": "TVS Motor",
@@ -1348,7 +1348,7 @@
   "sector": "Consumer electronics",
   "description": "iPhone and MacBook maker; discounts on MacBook Neo offered during Flipkart's sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "icicibank": {
   "name": "ICICI Bank",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-04"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -2839,7 +2839,7 @@
   "sector": "Professional services",
   "description": "Professional services firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-12"
+  "last_mentioned": "2026-12-04"
  },
  "rockwellautomation": {
   "name": "Rockwell Automation",
@@ -2923,7 +2923,7 @@
   "sector": "Financial services",
   "description": "Investment bank; raised Reliance's model portfolio weight to 7.50% and cut DMart's target to ₹4,000.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-04"
  },
  "clsa": {
   "name": "CLSA",
@@ -2972,7 +2972,7 @@
   "sector": "Banking",
   "description": "State Bank of India; bought ITC shares in the block deal where GQG sold its stake.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "aramco": {
   "name": "Aramco",
@@ -4288,7 +4288,7 @@
   "sector": "Government",
   "description": "Ordered AI companies to report model incidents after Anthropic disclosed breaches.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-14"
+  "last_mentioned": "2026-12-04"
  },
  "statedepartment": {
   "name": "State Department",
@@ -4806,7 +4806,7 @@
   "sector": "Philanthropy",
   "description": "Charitable trusts owning 66% of Tata Sons, facing governance complaints.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "nykaa": {
   "name": "Nykaa",
@@ -4932,7 +4932,7 @@
   "sector": "Judiciary",
   "description": "Indian court hearing the NMC founder's suit against Bank of Baroda and Tata Trusts caveats.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "maharashtracharitycommissioner": {
   "name": "Maharashtra Charity Commissioner",
@@ -5009,7 +5009,7 @@
   "sector": "Government",
   "description": "Central bank that sold 56 tons of gold through August.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "ongc": {
   "name": "ONGC",
@@ -5289,7 +5289,7 @@
   "sector": "AI safety",
   "description": "Independent evaluator given employee-like access to Anthropic's frontier AI models, able to publish risk assessments.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-04"
  },
  "securebio": {
   "name": "SecureBio",
@@ -6248,14 +6248,14 @@
   "sector": "Markets",
   "description": "Indian benchmark index that fell 876.37 points to 73,852.90.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "nifty": {
   "name": "Nifty",
   "sector": "Markets",
   "description": "Indian benchmark index that dropped 257.20 points to 22,888.95.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "bsecapitalgoodsindex": {
   "name": "BSE Capital Goods Index",
@@ -6269,14 +6269,14 @@
   "sector": "Commodities",
   "description": "Oil benchmark at $107.79 a barrel, down 1.88%, a key risk to the rupee.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-11-12"
+  "last_mentioned": "2026-12-04"
  },
  "rupee": {
   "name": "Rupee",
   "sector": "Currency",
   "description": "Indian currency that closed 3 paise lower at 94.92 against the US dollar.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-04"
  },
  "usdollar": {
   "name": "US dollar",
@@ -6339,7 +6339,7 @@
   "sector": "Government",
   "description": "US president who announced farm fuel relief and commented on French riots.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-04"
  },
  "truthsocial": {
   "name": "Truth Social",
@@ -6374,7 +6374,7 @@
   "sector": "Government",
   "description": "Country facing a November snap election after failed affordable housing measures.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-04"
  },
  "portugal": {
   "name": "Portugal",
@@ -6766,7 +6766,7 @@
   "sector": "Markets",
   "description": "Indian benchmark index that gained 2.25% over the past week.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2026-12-04"
  },
  "fii": {
   "name": "FII",
@@ -7676,7 +7676,7 @@
   "sector": "Stock exchange",
   "description": "Indian exchange where Jio Platforms' IPO bids and Reliance share moves were recorded.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "dcgi": {
   "name": "DCGI",
@@ -7928,7 +7928,7 @@
   "sector": "Enterprise software",
   "description": "Database and cloud firm partnering with M42 and AstraZeneca on AI health infrastructure.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-11-07"
+  "last_mentioned": "2026-12-04"
  },
  "m42": {
   "name": "M42",
@@ -8054,7 +8054,7 @@
   "sector": "Wires and cables",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-04"
  },
  "sabey": {
   "name": "Sabey",
@@ -8418,7 +8418,7 @@
   "sector": "Weather body",
   "description": "Warned the current El Nino could be the strongest on record.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-11-09"
+  "last_mentioned": "2026-12-04"
  },
  "interiordepartment": {
   "name": "Interior Department",
@@ -8446,7 +8446,7 @@
   "sector": "Central bank",
   "description": "Raised the repo rate 25 basis points to 5.5% and flagged widening inflation.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-04"
  },
  "deendayalport": {
   "name": "Deendayal Port",
@@ -8488,7 +8488,7 @@
   "sector": "Shipping",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "hamas": {
   "name": "Hamas",
@@ -8516,7 +8516,7 @@
   "sector": "Climate",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-10-22"
+  "last_mentioned": "2026-12-04"
  },
  "navratri": {
   "name": "Navratri",
@@ -12107,7 +12107,7 @@
   "sector": "AI",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-04"
  },
  "monai": {
   "name": "MONAI",
@@ -12884,7 +12884,7 @@
   "sector": "Government",
   "description": "US agency whose records for over 41,000 employees leaked in the Icepick archive.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-10-30"
+  "last_mentioned": "2026-12-04"
  },
  "houseoversight": {
   "name": "House Oversight",
@@ -13927,7 +13927,7 @@
   "sector": "Government",
   "description": "Attributed by the FBI as the actor behind the Binance hack.",
   "first_added": "2026-11-02",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2026-12-04"
  },
  "qibs": {
   "name": "QIBs",
@@ -14130,7 +14130,7 @@
   "sector": "Insurance",
   "description": "Life insurance arm of Go Digit; part of Fairfax's planned IDBI-funded purchase.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "mercadobitcoin": {
   "name": "Mercado Bitcoin",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-04"
  },
  "tencent": {
   "name": "Tencent",
@@ -14704,7 +14704,7 @@
   "sector": "Healthcare",
   "description": "Indian hospital chain; Q2 net profit rose 32% to Rs 630 crore on 23% revenue growth.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-11-19"
+  "last_mentioned": "2026-12-04"
  },
  "sundaramfinance": {
   "name": "Sundaram Finance",
@@ -15516,7 +15516,7 @@
   "sector": "Semiconductors",
   "description": "Indian OSAT/ATMP facility that became operational this year.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-11-09"
+  "last_mentioned": "2026-12-04"
  },
  "cdil": {
   "name": "CDIL",
@@ -16237,7 +16237,7 @@
   "sector": "Consumer durables",
   "description": "Air conditioner and engineering firm; shares fell 3.87% after Q2 results.",
   "first_added": "2026-11-08",
-  "last_mentioned": "2026-11-20"
+  "last_mentioned": "2026-12-04"
  },
  "ajio": {
   "name": "Ajio",
@@ -17406,7 +17406,7 @@
   "sector": "AI",
   "description": "Chinese AI company; hiring Silicon Valley engineers with about 16 San Francisco job openings.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-04"
  },
  "moonshotai": {
   "name": "Moonshot AI",
@@ -17490,7 +17490,7 @@
   "sector": "Cloud services",
   "description": "Web infrastructure and security company; a GitBook attacker reached a Cloudflare API key.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-04"
  },
  "dgft": {
   "name": "DGFT",
@@ -18827,7 +18827,7 @@
   "sector": "International law",
   "description": "International Criminal Court; Rubio said the US would not submit to it.",
   "first_added": "2026-11-14",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-04"
  },
  "uscirf": {
   "name": "USCIRF",
@@ -19100,7 +19100,7 @@
   "sector": "Hospitals",
   "description": "Indian hospital chain running multi-speciality hospitals and clinics, with 5,379 beds.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2026-12-04"
  },
  "kaynestechnology": {
   "name": "Kaynes Technology",
@@ -19653,7 +19653,7 @@
   "sector": "Judiciary",
   "description": "Indian court that restrained Blinkit from using a cricket superfan's likeness.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "bennettcoleman": {
   "name": "Bennett, Coleman",
@@ -19751,7 +19751,7 @@
   "sector": "Enterprise software",
   "description": "US data platform acquired by Cisco in 2024 for $28 billion.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "outreach": {
   "name": "Outreach",
@@ -19849,7 +19849,7 @@
   "sector": "Government",
   "description": "Accused of directing a plot to kill Donald Trump in retaliation for Soleimani's killing.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "qassemsoleimani": {
   "name": "Qassem Soleimani",
@@ -20269,21 +20269,21 @@
   "sector": "Location",
   "description": "Country whose consumers lead AI shopping adoption and whose firms face new US chip rules.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "india": {
   "name": "India",
   "sector": "Location",
   "description": "Country where 76% of consumers use AI tools for shopping, second only to China.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "pakistan": {
   "name": "Pakistan",
   "sector": "Location",
   "description": "Country whose climate minister will attend the SCO forum in New Delhi.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "bangladesh": {
   "name": "Bangladesh",
@@ -20325,7 +20325,7 @@
   "sector": "Location",
   "description": "Country whose TGA accreditation covers Sai Parenterals' manufacturing facilities.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "southkorea": {
   "name": "South Korea",
@@ -20353,7 +20353,7 @@
   "sector": "Location",
   "description": "Country imposing new AI chip export rules and where bitcoin ETF outflows continued.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "jharkhand": {
   "name": "Jharkhand",
@@ -20367,7 +20367,7 @@
   "sector": "Location",
   "description": "Indian state where Tiruppur-based Apex Coco and Solar Energy operates.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-04"
  },
  "kerala": {
   "name": "Kerala",
@@ -20381,7 +20381,7 @@
   "sector": "Location",
   "description": "Indian state where Noida garment factories shut, per Congress.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-04"
  },
  "telangana": {
   "name": "Telangana",
@@ -20395,7 +20395,7 @@
   "sector": "Location",
   "description": "Indian state where Reliance operates biogas plants among its 45 facilities.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "rajasthan": {
   "name": "Rajasthan",
@@ -21466,7 +21466,7 @@
   "sector": "Cybersecurity",
   "description": "Cloud security firm that analyzed malicious versions of Microsoft Agent Framework on PyPI.",
   "first_added": "2026-11-20",
-  "last_mentioned": "2026-11-20"
+  "last_mentioned": "2026-12-04"
  },
  "newcore": {
   "name": "NewCore",
@@ -22754,7 +22754,7 @@
   "sector": "Not enough detail in today's digest",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-04"
  },
  "longmarch2f": {
   "name": "Long March-2F",
@@ -22768,7 +22768,7 @@
   "sector": "Space",
   "description": "China's space station hosting its first foreign astronaut.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-04"
  },
  "chicagoohare": {
   "name": "Chicago O'Hare",
@@ -24042,7 +24042,7 @@
   "sector": "Politics",
   "description": "India's ruling party; allied with SAD(B) in Punjab ahead of elections.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-04"
  },
  "aap": {
   "name": "AAP",
@@ -25813,7 +25813,7 @@
   "sector": "Restaurant tech",
   "description": "Restaurant booking platform whose plug-in OpenAI's Dots agent can use to book tables.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-04"
  },
  "chime": {
   "name": "Chime",
@@ -25987,6 +25987,440 @@
   "name": "Crompton Greaves Consumer Electricals",
   "sector": "Consumer durables",
   "description": "Indian maker of fans, pumps, geysers and lighting; its group CFO resigned.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "johnlewis": {
+  "name": "John Lewis",
+  "sector": "Retail",
+  "description": "UK department store chain; a launch partner for OpenAI's Dots AI assistant in the UK.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "marksspencer": {
+  "name": "Marks & Spencer",
+  "sector": "Retail",
+  "description": "UK retailer; a launch partner for OpenAI's Dots AI assistant in the UK.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "jdsports": {
+  "name": "JD Sports",
+  "sector": "Retail",
+  "description": "UK sportswear retailer; a launch partner for OpenAI's Dots AI assistant in the UK.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "tesco": {
+  "name": "Tesco",
+  "sector": "Retail",
+  "description": "UK supermarket chain; a launch partner for OpenAI's Dots AI assistant in the UK.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "moneysupermarket": {
+  "name": "MoneySuperMarket",
+  "sector": "Fintech",
+  "description": "UK price comparison website; a launch partner for OpenAI's Dots AI assistant in the UK.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "checkatrade": {
+  "name": "Checkatrade",
+  "sector": "Marketplace",
+  "description": "UK tradesperson directory; a launch partner for OpenAI's Dots AI assistant in the UK.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "csisfutureslab": {
+  "name": "CSIS Futures Lab",
+  "sector": "Think tank",
+  "description": "Research unit of the Center for Strategic and International Studies; co-built the Nuclear Decision-Making Benchmark.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "asmbs": {
+  "name": "ASMBS",
+  "sector": "Healthcare",
+  "description": "American Society for Metabolic and Bariatric Surgery; launched the COMPASS obesity treatment comparison tool.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "murugappagroup": {
+  "name": "Murugappa Group",
+  "sector": "Conglomerate",
+  "description": "Indian conglomerate; owner of CG Semi, which appointed a new CEO.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "cyientsemiconductor": {
+  "name": "Cyient Semiconductor",
+  "sector": "Semiconductors",
+  "description": "Semiconductor arm of Cyient; appointed Sivakumar Mohandass to its Board of Advisors.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "butterflygandhimathi": {
+  "name": "Butterfly Gandhimathi",
+  "sector": "Consumer appliances",
+  "description": "Indian kitchen appliances maker majority-owned by Crompton Greaves Consumer Electricals.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "srl": {
+  "name": "SRL",
+  "sector": "Diagnostics",
+  "description": "Indian pathology testing chain 57%-owned by Fortis Healthcare; operates across 600-plus cities.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "asterdm": {
+  "name": "Aster DM",
+  "sector": "Healthcare",
+  "description": "Indian private hospital chain; a listed peer of Fortis Healthcare.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "drlalpathlabs": {
+  "name": "Dr Lal PathLabs",
+  "sector": "Diagnostics",
+  "description": "Indian diagnostics chain; a competitor to Fortis-owned SRL.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "havells": {
+  "name": "Havells",
+  "sector": "Consumer electricals",
+  "description": "Indian consumer electricals maker; a listed peer of Crompton Greaves Consumer Electricals.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "bajajelectricals": {
+  "name": "Bajaj Electricals",
+  "sector": "Consumer electricals",
+  "description": "Indian consumer appliances and lighting company; a listed peer of Crompton Greaves.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "itrre": {
+  "name": "ITRRE",
+  "sector": "Research",
+  "description": "Government-backed research institute; signed a preliminary May agreement with IREL on rare earths.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "barclaysglobalinvestors": {
+  "name": "Barclays Global Investors",
+  "sector": "Asset management",
+  "description": "Former asset management arm of Barclays; Rohit Bhagat was its global COO.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "vstrust": {
+  "name": "VS Trust",
+  "sector": "Trust",
+  "description": "Family trust of Venu Srinivasan; named in Lakshmi Venu's property plea.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "metropolitanpolice": {
+  "name": "Metropolitan Police",
+  "sector": "Law enforcement",
+  "description": "UK police force; opened a murder investigation after an Indian woman's body was found in Harrow.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "unitednations": {
+  "name": "United Nations",
+  "sector": "International organization",
+  "description": "Global body; its food agencies warned 49 million more people could face acute food insecurity.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "undp": {
+  "name": "UNDP",
+  "sector": "International organization",
+  "description": "UN development agency; India entered its 'high human development' category in the 2026 report.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "loksabha": {
+  "name": "Lok Sabha",
+  "sector": "Government",
+  "description": "Lower house of India's Parliament; passed the Constitution (132nd Amendment) Bill, 2026.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "dmk": {
+  "name": "DMK",
+  "sector": "Political party",
+  "description": "Indian political party; backed the delimitation Bill after securing a 25-year freeze on Tamil Nadu's representation share.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "ncp": {
+  "name": "NCP",
+  "sector": "Political party",
+  "description": "Indian political party led by Sharad Pawar; backed the new delimitation Bills.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "nsa": {
+  "name": "NSA",
+  "sector": "Government",
+  "description": "US National Security Agency; warned AI advances threaten encryption and urged post-quantum migration.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "nist": {
+  "name": "NIST",
+  "sector": "Government",
+  "description": "US National Institute of Standards and Technology; published post-quantum cryptography standards.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "cabinet": {
+  "name": "Cabinet",
+  "sector": "Government",
+  "description": "India's Union Cabinet; approved the sale of a 60% stake in IDBI Bank to Fairfax on October 14.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "officeofthecontrollerofcertifyingauthorities": {
+  "name": "Office of the Controller of Certifying Authorities",
+  "sector": "Government",
+  "description": "Indian regulator; constituted an 11-member committee on post-quantum digital signature standards.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "ukaisecurityinstitute": {
+  "name": "UK AI Security Institute",
+  "sector": "Government",
+  "description": "UK body; warned that leading AI models are becoming increasingly difficult to monitor.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "wef": {
+  "name": "WEF",
+  "sector": "International organization",
+  "description": "World Economic Forum; its Future of Jobs Report 2027 said AI will disrupt 28% of Indian roles.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "bsesensex": {
+  "name": "BSE Sensex",
+  "sector": "Financial services",
+  "description": "Indian stock market index; fell 263 points on December 3 before rebounding.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "aljusufi": {
+  "name": "Al Jusufi",
+  "sector": "Shipping",
+  "description": "Indian-flagged vessel; struck by a suspected drone off Oman, killing a Gujarati sailor.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "indiansailingvesselsassociation": {
+  "name": "Indian Sailing Vessels Association",
+  "sector": "Shipping",
+  "description": "Industry body; said four Indian sailing vessels have been attacked since February 2026.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "asiapacificspacecooperationorganization": {
+  "name": "Asia-Pacific Space Cooperation Organization",
+  "sector": "Space",
+  "description": "Regional space cooperation body; cited as lowering Pakistan's cost of future space access.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "beltandroadspaceinformationcorridor": {
+  "name": "Belt and Road Space Information Corridor",
+  "sector": "Space",
+  "description": "China's space infrastructure initiative; cited as lowering Pakistan's cost of future space access.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "saarc": {
+  "name": "SAARC",
+  "sector": "International organization",
+  "description": "South Asian regional body; Pakistan offered in 2015 to contribute to India's proposed SAARC satellite.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "newzealand": {
+  "name": "New Zealand",
+  "sector": "Sports",
+  "description": "National cricket team; drew the two-Test series with India.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "harrow": {
+  "name": "Harrow",
+  "sector": "Government",
+  "description": "London borough; police found an Indian woman's body buried in a park there.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "caracas": {
+  "name": "Caracas",
+  "sector": "Government",
+  "description": "Venezuela's capital; Edmundo Gonzalez returned to an airport outside the city from exile.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "venezuela": {
+  "name": "Venezuela",
+  "sector": "Government",
+  "description": "South American country; Edmundo Gonzalez returned from exile as the recognised election winner.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "oman": {
+  "name": "Oman",
+  "sector": "Government",
+  "description": "Middle Eastern country; a suspected drone struck an Indian-flagged vessel off its coast.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "pacific": {
+  "name": "Pacific",
+  "sector": "Geography",
+  "description": "Ocean; sea surface temperatures are running up to 3.8C above normal during the El Nino.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "ustraderepresentative": {
+  "name": "US Trade Representative",
+  "sector": "Government",
+  "description": "US agency; a team led by chief negotiator Brendan Lynch visited India to advance trade pact talks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "bilateraltradeagreement": {
+  "name": "Bilateral Trade Agreement",
+  "sector": "Trade",
+  "description": "India-US trade pact; both sides held positive discussions to advance talks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "europeaneconomicarea": {
+  "name": "European Economic Area",
+  "sector": "Government",
+  "description": "Regional bloc; excluded from Google's Personal Intelligence rollout.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "switzerland": {
+  "name": "Switzerland",
+  "sector": "Government",
+  "description": "European country; excluded from Google's Personal Intelligence rollout.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "nigeria": {
+  "name": "Nigeria",
+  "sector": "Government",
+  "description": "African country; excluded from Google's Personal Intelligence rollout.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "uk": {
+  "name": "UK",
+  "sector": "Government",
+  "description": "United Kingdom; OpenAI rolled out its Dots AI assistant to Plus and Pro subscribers there.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "us": {
+  "name": "US",
+  "sector": "Government",
+  "description": "United States; senators see a path to a funding deal to avoid a government shutdown.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "republicans": {
+  "name": "Republicans",
+  "sector": "Political party",
+  "description": "US political party; showed openness to Democratic demands to restrict Trump's war with Iran.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "democrats": {
+  "name": "Democrats",
+  "sector": "Political party",
+  "description": "US political party; demanded restrictions on Trump's war with Iran in funding talks.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "sivakasi": {
+  "name": "Sivakasi",
+  "sector": "Government",
+  "description": "Indian town; Avenue Supermarts opened a DMart store there on November 21, 2026.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "kharghar": {
+  "name": "Kharghar",
+  "sector": "Government",
+  "description": "Indian town; police registered cases against four transgender persons including outside a DMart.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "srivijayapuram": {
+  "name": "Sri Vijaya Puram",
+  "sector": "Government",
+  "description": "Indian city; a Zomato delivery agent was shot with an air gun there over a payment dispute.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "balakot": {
+  "name": "Balakot",
+  "sector": "Geography",
+  "description": "Site of a 2019 Indian airstrike; cited in an editorial on India-Pakistan science cooperation.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "apollosoyuz": {
+  "name": "Apollo-Soyuz",
+  "sector": "Space",
+  "description": "1975 US-Soviet space mission; cited as an example of science diplomacy.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "shenzhou": {
+  "name": "Shenzhou",
+  "sector": "Space",
+  "description": "China's crewed spaceflight program; its Shenzhou-24 mission launched Pakistan's first astronaut.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "tiangongspacestation": {
+  "name": "Tiangong space station",
+  "sector": "Space",
+  "description": "China's orbital space station; hosted Pakistan's first astronaut.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "beltandroad": {
+  "name": "Belt and Road",
+  "sector": "Infrastructure",
+  "description": "China's global infrastructure initiative; its space information corridor cited in an editorial.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "saarcsatellite": {
+  "name": "SAARC satellite",
+  "sector": "Space",
+  "description": "India's proposed regional satellite; Pakistan wanted it run under SAARC, India insisted on operating it.",
+  "first_added": "2026-12-04",
+  "last_mentioned": "2026-12-04"
+ },
+ "newtonfarmecologypark": {
+  "name": "Newton Farm Ecology Park",
+  "sector": "Geography",
+  "description": "Park in Harrow, London; an Indian woman's body was found buried there.",
   "first_added": "2026-12-04",
   "last_mentioned": "2026-12-04"
  }
