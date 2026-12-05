@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -137,7 +137,7 @@
   "sector": "Satellite internet",
   "description": "SpaceX's satellite broadband service awaiting security approvals for its India launch.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-05"
  },
  "spacex": {
   "name": "SpaceX",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "walmart": {
   "name": "Walmart",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "adobe": {
   "name": "Adobe",
@@ -2790,14 +2790,14 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "accenture": {
   "name": "Accenture",
   "sector": "IT services",
   "description": "Consulting and technology firm; a founding partner in Anthropic's Critical Infrastructure Defense Program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "crowdstrike": {
   "name": "CrowdStrike",
@@ -2888,7 +2888,7 @@
   "sector": "Chemicals",
   "description": "Soda ash, salt and specialty ingredients maker; shares rose 7% as soda ash volumes and scFOS sales recovered.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-05"
  },
  "lenskart": {
   "name": "Lenskart",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "yaraj": {
   "name": "Yara J",
@@ -9307,7 +9307,7 @@
   "sector": "Banking",
   "description": "Indian private bank; Q2 net profit rose 197% on lower provisions.",
   "first_added": "2026-10-25",
-  "last_mentioned": "2026-10-25"
+  "last_mentioned": "2026-12-05"
  },
  "ultragas": {
   "name": "Ultra Gas",
@@ -10021,7 +10021,7 @@
   "sector": "Enterprise software",
   "description": "US enterprise software company whose platform hosts AI agent deployments at customers.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "lulasarmy": {
   "name": "Lula's Army",
@@ -11694,7 +11694,7 @@
   "sector": "Banking",
   "description": "Indian private bank; Q2 net profit rose 26% to Rs 416 crore.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-05"
  },
  "vedanta": {
   "name": "Vedanta",
@@ -12758,7 +12758,7 @@
   "sector": "AI",
   "description": "Developer of the Devin coding agent and the FrontierCode benchmark.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "robinson": {
   "name": "Robinson",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "tencent": {
   "name": "Tencent",
@@ -18302,7 +18302,7 @@
   "sector": "Airlines",
   "description": "Indian airline whose board will consider a fundraising proposal on November 18 amid weak market share.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-05"
  },
  "nammayatri": {
   "name": "Namma Yatri",
@@ -19107,7 +19107,7 @@
   "sector": "Electronics manufacturing",
   "description": "Indian EMS company making PCBs and box-build electronics for auto, industrial and defence clients.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "rhimagnesitaindia": {
   "name": "RHI Magnesita India",
@@ -25694,7 +25694,7 @@
   "sector": "Fintech, AI",
   "description": "Provides AI personalization and decisioning to credit unions; partnered with AmeriCU Credit Union.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-05"
  },
  "americucreditunion": {
   "name": "AmeriCU Credit Union",
@@ -27109,5 +27109,75 @@
   "description": "Digest source section.",
   "first_added": "2026-12-04",
   "last_mentioned": "2026-12-04"
+ },
+ "blackforestlabs": {
+  "name": "Black Forest Labs",
+  "sector": "AI",
+  "description": "German AI startup that launched the FLUX 3.1 Image generation and editing model.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "f5": {
+  "name": "F5",
+  "sector": "Cybersecurity",
+  "description": "Application security and delivery company acquiring AI agent security startup Zenity for about $700 million.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "zenity": {
+  "name": "Zenity",
+  "sector": "Cybersecurity",
+  "description": "Israeli startup that maps and controls corporate AI agents; being acquired by F5.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "chalk": {
+  "name": "Chalk",
+  "sector": "AI",
+  "description": "Platform adding agent and model evaluations to where customers run AI workloads.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "valsai": {
+  "name": "Vals AI",
+  "sector": "AI",
+  "description": "Company that made its Valkyrie platform for running agentic AI evaluations at scale public.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "americu": {
+  "name": "AmeriCU",
+  "sector": "Banking",
+  "description": "US credit union partnering with Finalytics.ai to personalise its digital experience.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "craftsmanautomation": {
+  "name": "Craftsman Automation",
+  "sector": "Auto components",
+  "description": "Indian engineering firm that commissioned a Rs 200 crore greenfield foundry plant in Coimbatore.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "henkel": {
+  "name": "Henkel",
+  "sector": "Chemicals",
+  "description": "German adhesives and consumer goods company; opened an aerospace warehouse in Bengaluru.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "galaxyhealth": {
+  "name": "Galaxy Health",
+  "sector": "Insurance",
+  "description": "Indian health insurer targeting Rs 2,000 crore in premiums; launched a cardiac-specific policy.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "olaelectricmobility": {
+  "name": "Ola Electric Mobility",
+  "sector": "Electric vehicles",
+  "description": "Indian maker of electric two-wheelers and EV components; shares rose 18.27%.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
  }
 }
