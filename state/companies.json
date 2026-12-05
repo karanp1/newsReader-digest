@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "starlink": {
   "name": "Starlink",
@@ -165,7 +165,7 @@
   "sector": "Conglomerate",
   "description": "Indian conglomerate spanning energy, retail and telecom; majority owner of Jio Platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "bhartiairtel": {
   "name": "Bharti Airtel",
@@ -193,7 +193,7 @@
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "myntra": {
   "name": "Myntra",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -1320,7 +1320,7 @@
   "sector": "Engineering services",
   "description": "Engineering research and development services company; shares jumped 6%.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "tvsmotor": {
   "name": "TVS Motor",
@@ -1348,7 +1348,7 @@
   "sector": "Consumer electronics",
   "description": "iPhone and MacBook maker; discounts on MacBook Neo offered during Flipkart's sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "icicibank": {
   "name": "ICICI Bank",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -2062,7 +2062,7 @@
   "sector": "E-commerce",
   "description": "Parent company of quick-commerce platform Blinkit.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "bernstein": {
   "name": "Bernstein",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3245,7 +3245,7 @@
   "sector": "Holding company",
   "description": "Holding company controlling the Tata group; reportedly in early talks with banks about a potential listing.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "birlasoft": {
   "name": "Birlasoft",
@@ -3728,7 +3728,7 @@
   "sector": "AI research",
   "description": "Google's AI research unit; builds the Gemma and Gemini model families and on-device scam detection tools.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-05"
  },
  "palantir": {
   "name": "Palantir",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -7928,7 +7928,7 @@
   "sector": "Enterprise software",
   "description": "Database and cloud firm partnering with M42 and AstraZeneca on AI health infrastructure.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "m42": {
   "name": "M42",
@@ -7998,14 +7998,14 @@
   "sector": "PropTech",
   "description": "Housing society management platform merging with Adonmo in an all-stock deal.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-10-22"
+  "last_mentioned": "2026-12-05"
  },
  "adonmo": {
   "name": "Adonmo",
   "sector": "Digital advertising",
   "description": "Eternal-backed digital advertising firm merging with Mygate in an all-stock deal.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-10-22"
+  "last_mentioned": "2026-12-05"
  },
  "emudhra": {
   "name": "eMudhra",
@@ -14305,7 +14305,7 @@
   "sector": "AI",
   "description": "Chinese AI developer whose models are being adapted by Western startups.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-05"
  },
  "alibaba": {
   "name": "Alibaba",
@@ -15285,7 +15285,7 @@
   "sector": "Media technology",
   "description": "Trump's media company; moved 4,259 Bitcoin worth $343.67 million to Crypto.com as collateral for convertible notes.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "cryptocom": {
   "name": "Crypto.com",
@@ -15516,7 +15516,7 @@
   "sector": "Semiconductors",
   "description": "Indian OSAT/ATMP facility that became operational this year.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "cdil": {
   "name": "CDIL",
@@ -17413,7 +17413,7 @@
   "sector": "AI",
   "description": "Chinese AI company; recruiting Silicon Valley-based engineers to work on its models.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-05"
  },
  "fact": {
   "name": "FACT",
@@ -17490,7 +17490,7 @@
   "sector": "Cloud services",
   "description": "Web infrastructure and security company; a GitBook attacker reached a Cloudflare API key.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "dgft": {
   "name": "DGFT",
@@ -21648,7 +21648,7 @@
   "sector": "Bitcoin",
   "description": "Bitcoin holding company that added $10 million of Bitcoin, bringing holdings to about 43,841 BTC.",
   "first_added": "2026-11-21",
-  "last_mentioned": "2026-11-21"
+  "last_mentioned": "2026-12-05"
  },
  "quprayog": {
   "name": "QuPrayog",
@@ -25526,7 +25526,7 @@
   "sector": "Cybersecurity",
   "description": "Developer that fixed the ARTEX prompt-injection vulnerability in version 0.7.1.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-05"
  },
  "scaleai": {
   "name": "Scale AI",
@@ -25785,7 +25785,7 @@
   "sector": "Cybersecurity",
   "description": "Reproduced command execution and credential recovery on ARTEX 0.7.0 with OpenAI's gpt-4.1.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-05"
  },
  "bitfinex": {
   "name": "Bitfinex",
@@ -26744,7 +26744,7 @@
   "sector": "Crypto",
   "description": "Crypto firm that lent to Trump Media against Bitcoin collateral.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "coinbasecredit": {
   "name": "Coinbase Credit",
@@ -27177,6 +27177,34 @@
   "name": "Ola Electric Mobility",
   "sector": "Electric vehicles",
   "description": "Indian maker of electric two-wheelers and EV components; shares rose 18.27%.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "kernel": {
+  "name": "KERNEL",
+  "sector": "AI",
+  "description": "Startup building browser infrastructure for AI agents; raised a $60 million Series B led by Lightspeed at a $600 million valuation.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "alleninstituteforai": {
+  "name": "Allen Institute for AI",
+  "sector": "AI research",
+  "description": "US non-profit AI research institute; released the DR Tulu 2 research agent trained on saved web pages.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "whiteimage": {
+  "name": "White Image",
+  "sector": "Marketing technology",
+  "description": "Romanian email marketing company in the La Poste Group; launched a hyper-personalization service for newsletters.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "youlearn": {
+  "name": "YouLearn",
+  "sector": "Edtech",
+  "description": "Y Combinator-backed AI study platform turning PDFs, videos and lectures into notes, flashcards and practice exams.",
   "first_added": "2026-12-05",
   "last_mentioned": "2026-12-05"
  }
