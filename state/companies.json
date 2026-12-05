@@ -18,7 +18,7 @@
   "sector": "D2C personal care",
   "description": "Direct-to-consumer perfume brand selling through quick commerce and other online channels.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-10-08"
+  "last_mentioned": "2026-12-05"
  },
  "indifi": {
   "name": "Indifi",
@@ -74,7 +74,7 @@
   "sector": "Fintech",
   "description": "Payments and banking platform for businesses; partnered with OpenAI for ChatGPT advertising in India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-05"
  },
  "openai": {
   "name": "OpenAI",
@@ -837,7 +837,7 @@
   "sector": "E-commerce",
   "description": "Indian e-commerce marketplace; cofounder Vidit Aatrey spoke at the ET Startup Awards.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-05"
  },
  "pixxel": {
   "name": "Pixxel",
@@ -3210,7 +3210,7 @@
   "sector": "Manufacturing",
   "description": "Manufacturing and supply chain platform; raised its IPO fresh issue to Rs 2,830 crore.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-05"
  },
  "olxindia": {
   "name": "OLX India",
@@ -3469,7 +3469,7 @@
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-05"
  },
  "cdot": {
   "name": "C-DoT",
@@ -5590,7 +5590,7 @@
   "sector": "AI",
   "description": "Chinese AI lab that released the DeepSeek-V4.1-Flash-1017 model and search APIs.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-05"
  },
  "amazonconnect": {
   "name": "Amazon Connect",
@@ -9496,7 +9496,7 @@
   "sector": "Social entertainment",
   "description": "Live social entertainment platform in talks to raise $50-60 million at a $400 million valuation.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-10-26"
+  "last_mentioned": "2026-12-05"
  },
  "hornbillcapital": {
   "name": "Hornbill Capital",
@@ -14270,7 +14270,7 @@
   "sector": "Ride-hailing",
   "description": "Indian bike-taxi and ride-hailing platform whose annualised gross order value hit $4 billion.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-05"
  },
  "mobikwik": {
   "name": "MobiKwik",
@@ -14515,7 +14515,7 @@
   "sector": "Jewellery",
   "description": "Indian fine jewellery brand; raised over $100 million led by Multiples Alternate Asset Management to expand retail.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-05"
  },
  "multiplesalternateassetmanagement": {
   "name": "Multiples Alternate Asset Management",
@@ -15306,7 +15306,7 @@
   "sector": "Edtech",
   "description": "Education technology company whose shares jumped 9% as profit doubled.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-11-05"
+  "last_mentioned": "2026-12-05"
  },
  "americapac": {
   "name": "America PAC",
@@ -16209,7 +16209,7 @@
   "sector": "Wealthtech",
   "description": "Bengaluru-based wealthtech startup; approved conversion into a public limited company ahead of a potential IPO.",
   "first_added": "2026-11-08",
-  "last_mentioned": "2026-11-09"
+  "last_mentioned": "2026-12-05"
  },
  "layertwolabs": {
   "name": "LayerTwo Labs",
@@ -17406,7 +17406,7 @@
   "sector": "AI",
   "description": "Chinese AI company; hiring Silicon Valley engineers with about 16 San Francisco job openings.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-05"
  },
  "moonshotai": {
   "name": "Moonshot AI",
@@ -24539,7 +24539,7 @@
   "sector": "Travel tech",
   "description": "Technology-driven travel and hospitality brand; raised $75 million led by Kedaara Capital.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-05"
  },
  "ionicwealth": {
   "name": "Ionic Wealth",
@@ -24791,7 +24791,7 @@
   "sector": "Broking",
   "description": "Trading platform owned by Raise Financial Services.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-05"
  },
  "zorooms": {
   "name": "Zo Rooms",
@@ -25120,7 +25120,7 @@
   "sector": "Space tech",
   "description": "Bengaluru space startup developing a medium-lift reusable rocket and space infrastructure.",
   "first_added": "2026-11-30",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-05"
  },
  "stargazerfund": {
   "name": "Stargazer Fund",
@@ -25449,14 +25449,14 @@
   "sector": "Fintech",
   "description": "Home loan distribution startup; raised $15 million to expand into construction finance.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-05"
  },
  "ripikai": {
   "name": "Ripik.ai",
   "sector": "AI",
   "description": "Physical AI startup; raised $14 million led by Gaja Capital for industrial vision technology.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-05"
  },
  "gajacapital": {
   "name": "Gaja Capital",
@@ -25890,7 +25890,7 @@
   "sector": "Agritech",
   "description": "Agrifood supply chain startup; raised $35 million led by Impact Fund Denmark and Orios Capital.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-05"
  },
  "orioscapital": {
   "name": "Orios Capital",
@@ -27205,6 +27205,104 @@
   "name": "YouLearn",
   "sector": "Edtech",
   "description": "Y Combinator-backed AI study platform turning PDFs, videos and lectures into notes, flashcards and practice exams.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "promptfoo": {
+  "name": "Promptfoo",
+  "sector": "Cybersecurity",
+  "description": "Startup founded in 2024 that tests AI applications for security weaknesses; acquired by OpenAI.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "semqgroup": {
+  "name": "SEMQ Group",
+  "sector": "AI",
+  "description": "Launched the AI Reproducibility Index, a public benchmark measuring embedding model output consistency.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "rangsonsaerospace": {
+  "name": "Rangsons Aerospace",
+  "sector": "Defence aerospace",
+  "description": "Aerospace, defence and homeland security firm that raised Rs 170 crore from ValueQuest.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "baaz": {
+  "name": "Baaz",
+  "sector": "Mobility",
+  "description": "Mobility infrastructure startup that raised $5 million in a Series B round led by BIG Capital.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "soketai": {
+  "name": "Soket AI",
+  "sector": "AI",
+  "description": "Bengaluru-based AI startup that raised $27 million in a seed round backed by the IndiaAI Mission.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "isomorph": {
+  "name": "Isomorph",
+  "sector": "Enterprise technology",
+  "description": "Emerged from stealth with a $3.5 million seed round led by RTP Global.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "neuralgarage": {
+  "name": "NeuralGarage",
+  "sector": "AI",
+  "description": "Builds proprietary AI models for the global media and entertainment industry; raised $3 million.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "tonetag": {
+  "name": "ToneTag",
+  "sector": "Deeptech",
+  "description": "Bengaluru-based deeptech firm that elevated four executives to leadership roles.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "emversity": {
+  "name": "Emversity",
+  "sector": "Edtech",
+  "description": "Education-to-employment platform that acquired DFLY International, an aviation and hospitality training brand.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "inflexorventures": {
+  "name": "Inflexor Ventures",
+  "sector": "Venture capital",
+  "description": "Bengaluru-based venture capital firm whose third fund crossed 55% of its Rs 1,250 crore target.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "deephospital": {
+  "name": "Deep Hospital",
+  "sector": "Healthcare",
+  "description": "Nearly four-decade-old multi-specialty hospital in Ludhiana; partnered with Ujala Cygnus Hospitals.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "ujalacygnushospitals": {
+  "name": "Ujala Cygnus Hospitals",
+  "sector": "Healthcare",
+  "description": "Hospital chain backed by General Atlantic and Amar Ujala; acquired a stake in Deep Hospital.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "incredholdings": {
+  "name": "InCred Holdings",
+  "sector": "Financial services",
+  "description": "Parent of NBFC arm InCred Financial Services; filed its red herring prospectus for an IPO.",
+  "first_added": "2026-12-05",
+  "last_mentioned": "2026-12-05"
+ },
+ "fabhotels": {
+  "name": "FabHotels",
+  "sector": "Hospitality",
+  "description": "Budget hotel chain whose parent Travelstack Tech is preparing an IPO.",
   "first_added": "2026-12-05",
   "last_mentioned": "2026-12-05"
  }
