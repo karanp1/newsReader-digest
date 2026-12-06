@@ -18,7 +18,7 @@
   "sector": "D2C personal care",
   "description": "Direct-to-consumer perfume brand selling through quick commerce and other online channels.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "indifi": {
   "name": "Indifi",
@@ -67,14 +67,14 @@
   "sector": "Electric vehicles",
   "description": "Manufacturer of electric scooters and two-wheelers in India; raised Rs 1,000 crore via rights issue.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-06"
  },
  "razorpay": {
   "name": "Razorpay",
   "sector": "Fintech",
   "description": "Payments and banking platform for businesses; partnered with OpenAI for ChatGPT advertising in India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "openai": {
   "name": "OpenAI",
@@ -102,7 +102,7 @@
   "sector": "Venture capital",
   "description": "Indian venture capital firm investing in early-stage technology startups.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-10-14"
+  "last_mentioned": "2026-12-06"
  },
  "michaelsusandellfoundation": {
   "name": "Michael & Susan Dell Foundation",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "starlink": {
   "name": "Starlink",
@@ -158,14 +158,14 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
   "sector": "Conglomerate",
   "description": "Indian conglomerate spanning energy, retail and telecom; majority owner of Jio Platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "bhartiairtel": {
   "name": "Bharti Airtel",
@@ -186,14 +186,14 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "walmart": {
   "name": "Walmart",
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "myntra": {
   "name": "Myntra",
@@ -207,7 +207,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm and early Flipkart investor that has exited with large returns.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-06"
  },
  "tigerglobal": {
   "name": "Tiger Global",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "naukri": {
   "name": "Naukri",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "godigit": {
   "name": "Go Digit",
@@ -529,7 +529,7 @@
   "sector": "Electronics manufacturing",
   "description": "Indian electronics manufacturing services company producing components and systems.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-20"
+  "last_mentioned": "2026-12-06"
  },
  "bankofmaharashtra": {
   "name": "Bank of Maharashtra",
@@ -578,7 +578,7 @@
   "sector": "Crypto treasury",
   "description": "Sold 10,000 BTC and rebought 11,000, ending with 44,000 BTC on its balance sheet.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-06"
  },
  "firstsourcesolutions": {
   "name": "Firstsource Solutions",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -683,7 +683,7 @@
   "sector": "Quick commerce",
   "description": "Ranked fourth in product availability at 82.5%, per Bernstein.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-06"
  },
  "criteo": {
   "name": "Criteo",
@@ -837,7 +837,7 @@
   "sector": "E-commerce",
   "description": "Indian e-commerce marketplace; cofounder Vidit Aatrey spoke at the ET Startup Awards.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "pixxel": {
   "name": "Pixxel",
@@ -1026,7 +1026,7 @@
   "sector": "Pharmaceuticals",
   "description": "Drugmaker; its Andhra Pradesh plant received two U.S. FDA observations.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-06"
  },
  "paramount": {
   "name": "Paramount",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1355,14 +1355,14 @@
   "sector": "Banking",
   "description": "Private bank; offered credit card discounts on MacBook Neo during Flipkart sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-06"
  },
  "hdfcbank": {
   "name": "HDFC Bank",
   "sector": "Banking",
   "description": "Private bank; offered debit card discounts on MacBook Neo during Flipkart sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-06"
  },
  "inoxwind": {
   "name": "Inox Wind",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -1852,14 +1852,14 @@
   "sector": "Venture capital",
   "description": "Venture fund partnering on the DeepVerse deeptech policy platform.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-10-25"
+  "last_mentioned": "2026-12-06"
  },
  "lightspeed": {
   "name": "Lightspeed",
   "sector": "Venture capital",
   "description": "Venture fund partnering on the DeepVerse deeptech policy platform.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "climatecollectivefoundation": {
   "name": "Climate Collective Foundation",
@@ -1978,7 +1978,7 @@
   "sector": "Private equity",
   "description": "Existing Jio Platforms investor holding its stake through the IPO.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-10-15"
+  "last_mentioned": "2026-12-06"
  },
  "abudhabiinvestmentauthority": {
   "name": "Abu Dhabi Investment Authority",
@@ -2797,7 +2797,7 @@
   "sector": "IT services",
   "description": "Consulting and technology firm; a founding partner in Anthropic's Critical Infrastructure Defense Program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "crowdstrike": {
   "name": "CrowdStrike",
@@ -2888,7 +2888,7 @@
   "sector": "Chemicals",
   "description": "Soda ash, salt and specialty ingredients maker; shares rose 7% as soda ash volumes and scFOS sales recovered.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "lenskart": {
   "name": "Lenskart",
@@ -2916,7 +2916,7 @@
   "sector": "FMCG",
   "description": "Cigarettes, packaged foods and paperboards conglomerate; fell 3.25% on FII selling and weak Q1 FY27 results.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2026-12-06"
  },
  "jefferies": {
   "name": "Jefferies",
@@ -2972,7 +2972,7 @@
   "sector": "Banking",
   "description": "State Bank of India; bought ITC shares in the block deal where GQG sold its stake.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "aramco": {
   "name": "Aramco",
@@ -3112,7 +3112,7 @@
   "sector": "Chemicals",
   "description": "Caustic soda and chlor-alkali producer; cited as a valuation peer for Tata Chemicals.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-12"
+  "last_mentioned": "2026-12-06"
  },
  "hcltechnologies": {
   "name": "HCL Technologies",
@@ -3140,7 +3140,7 @@
   "sector": "Financial services",
   "description": "Non-bank lender; among the Sensex gainers on Monday.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-05"
+  "last_mentioned": "2026-12-06"
  },
  "tatasteel": {
   "name": "Tata Steel",
@@ -3210,7 +3210,7 @@
   "sector": "Manufacturing",
   "description": "Manufacturing and supply chain platform; raised its IPO fresh issue to Rs 2,830 crore.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "olxindia": {
   "name": "OLX India",
@@ -3462,14 +3462,14 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "swiggy": {
   "name": "Swiggy",
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "cdot": {
   "name": "C-DoT",
@@ -3805,7 +3805,7 @@
   "sector": "Sportswear",
   "description": "German sportswear brand; its former India sports marketing head moved to Blinkit's Bistro.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-14"
+  "last_mentioned": "2026-12-06"
  },
  "blaupunkt": {
   "name": "Blaupunkt",
@@ -4050,7 +4050,7 @@
   "sector": "Investment banking",
   "description": "Investment bank named among anchor investors in Jio Platforms' IPO.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-06"
  },
  "religare": {
   "name": "Religare",
@@ -4603,7 +4603,7 @@
   "sector": "Media",
   "description": "Indian business newspaper covering BR Shetty's lawsuit against Bank of Baroda.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-06"
  },
  "startupfortune": {
   "name": "StartupFortune",
@@ -5016,7 +5016,7 @@
   "sector": "Oil and gas",
   "description": "Indian state oil and gas explorer, a peer to Vedanta Oil and Gas.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-06"
  },
  "oilindia": {
   "name": "Oil India",
@@ -5205,7 +5205,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm in talks to invest in Skyroot Aerospace.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "benchmark": {
   "name": "Benchmark",
@@ -5317,7 +5317,7 @@
   "sector": "AI",
   "description": "French AI company that released Timestral, a family of time-series foundation models running on standard CPUs.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-06"
  },
  "mckinsey": {
   "name": "McKinsey",
@@ -5506,7 +5506,7 @@
   "sector": "E-commerce",
   "description": "Online grocery platform that received an FSSAI notice over health claims on rice bran oil.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-10-20"
+  "last_mentioned": "2026-12-06"
  },
  "geminiedibles": {
   "name": "Gemini Edibles",
@@ -5709,7 +5709,7 @@
   "sector": "Investment",
   "description": "Led a $12.5 million Series A round in healthtech startup Confido Health.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2026-10-20"
+  "last_mentioned": "2026-12-06"
  },
  "spillgames": {
   "name": "Spill Games",
@@ -5961,7 +5961,7 @@
   "sector": "Venture capital",
   "description": "US venture firm; led Even Healthcare's $50 million funding round.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "alphawave": {
   "name": "Alpha Wave",
@@ -8068,7 +8068,7 @@
   "sector": "Cloud storage",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-10-22"
+  "last_mentioned": "2026-12-06"
  },
  "instinct": {
   "name": "Instinct",
@@ -9496,7 +9496,7 @@
   "sector": "Social entertainment",
   "description": "Live social entertainment platform in talks to raise $50-60 million at a $400 million valuation.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "hornbillcapital": {
   "name": "Hornbill Capital",
@@ -9671,7 +9671,7 @@
   "sector": "Design software",
   "description": "Design platform that launched Canva Craft, its first in-house image generation model.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-06"
  },
  "cci": {
   "name": "CCI",
@@ -10021,7 +10021,7 @@
   "sector": "Enterprise software",
   "description": "US enterprise software company whose platform hosts AI agent deployments at customers.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "lulasarmy": {
   "name": "Lula's Army",
@@ -10672,7 +10672,7 @@
   "sector": "Electric vehicles",
   "description": "Indian electric scooter maker that posted its first quarterly profit.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-06"
  },
  "mrpl": {
   "name": "MRPL",
@@ -10728,7 +10728,7 @@
   "sector": "Automobiles",
   "description": "Indian two- and three-wheeler maker; peer comparison in today's digest.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-06"
  },
  "royalenfield": {
   "name": "Royal Enfield",
@@ -10742,7 +10742,7 @@
   "sector": "Automobiles",
   "description": "Indian two- and three-wheeler maker; peer comparison in today's digest.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-11-23"
+  "last_mentioned": "2026-12-06"
  },
  "hero": {
   "name": "Hero",
@@ -11001,7 +11001,7 @@
   "sector": "Consumer goods",
   "description": "Global consumer goods company; launched NOVA, five AI agents built with Microsoft to process orders.",
   "first_added": "2026-10-28",
-  "last_mentioned": "2026-11-05"
+  "last_mentioned": "2026-12-06"
  },
  "bayercropscience": {
   "name": "Bayer Crop Science",
@@ -11694,7 +11694,7 @@
   "sector": "Banking",
   "description": "Indian private bank; Q2 net profit rose 26% to Rs 416 crore.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "vedanta": {
   "name": "Vedanta",
@@ -12758,7 +12758,7 @@
   "sector": "AI",
   "description": "Developer of the Devin coding agent and the FrontierCode benchmark.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "robinson": {
   "name": "Robinson",
@@ -13199,7 +13199,7 @@
   "sector": "Space research",
   "description": "US space agency; applied Copilot to Earth science data.",
   "first_added": "2026-10-31",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-06"
  },
  "williams": {
   "name": "Williams",
@@ -14270,7 +14270,7 @@
   "sector": "Ride-hailing",
   "description": "Indian bike-taxi and ride-hailing platform whose annualised gross order value hit $4 billion.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "mobikwik": {
   "name": "MobiKwik",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "tencent": {
   "name": "Tencent",
@@ -14515,7 +14515,7 @@
   "sector": "Jewellery",
   "description": "Indian fine jewellery brand; raised over $100 million led by Multiples Alternate Asset Management to expand retail.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "multiplesalternateassetmanagement": {
   "name": "Multiples Alternate Asset Management",
@@ -14529,7 +14529,7 @@
   "sector": "Venture capital",
   "description": "Investor leading a $108-110 million round in AI chip startup Agrani Labs.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-06"
  },
  "samsungventures": {
   "name": "Samsung Ventures",
@@ -15285,7 +15285,7 @@
   "sector": "Media technology",
   "description": "Trump's media company; moved 4,259 Bitcoin worth $343.67 million to Crypto.com as collateral for convertible notes.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "cryptocom": {
   "name": "Crypto.com",
@@ -15306,7 +15306,7 @@
   "sector": "Edtech",
   "description": "Education technology company whose shares jumped 9% as profit doubled.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "americapac": {
   "name": "America PAC",
@@ -16020,7 +16020,7 @@
   "sector": "Asset management",
   "description": "Its Tristar Fund will invest Rs 300 crore in TASE Global.",
   "first_added": "2026-11-07",
-  "last_mentioned": "2026-11-07"
+  "last_mentioned": "2026-12-06"
  },
  "indoasiacopper": {
   "name": "Indo Asia Copper",
@@ -16209,7 +16209,7 @@
   "sector": "Wealthtech",
   "description": "Bengaluru-based wealthtech startup; approved conversion into a public limited company ahead of a potential IPO.",
   "first_added": "2026-11-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "layertwolabs": {
   "name": "LayerTwo Labs",
@@ -16867,7 +16867,7 @@
   "sector": "Oil and gas",
   "description": "British multinational oil and gas major.",
   "first_added": "2026-11-09",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-06"
  },
  "gabit": {
   "name": "Gabit",
@@ -17406,7 +17406,7 @@
   "sector": "AI",
   "description": "Chinese AI company; hiring Silicon Valley engineers with about 16 San Francisco job openings.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "moonshotai": {
   "name": "Moonshot AI",
@@ -18316,7 +18316,7 @@
   "sector": "Consumer durables",
   "description": "Indian RAC and electronics contract manufacturer; Q2 revenue grew 60% year-on-year.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2026-12-06"
  },
  "technoelectricengineering": {
   "name": "Techno Electric & Engineering",
@@ -18960,7 +18960,7 @@
   "sector": "Consumer goods",
   "description": "Reliance's FMCG arm selling Campa and Independence biscuits, with FY26 gross sales of Rs 22,000 crore.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "bharatsemi": {
   "name": "Bharat Semi",
@@ -19107,7 +19107,7 @@
   "sector": "Electronics manufacturing",
   "description": "Indian EMS company making PCBs and box-build electronics for auto, industrial and defence clients.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "rhimagnesitaindia": {
   "name": "RHI Magnesita India",
@@ -20871,7 +20871,7 @@
   "sector": "Data software",
   "description": "Data and AI platform company among overseas firms expanding in India.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-06"
  },
  "figma": {
   "name": "Figma",
@@ -21648,7 +21648,7 @@
   "sector": "Bitcoin",
   "description": "Bitcoin holding company that added $10 million of Bitcoin, bringing holdings to about 43,841 BTC.",
   "first_added": "2026-11-21",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "quprayog": {
   "name": "QuPrayog",
@@ -22460,7 +22460,7 @@
   "sector": "Government",
   "description": "Indian government initiative to fund and support AI development.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-06"
  },
  "iitkanpur": {
   "name": "IIT Kanpur",
@@ -23566,14 +23566,14 @@
   "sector": "Cloud data",
   "description": "Cloud data platform provider whose CoCo AI coding agent is used by Schroders.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-06"
  },
  "mercedesbenz": {
   "name": "Mercedes-Benz",
   "sector": "Automotive",
   "description": "German carmaker deploying Arena Physica's Atlas AI agents for electrical diagnostics on production lines.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-06"
  },
  "arenaphysica": {
   "name": "Arena Physica",
@@ -24133,7 +24133,7 @@
   "sector": "Telecom",
   "description": "US telecom operator; a partner in WhatsApp's in-app travel eSIM feature.",
   "first_added": "2026-11-27",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-06"
  },
  "geojitinvestments": {
   "name": "Geojit Investments",
@@ -24504,7 +24504,7 @@
   "sector": "Defence aerospace",
   "description": "Indian state-run maker of missiles and defence systems; rose in the defence stock rally.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-06"
  },
  "grse": {
   "name": "GRSE",
@@ -24539,7 +24539,7 @@
   "sector": "Travel tech",
   "description": "Technology-driven travel and hospitality brand; raised $75 million led by Kedaara Capital.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "ionicwealth": {
   "name": "Ionic Wealth",
@@ -24693,7 +24693,7 @@
   "sector": "Fintech",
   "description": "Parent of trading platform Dhan; launched AI-powered charting platform TradingCharts.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-06"
  },
  "biz2x": {
   "name": "Biz2X",
@@ -24791,7 +24791,7 @@
   "sector": "Broking",
   "description": "Trading platform owned by Raise Financial Services.",
   "first_added": "2026-11-28",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "zorooms": {
   "name": "Zo Rooms",
@@ -25120,7 +25120,7 @@
   "sector": "Space tech",
   "description": "Bengaluru space startup developing a medium-lift reusable rocket and space infrastructure.",
   "first_added": "2026-11-30",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "stargazerfund": {
   "name": "Stargazer Fund",
@@ -25449,28 +25449,28 @@
   "sector": "Fintech",
   "description": "Home loan distribution startup; raised $15 million to expand into construction finance.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "ripikai": {
   "name": "Ripik.ai",
   "sector": "AI",
   "description": "Physical AI startup; raised $14 million led by Gaja Capital for industrial vision technology.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "gajacapital": {
   "name": "Gaja Capital",
   "sector": "Private equity",
   "description": "Indian private equity firm; led Ripik.ai's $14 million funding round.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-06"
  },
  "forceventures": {
   "name": "Force Ventures",
   "sector": "Venture capital",
   "description": "Venture capital firm; existing investor in Ripik.ai's $14 million round.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-06"
  },
  "googlepay": {
   "name": "Google Pay",
@@ -25568,7 +25568,7 @@
   "sector": "Conglomerate",
   "description": "US holding company owning insurance, rail, energy and consumer businesses.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-06"
  },
  "fairfax": {
   "name": "Fairfax",
@@ -25610,7 +25610,7 @@
   "sector": "Electric vehicles",
   "description": "Indian maker of electric two- and three-wheelers under the Ampere brand.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-06"
  },
  "manipaleducationandmedicalgroup": {
   "name": "Manipal Education and Medical Group",
@@ -25666,7 +25666,7 @@
   "sector": "Telecom",
   "description": "Egyptian telecom operator that deployed Tejas Networks' optical transport platform on its network.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "mps": {
   "name": "MPS",
@@ -25890,14 +25890,14 @@
   "sector": "Agritech",
   "description": "Agrifood supply chain startup; raised $35 million led by Impact Fund Denmark and Orios Capital.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "orioscapital": {
   "name": "Orios Capital",
   "sector": "Venture capital",
   "description": "Indian VC firm; led FarMart's $35 million funding round.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-06"
  },
  "awayai": {
   "name": "Away AI",
@@ -26723,14 +26723,14 @@
   "sector": "Venture capital",
   "description": "Investor leading Cognition's $3 billion funding round.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "avenir": {
   "name": "Avenir",
   "sector": "Venture capital",
   "description": "Investor in Cognition's $3 billion funding round.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "commercetools": {
   "name": "Commercetools",
@@ -26744,7 +26744,7 @@
   "sector": "Crypto",
   "description": "Crypto firm that lent to Trump Media against Bitcoin collateral.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "coinbasecredit": {
   "name": "Coinbase Credit",
@@ -27122,14 +27122,14 @@
   "sector": "Cybersecurity",
   "description": "Application security and delivery company acquiring AI agent security startup Zenity for about $700 million.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "zenity": {
   "name": "Zenity",
   "sector": "Cybersecurity",
   "description": "Israeli startup that maps and controls corporate AI agents; being acquired by F5.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "chalk": {
   "name": "Chalk",
@@ -27227,83 +27227,419 @@
   "sector": "Defence aerospace",
   "description": "Aerospace, defence and homeland security firm that raised Rs 170 crore from ValueQuest.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "baaz": {
   "name": "Baaz",
   "sector": "Mobility",
   "description": "Mobility infrastructure startup that raised $5 million in a Series B round led by BIG Capital.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "soketai": {
   "name": "Soket AI",
   "sector": "AI",
   "description": "Bengaluru-based AI startup that raised $27 million in a seed round backed by the IndiaAI Mission.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "isomorph": {
   "name": "Isomorph",
   "sector": "Enterprise technology",
   "description": "Emerged from stealth with a $3.5 million seed round led by RTP Global.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "neuralgarage": {
   "name": "NeuralGarage",
   "sector": "AI",
   "description": "Builds proprietary AI models for the global media and entertainment industry; raised $3 million.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "tonetag": {
   "name": "ToneTag",
   "sector": "Deeptech",
   "description": "Bengaluru-based deeptech firm that elevated four executives to leadership roles.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "emversity": {
   "name": "Emversity",
   "sector": "Edtech",
   "description": "Education-to-employment platform that acquired DFLY International, an aviation and hospitality training brand.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "inflexorventures": {
   "name": "Inflexor Ventures",
   "sector": "Venture capital",
   "description": "Bengaluru-based venture capital firm whose third fund crossed 55% of its Rs 1,250 crore target.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "deephospital": {
   "name": "Deep Hospital",
   "sector": "Healthcare",
   "description": "Nearly four-decade-old multi-specialty hospital in Ludhiana; partnered with Ujala Cygnus Hospitals.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "ujalacygnushospitals": {
   "name": "Ujala Cygnus Hospitals",
   "sector": "Healthcare",
   "description": "Hospital chain backed by General Atlantic and Amar Ujala; acquired a stake in Deep Hospital.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "incredholdings": {
   "name": "InCred Holdings",
   "sector": "Financial services",
   "description": "Parent of NBFC arm InCred Financial Services; filed its red herring prospectus for an IPO.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "fabhotels": {
   "name": "FabHotels",
   "sector": "Hospitality",
   "description": "Budget hotel chain whose parent Travelstack Tech is preparing an IPO.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
+ },
+ "instakart": {
+  "name": "Instakart",
+  "sector": "Ecommerce logistics",
+  "description": "Flipkart-linked ecommerce logistics entity; among 12 food establishments whose Pune licences were suspended.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "ora": {
+  "name": "Ora",
+  "sector": "AI",
+  "description": "Startup helping AI agents complete website tasks; raised $75 million across seed and Series A.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "safeworld": {
+  "name": "SafeWorld",
+  "sector": "Robotics safety",
+  "description": "Startup building simulation-based safety testing and benchmarks for AI-powered robots with Nvidia.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "neonearth": {
+  "name": "Neon Earth",
+  "sector": "Home decor",
+  "description": "US home decor brand; launched Neon AI, a generative design tool for custom rugs, pillows and wallpaper.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "groupbayport": {
+  "name": "Group Bayport",
+  "sector": "Home decor",
+  "description": "Parent of Neon Earth with 12 brands and over 10,000 customizable products worldwide.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "63moons": {
+  "name": "63 moons",
+  "sector": "Financial services",
+  "description": "Indian financial technology group whose NSEL completed a Rs 1,950-crore settlement for claimants.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "cholamandalammsgeneralinsurance": {
+  "name": "Cholamandalam MS General Insurance",
+  "sector": "Insurance",
+  "description": "Indian general insurer; fined Rs 3 crore by IRDAI over commission, outsourcing and governance lapses.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "alvotech": {
+  "name": "Alvotech",
+  "sector": "Biopharmaceuticals",
+  "description": "Biosimilar developer that made the two denosumab biosimilars Dr. Reddy's will sell in the US.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "amgen": {
+  "name": "Amgen",
+  "sector": "Biotechnology",
+  "description": "US biotech whose Prolia and Xgeva drugs are the reference products for Dr. Reddy's new biosimilars.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "lakshmimachineworks": {
+  "name": "Lakshmi Machine Works",
+  "sector": "Textile machinery",
+  "description": "Indian textile machinery maker with a full order book for almost a year as spinning projects revive.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "lodhagroup": {
+  "name": "Lodha Group",
+  "sector": "Real estate",
+  "description": "Indian real estate developer; donated Rs 2 crore to Maharashtra's drought relief fund.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "unitedhealthcare": {
+  "name": "UnitedHealthcare",
+  "sector": "Health insurance",
+  "description": "US health insurer whose CEO Brian Thompson was killed in December 2024.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "collegevidya": {
+  "name": "College Vidya",
+  "sector": "Edtech",
+  "description": "Online higher education platform being acquired by PhysicsWallah.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "teamleaseedtech": {
+  "name": "TeamLease EdTech",
+  "sector": "Edtech",
+  "description": "Education technology arm of TeamLease being acquired by PhysicsWallah.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "dflyinternational": {
+  "name": "DFLY International",
+  "sector": "Education",
+  "description": "Training brand focused on aviation and hospitality careers; acquired by Emversity.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "ogoenergyindia": {
+  "name": "OGOEnergy India",
+  "sector": "Energy storage",
+  "description": "Battery and energy storage company being acquired by Zetwerk for Rs 8 crore.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "investec": {
+  "name": "Investec",
+  "sector": "Financial services",
+  "description": "Investment bank that warned slower gold lending could cut regional lenders' loan growth.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "docstox": {
+  "name": "DocStoX",
+  "sector": "Financial data",
+  "description": "Data provider cited on Kaynes Technology's Q2 profit drop and share slide.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "elcina": {
+  "name": "ELCINA",
+  "sector": "Electronics industry body",
+  "description": "Indian electronics industry association that flagged gaps in domestic value addition.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "salcomp": {
+  "name": "Salcomp",
+  "sector": "Electronics manufacturing",
+  "description": "Electronics manufacturer that said over 60% of charger components are still imported.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "bigcapital": {
+  "name": "BIG Capital",
+  "sector": "Venture capital",
+  "description": "Investor that led Baaz's $5 million Series B round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "quonacapital": {
+  "name": "Quona Capital",
+  "sector": "Venture capital",
+  "description": "Investor that co-led Ambak's $15 million funding round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "advantedgevc": {
+  "name": "AdvantEdge VC",
+  "sector": "Venture capital",
+  "description": "Existing investor in Ambak's funding round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "devc": {
+  "name": "DeVC",
+  "sector": "Venture capital",
+  "description": "Existing investor in Ambak's funding round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "unileverventures": {
+  "name": "Unilever Ventures",
+  "sector": "Venture capital",
+  "description": "Existing investor that led Secret Alchemist's $6 million round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "dsgconsumerpartners": {
+  "name": "DSG Consumer Partners",
+  "sector": "Venture capital",
+  "description": "Existing investor that led Secret Alchemist's $6 million round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "rtpglobal": {
+  "name": "RTP Global",
+  "sector": "Venture capital",
+  "description": "Investor that led Isomorph's $3.5 million seed round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "navamcapital": {
+  "name": "Navam Capital",
+  "sector": "Venture capital",
+  "description": "Investor that led NeuralGarage's $3 million Series A round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "pennanttechnologies": {
+  "name": "Pennant Technologies",
+  "sector": "Financial software",
+  "description": "Investor in Soket AI's $27 million seed round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "finvolve": {
+  "name": "Finvolve",
+  "sector": "Financial services",
+  "description": "Investor in Soket AI's $27 million seed round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "indiaaccelerator": {
+  "name": "India Accelerator",
+  "sector": "Venture capital",
+  "description": "Investor in Soket AI's seed round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "sequoiacapital": {
+  "name": "Sequoia Capital",
+  "sector": "Venture capital",
+  "description": "Investor that led Ora's $25 million seed round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "indexventures": {
+  "name": "Index Ventures",
+  "sector": "Venture capital",
+  "description": "Investor that led Ora's $25 million seed round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "ifdk": {
+  "name": "IFDK",
+  "sector": "Venture capital",
+  "description": "Investor that co-led FarMart's $35 million Series C round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "bio": {
+  "name": "BIO",
+  "sector": "Venture capital",
+  "description": "Investor that co-led FarMart's $35 million Series C round.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "asianinfrastructureinvestmentbank": {
+  "name": "Asian Infrastructure Investment Bank",
+  "sector": "Development finance",
+  "description": "Multilateral bank that committed capital to Inflexor Ventures' third fund.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "usnavy": {
+  "name": "US Navy",
+  "sector": "Defence",
+  "description": "US military branch named as a customer of Cognition's Devin agent.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "ticktick": {
+  "name": "TickTick",
+  "sector": "Productivity software",
+  "description": "Task management app used in a writer's ChatGPT morning briefing setup.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "colgatemaxfresh": {
+  "name": "Colgate MaxFresh",
+  "sector": "Consumer goods",
+  "description": "Toothpaste brand named in a weekly roundup of notable advertising campaigns.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "travelstacktech": {
+  "name": "Travelstack Tech",
+  "sector": "Hospitality",
+  "description": "Parent company of budget hotel chain FabHotels, planning an IPO.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "incredfinancialservices": {
+  "name": "InCred Financial Services",
+  "sector": "Lending",
+  "description": "NBFC arm of InCred Holdings, which filed for an IPO.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "ghcl": {
+  "name": "GHCL",
+  "sector": "Chemicals",
+  "description": "Indian soda ash maker named as a key player in commodity chemicals.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "nirma": {
+  "name": "Nirma",
+  "sector": "Chemicals",
+  "description": "Indian chemicals and consumer goods firm named as a soda ash player.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "dixontechnologies": {
+  "name": "Dixon Technologies",
+  "sector": "Electronics manufacturing",
+  "description": "Indian EMS company named as a key player alongside Kaynes Technology.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "teamlease": {
+  "name": "TeamLease",
+  "sector": "HR services",
+  "description": "Indian staffing and HR services firm whose EdTech arm PhysicsWallah plans to acquire.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "amarujala": {
+  "name": "Amar Ujala",
+  "sector": "Media",
+  "description": "Indian media group that backs hospital chain Ujala Cygnus Hospitals.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "niko": {
+  "name": "Niko",
+  "sector": "Energy",
+  "description": "Canadian oil and gas company and partner in the Reliance KG-D6 gas dispute.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "avenircapital": {
+  "name": "Avenir Capital",
+  "sector": "Venture capital",
+  "description": "Investor in Cognition's $3 billion raise at a $78 billion valuation.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
  }
 }
