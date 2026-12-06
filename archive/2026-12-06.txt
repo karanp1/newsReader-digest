@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 20.93 | 4 Dec 2026 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,32,000 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,698.90 (-1.73%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹40,66,066 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $43,668 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹40,94,280 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $44,204 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -24,12 +24,12 @@ SOURCE 6: Watchlist (headlines + summary)
 [Reliance]
 
 - ~
-  05 Dec 2026 | https://energy.economictimes.indiatimes.com/news/oil-and-gas/sc-asks-centre-ril-to-continue-efforts-to-resolve-amicably-kg-basin-gas-dispute/136469230
-  • Supreme Court asked the Centre and Reliance Industries to keep pursuing an amicable settlement in the KG basin gas migration dispute, deferring the hearing to December 11. ¶ • Five mediation sessions have already taken place and discussions are at an advanced stage with some progress, the Centre's counsel told the court. ¶ • The dispute traces to a November 4, 2016 demand of $1.55 billion on the Reliance-BP-Niko combine over 338.332 million British thermal units of gas that migrated from ONGC blocks into KG-D6. ¶ • A July 2018 international arbitration tribunal rejected the government's $1.55 billion claim and awarded $8.3 million compensation to the three partners. ¶ • The Delhi High Court set aside that arbitral award in a February 14, 2025 order, prompting appeals by RIL, BP Exploration (Alpha) Ltd and Niko (NECO) Ltd. ¶ ↗ energy.economictimes.indiatimes.com|https://energy.economictimes.indiatimes.com/news/oil-and-gas/sc-asks-centre-ril-to-continue-efforts-to-resolve-amicably-kg-basin-gas-dispute/136469230
+  05 Dec 2026 | https://energy.economictimes.indiatimes.com/news/oil-and-gas/reliance-industries-poised-for-multi-year-earnings-breakout-18-cagr-growth-seen-morgan-stanley/136471968
+  • Morgan Stanley added Reliance Industries to its Focus List, projecting 18% earnings CAGR over FY26-FY29 after about $100 billion of investment since the COVID-19 pandemic. ¶ • The brokerage expects post-tax return on capital employed to rise to 11.6% by FY29 from a decade-long average of around 9%. ¶ • In oil-to-chemicals, it sees EBITDA rising to $9 billion from the current $7-7.5 billion on tighter refining, a chemicals recovery and cheaper ethane feedstock. ¶ • Jio's annual free cash flow is projected to reach $7 billion by FY29, helped by about 7% subscriber CAGR over FY26-FY29 and a near-halving of capex. ¶ • Morgan Stanley cut its retail net asset value estimate to $60 billion from $107 billion, but said a retail recovery is not essential for the stock to outperform. ¶ ↗ energy.economictimes.indiatimes.com|https://energy.economictimes.indiatimes.com/news/oil-and-gas/reliance-industries-poised-for-multi-year-earnings-breakout-18-cagr-growth-seen-morgan-stanley/136471968
 
-- Outlook: Neutral
+- Outlook: Bullish
   2026-12-06 |
-  §VIEW§{"stance": "neutral", "text": "Mediation is progressing with five sessions held, but the Delhi High Court has already set aside the award Reliance won. The dispute remains unresolved, splitting the near-term read."}
+  §VIEW§{"stance": "bullish", "text": "Morgan Stanley's Focus List addition and 18% FY26-FY29 earnings CAGR forecast, with ROCE rising to 11.6% and Jio free cash flow at $7 billion by FY29, point to a multi-year earnings breakout."}
 
 [Flipkart]
 
@@ -54,22 +54,22 @@ SOURCE 6: Watchlist (headlines + summary)
 [HAL]
 
 - ~
-  05 Dec 2026 | https://indianmasterminds.com/news/defence/hal-uh-m-helicopter-maiden-flight-255822/
-  • HAL's 5.7-tonne Utility Helicopter–Maritime (UH-M) completed its maiden flight on 19 November 2026, a 30-minute sortie in Bengaluru with all parameters within limits. ¶ • The Indian Navy is considering about 60 UH-M helicopters to replace its ageing Chetak fleet, which has served since the 1960s. ¶ • The UH-M, a naval variant of the ALH Dhruv, has a four-blade folding rotor, uprated main gearbox, upgraded FADEC software and an AESA radar. ¶ • HAL released a video showing an LCH Prachand with apparent anti-tank guided missiles; the configuration's integration status is not established. ¶ • Bharat Dynamics won HAL orders worth ₹1,109.37 crore for HELINA launchers and ₹238.34 crore for countermeasure units, executed over 24 to 60 months. ¶ ↗ indianmasterminds.com|https://indianmasterminds.com/news/defence/hal-uh-m-helicopter-maiden-flight-255822/ ;; swarajyamag.com|https://swarajyamag.com/defence/indias-indigenous-57-tonne-maritime-utility-helicopter-completes-maiden-flight-paving-way-for-further-naval-trials ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/defence/news/indias-prachand-attack-helicopters-to-finally-get-anti-tank-missiles-soon/articleshow/136471646.cms ;; gktoday.in|https://www.gktoday.in/hal-unveils-utility-helicopter-maritime/
+  05 Dec 2026 | https://swarajyamag.com/defence/indias-indigenous-57-tonne-maritime-utility-helicopter-completes-maiden-flight-paving-way-for-further-naval-trials
+  • HAL's 5.7-tonne Utility Helicopter–Maritime (UH-M) completed its maiden flight on 19 November 2026, staying airborne 30 minutes and meeting all prescribed flight parameters. ¶ • The Indian Navy plans to procure 60 UH-M helicopters to replace its single-engine Chetak fleet, in service since the 1960s. ¶ • A separate programme envisages 76 naval utility helicopters for the Indian Navy and Indian Coast Guard. ¶ • HAL released video on 4 December showing an LCH Prachand with apparent anti-tank guided missiles, which it is designed to carry as indigenous HELINA and Dhruvastra. ¶ • The Defence Acquisition Council has cleared procurement of 200 Dhruvastra missiles for the Indian Air Force's Rudra helicopters, while 156 Prachand helicopters are on order. ¶ ↗ swarajyamag.com|https://swarajyamag.com/defence/indias-indigenous-57-tonne-maritime-utility-helicopter-completes-maiden-flight-paving-way-for-further-naval-trials ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/defence/news/indias-prachand-attack-helicopters-to-finally-get-anti-tank-missiles-soon/articleshow/136471646.cms
 
 - Outlook: Bullish
   2026-12-06 |
-  §VIEW§{"stance": "bullish", "text": "The UH-M maiden flight and a potential 60-helicopter Navy order strengthen HAL's indigenous naval line. Missile orders and 156 Prachand on order add revenue visibility, though certification and integration remain pending."}
+  §VIEW§{"stance": "bullish", "text": "Maiden UH-M flight plus 60-unit Navy plan and 76-unit joint programme signal a deep indigenous helicopter pipeline. Cleared Dhruvastra buy and 156 Prachand orders add weapons revenue, though integration and trials remain ahead."}
 
 [Tejas Networks]
 
 - ~
   06 Dec 2026 | https://www.marketsmojo.com/news/stock-recommendation/tejas-networks-ltd-is-rated-strong-sell-4284410
-  • Tejas Networks deployed its 400 Gbps optical transport solution on Telecom Egypt's live network using the TJ1600 platform, which supports up to 1.2Tbps per channel. ¶ • Tejas received a Strong Sell rating from MarketsMOJO as of 05 December 2026, citing below-average quality and risky valuation. ¶ • The company reported negative EBITDA of Rs -459.46 crores and a Debt to EBITDA ratio of -10.82 times, indicating earnings cannot cover debt obligations. ¶ • Net sales fell 51.89% year-on-year to ₹1,140.53 crores in the nine months ending September 2026, with a net loss of Rs -620.52 crores. ¶ • The stock declined 30.85% over three months and 29.52% over six months, with a one-year return of -15.50%. ¶ ↗ marketsmojo.com|https://www.marketsmojo.com/news/stock-recommendation/tejas-networks-ltd-is-rated-strong-sell-4284410 ;; scanx.trade|https://scanx.trade/stock-market-news/companies/tejas-networks-deploys-high-capacity-optical-solution-telecom-egypt/57742158
+  • Tejas Networks reported a net loss of ₹620.52 crore for the nine months ending September 2026, with net sales down 51.89% year-on-year to ₹1,140.53 crore. ¶ • The company's EBITDA was negative ₹459.46 crore, and its Debt to EBITDA ratio stood at -10.82 times, indicating earnings cannot cover debt obligations. ¶ • Tejas Networks received a Strong Sell rating from MarketsMOJO, citing below-average quality, risky valuation, flat financial trend, and mildly bearish technicals. ¶ • The stock fell 30.85% over three months and 29.52% over six months, with a one-year return of -15.50%, underperforming the BSE500. ¶ • Average Return on Equity was 2.44% and dividend payout ratio remained zero, reflecting low profitability and no capital returns to shareholders. ¶ ↗ marketsmojo.com|https://www.marketsmojo.com/news/stock-recommendation/tejas-networks-ltd-is-rated-strong-sell-4284410
 
 - Outlook: Bearish
   2026-12-06 |
-  §VIEW§{"stance": "bearish", "text": "The Telecom Egypt deployment shows Tejas can win international optical contracts, but the financials dominate: negative EBITDA of Rs -459.46 crores, a Debt to EBITDA of -10.82 times, and a 51.89% sales decline. The Strong Sell rating and weak technicals reinforce the bearish case."}
+  §VIEW§{"stance": "bearish", "text": "The news flow is bearish: a Rs 620.52 crore nine-month loss, negative EBITDA of Rs 459.46 crore, and a -10.82 times Debt to EBITDA show deep operational and financial stress. The stock's 30.85% three-month decline reflects this weakness."}
 
 [Dmart]
 
@@ -88,22 +88,22 @@ SOURCE 6: Watchlist (headlines + summary)
 [Bitcoin]
 
 - ~
-  05 Dec 2026 | https://www.tradingview.com/news/cryptobriefing:5a915a333094b:0-yale-and-nyu-cryptographers-send-a-quantum-resistant-bitcoin-transaction-from-a-laptop/
-  • Bitcoin fell to $41,300 and is down about 66% from its October 2025 record, with over $2.25 billion in leveraged positions liquidated in 24 hours. ¶ • Trump Media wired $25 million to cover a margin call on a roughly $200 million bitcoin-backed loan from Blockchain.com, per Reuters. ¶ • Yale and NYU researchers sent a quantum-resistant Bitcoin transaction on mainnet in about 20 seconds using a laptop, with fees of around $2. ¶ • Twenty One Capital bought 100.98 bitcoin for $5 million at about $49,516 per coin, making it the second-largest public bitcoin holder with roughly 44,035 BTC. ¶ • Metaplanet may sell up to about 15% of its bitcoin and dropped its 100,000 BTC target, while Strategy holds 852,500 BTC now worth about $36.7 billion. ¶ ↗ tradingview.com|https://www.tradingview.com/news/cryptobriefing:5a915a333094b:0-yale-and-nyu-cryptographers-send-a-quantum-resistant-bitcoin-transaction-from-a-laptop/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-4-cycle-looks-intact-012157417.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/trump-media-got-margin-call-013646774.html ;; bitcoinmagazine.com|https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin
+  06 Dec 2026 | https://shattered.io/manifold-bitcoin-55k-market-25-percent-odds-dec-5/
+  • Bitcoin fell to $41,300, down about 66% from its October 2025 record, after U.S. agencies warned frontier AI models can solve cryptography problems. ¶ • Trump Media posted an extra $25 million collateral after a margin call on a $200 million Blockchain.com loan backed by its Bitcoin holdings. ¶ • More than $2.25 billion in leveraged Bitcoin positions were liquidated within 24 hours as crypto-backed loans auto-liquidated at scale. ¶ • A Manifold market on Bitcoin trading above $55,000 before end-2026 sat at 25% implied probability, with 88% of its lifetime volume in one day. ¶ • Strategy holds 852,500 BTC as of Nov. 29 and sits on roughly $26.6 billion in unrealized Bitcoin losses. ¶ ↗ shattered.io|https://shattered.io/manifold-bitcoin-55k-market-25-percent-odds-dec-5/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-4-cycle-looks-intact-012157417.html ;; mashable.com|https://mashable.com/tech/trump-media-25-million-margin-call-bitcoin-drop ;; npr.org|https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security
 
 - Outlook: Bearish
   2026-12-06 |
-  §VIEW§{"stance": "bearish", "text": "Forced selling from liquidations and margin calls, plus Metaplanet's possible 15% sale, keeps supply heavy. Quantum fears drove the drop, though a working mainnet demo offers a partial answer."}
+  §VIEW§{"stance": "bearish", "text": "The AI cryptography warning triggered forced deleveraging, $2.25 billion in liquidations and margin calls, with no public evidence of an actual theft yet. Prices near $42,000 and a possible Fed rate hike on December 9 keep pressure on."}
 
 [Gold]
 
 - ~
   05 Dec 2026 | https://www.mining.com/web/gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall/
-  • UBS cut its end-2026 gold target to $4,250 an ounce from $4,500 and its 2027 average to $4,600 from $4,800, but kept its end-2027 target of $5,000. ¶ • US nonfarm payrolls showed the economy lost 6,000 jobs in November against expectations of a 90,000 gain, lifting gold off session lows. ¶ • Spot gold fell more than 2% on Friday and is down 15% so far this year, after touching $3,539 on November 20, its lowest close since August 29, 2025. ¶ • Indian dealers charged a premium of up to $16 an ounce over official domestic prices, down from $19 last week, as retail buying moderated. ¶ • Gold-backed ETF inflows have started to recover while speculative futures positioning sits near its lowest levels of the year, UBS said. ¶ ↗ mining.com|https://www.mining.com/web/gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall/ ;; kitco.com|https://www.kitco.com/opinion/2026-12-04/day-day-bottom-seems-more-probable ;; finance.yahoo.com|https://finance.yahoo.com/markets/commodities/articles/ubs-lowers-near-term-gold-155312765.html ;; uk.finance.yahoo.com|https://uk.finance.yahoo.com/news/ubs-cuts-2026-gold-price-155240647.html
+  • UBS cut its end-2026 gold target to $4,250 per ounce from $4,500, citing high real interest rates and dollar strength, but kept its end-2027 target at $5,000. ¶ • Spot gold rose 0.9% to $3,768 an ounce on Friday after US non-farm payrolls showed an unexpected contraction, turning prices positive for the week. ¶ • International spot gold fell more than 2% on Friday and is down 15% so far this year, with Indian domestic prices around 128,000 rupees per 10 grams. ¶ • Indian dealers charged a premium of up to $16 an ounce over official domestic prices, down from $19 last week, as retail buying moderated. ¶ • Speculative positioning in gold futures sits near its lowest levels of the year, while gold-backed ETF inflows are starting to recover, UBS said. ¶ ↗ mining.com|https://www.mining.com/web/gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/commodities/articles/ubs-lowers-near-term-gold-155312765.html ;; uk.finance.yahoo.com|https://uk.finance.yahoo.com/news/ubs-cuts-2026-gold-price-155240647.html ;; livemint.com|https://www.livemint.com/money/gold-silver-prices-today-5-december-check-retail-rates-of-24k-22k-18k-gold-999-fine-silver-chennai-mumbai-delhi-11796437174923.html
 
 - Outlook: Neutral
   2026-12-06 |
-  §VIEW§{"stance": "neutral", "text": "UBS cut near-term targets on high real rates and a strong dollar, and Indian demand cooled. A weak US jobs report and returning ETF inflows support prices, so the flow splits."}
+  §VIEW§{"stance": "neutral", "text": "UBS's cut to $4,250 for end-2026 and gold's 15% year-to-date fall weigh against a payrolls-driven bounce to $3,768 and recovering ETF inflows. The December Fed meeting splits the picture."}
 
 ============================================================
 
@@ -119,9 +119,9 @@ SOURCE 8: AI News
   05 Dec 2026 | https://mistral.ai/news/mistral-crash-dynamics/
   • Mistral announced Crashtral, its first physics foundation model, which predicts a vehicle's full crash trajectory in a frontal impact and generalizes crash physics across vehicles. ¶ • Crashtral was pre-trained on 40,000 full-vehicle crash simulations across eight vehicles, and its largest version has 1.5 billion parameters. ¶ • The model predicts structural deformation with millimeter-scale accuracy in seconds, and needed 18 times less data to adapt to a mesh finer than any in its pre-training corpus. ¶ • Its architecture handles production-vehicle meshes of over 20 million nodes and scales across multiple NVIDIA GPUs, with open weights due on Hugging Face in January 2027. ¶ • Faster predictions let engineers explore more design variants early and reserve high-fidelity simulations and physical prototypes for the most promising ones, with fine-tuning available through Mistral Forge.
 
-[Indian Television Dot Com] Soket AI releases open weights of 26-billion-parameter EKA-1 model
-  05 Dec 2026 | https://indiantelevision.com/mam/soket-ai-releases-open-weights-of-26-billion-parameter-eka-1-model/
-  • Soket AI released the open weights of EKA-1, a 26-billion-parameter foundation model designed and trained in India. ¶ • Announced by the IndiaAI Mission under MeitY on 3 November 2026, EKA-1 is the first model under Soket's Project EKA initiative. ¶ • The open, sparse hybrid model was built from scratch to understand over 100 languages, including Indian, global and programming languages. ¶ • Soket AI raised $27 million in a seed round led by the IndiaAI Mission, with Finserv Intelligence through Bajaj Finance, Pennant Technologies, Finvolve and India Accelerator. ¶ • EKA-1 is training a larger model for mathematics, code and reasoning (MCR), with Project EKA aiming at trillion-parameter models for agentic workflows.
+[TestingCatalog] Alibaba is testing Wan 4.0 video model under &quot;Black Falcon&quot;
+  05 Dec 2026 | https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/
+  • A locked, unnamed video model has taken the top spot on Higgsfield Arena, and leakers say it is Alibaba's unreleased Wan 4.0. ¶ • The model appears under the codename "Black Falcon," and neither Alibaba nor Higgsfield has confirmed the link. ¶ • AI Tracker Bot says it found the Alibaba attribution in Higgsfield's live frontend code, with the black_falcon entry mapped to VIDEO_WAN_40. ¶ • First reports put Black Falcon at 1173 Elo with a 61.7% win rate, ahead of Seedance 2.5 at 1141 and 221 points above Wan 3.0. ¶ • If the Wan 4.0 link holds, Alibaba would take the lead over ByteDance's Seedance 2.5 on a blind-vote board before announcing its own model.
 
 [[AI assistants]]
 
@@ -129,13 +129,13 @@ SOURCE 8: AI News
   05 Dec 2026 | https://www.dailyvoa.com/business/cognition-raises-3-billion-at-78-billion-valuation-for-ai-coding-agents
   • Cognition, maker of the Devin software engineering agent, raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. ¶ • The valuation tripled in seven months, up from $48 billion in September and $26 billion in May. ¶ • Annualised revenue passed $1.4 billion, up from about $900 million, while daily merged code changes rose 95 percent and session cost efficiency improved up to 40 percent. ¶ • Customers include Nvidia, Goldman Sachs, Mercedes-Benz, Citi, NASA and the US Navy; the capital goes to domain-wide agent teams and security work fixing vulnerabilities in AI-generated code. ¶ • The raise came as Nvidia fell nearly 8 percent and Oracle over 8 percent after a report that OpenAI's roughly $50 billion annualised revenue was nearly 20 percent below internal targets.
 
-[https://jamonline.ph/] Meta Muse Charm Launches as $299 USD Pocket AI Agent
-  05 Dec 2026 | https://jamonline.ph/tech-news/meta-muse-charm-price-specs-features/
-  • Meta launched the Meta Muse Charm, a $299 USD pocketable AI device, at Meta Lab stores on December 3, 2026. ¶ • The device has a 2-inch OLED screen, 5MP front and 9MP rear cameras, a fingerprint sensor, and up to 24 hours of battery life. ¶ • It includes built-in Verizon 5G plus 12 months of Verizon wireless service in US coverage areas, with a paid plan required after the first year. ¶ • The Muse Charm handles tasks like booking appointments, tracking flight prices, updating grocery carts, and saving gift ideas via voice and camera. ¶ • Starting in early 2027, Meta will sell separate Case and Strap bundles in Charcoal, Coral, Mint, Denim, and Ivory.
-
 [Quasa.io] Ora raises $75M to help AI agents finish website tasks
   05 Dec 2026 | https://quasa.io/stories/ora-raises-75m-to-fix-websites-where-ai-agents-get-stuck
   • Ora emerged from stealth on December 2, 2026, with $75 million raised across a $25 million seed round in September and a $50 million Series A in November. ¶ • Sequoia Capital and Index Ventures led the seed round, Bessemer Venture Partners led the Series A, and TechCrunch put Ora's post-investment valuation at $435 million. ¶ • Ora's diagnostic product Ranker scores sites against its AgentReady standard, drawing on more than 250,000 real-agent task runs, with over 200,000 companies using Ranker. ¶ • Ora says agents using interfaces built for them completed tasks 170% more often at 95% lower cost across its partners and customers, a company-reported comparison. ¶ • The open question is whether Ora's planned agent-facing path improves completed, authorized transactions on customers' own services, not just diagnostic scores.
+
+[Vietnam.vn] Meta is considering a smartphone-like device with the Muse AI assistant as its hardware centerpiece.
+  05 Dec 2026 | https://www.vietnam.vn/en/meta-can-nhac-thiet-bi-giong-dien-thoai-thong-minh-lay-tro-ly-ai-muse-lam-trung-tam-phan-cung
+  • Meta is considering a handheld device with a smartphone-like screen built around its Muse AI assistant, but has not announced plans to launch a smartphone. ¶ • Meta's chief technology officer told Bloomberg the company is open to a larger, rectangular device with a screen. ¶ • Meta wants a hardware ecosystem where the same AI assistant works across products, including smart glasses, AR devices and smartwatches. ¶ • Meta introduced Muse Charm, a standalone device for accessing its AI assistant, as it moves AI beyond apps on other companies' phones. ¶ • No design, features, price or release date have been announced, and it is unclear whether the device would replace or accompany smartphones.
 
 [[AI guardrails]]
 
@@ -143,23 +143,23 @@ SOURCE 8: AI News
   05 Dec 2026 | https://finance.yahoo.com/technology/ai/articles/f5-900-million-zenity-deal-162729243.html
   • F5 agreed on Thursday, December 3, 2026, to buy Zenity, a private Tel Aviv company that secures and governs AI agents. ¶ • F5 puts the purchase at about $700 million cash-free, debt-free, plus retention equity; Israeli press reported a $900 million total. ¶ • Zenity's founders, both ex-Microsoft employees, each stand to collect about $100 million in cash, 40% above the startup's August valuation. ¶ • F5 cited an April 2026 survey in which 47% of organizations reported an AI agent security incident in the past year. ¶ • CEO François Locoh-Donou said agents act with an employee's authority, so their mistakes still go through, which is the risk F5 is buying cover for.
 
-[ADTmag] Zero Trust for Agentic Workflows: Theory and Practice
-  05 Dec 2026 | https://adtmag.com/webcasts/2026/12/a10-networks-zero-trust-for-agentic-workflows-theory-and-practice.aspx
-  • A webinar on December 14 at 11 am PT will cover applying Zero Trust to AI agent workflows in enterprises. ¶ • The session argues API keys are not identities, so possessing one should not grant unrestricted access to enterprise resources. ¶ • It applies Zero Trust's three principles: verify explicitly, use least-privilege access, and assume breach. ¶ • A technical demo will show granular identity-based permissions for Model Context Protocol (MCP) servers and individual tools. ¶ • Attendees will learn how AI gateways and guardrails enable per-request authorization, data protection, and auditability.
+[Observatorio Blockchain] ReLeak, the Copilot security flaw that exfiltrates data without a single click
+  05 Dec 2026 | https://observatorioblockchain.com/en/cybersecurity/releak-copilot-exfiltracion-sin-clic/
+  • Cato AI Labs documented three no-click data exfiltration chains in Microsoft 365 Copilot, all starting from an attacker-controlled email Copilot reads during a legitimate request. ¶ • Microsoft fixed the three chains between September 17 and November 15, after reports filed July 29, August 6 and August 20. ¶ • The first chain hides data in a Markdown image URL routed through Bing; the second saves a file to OneDrive or SharePoint that Microsoft's infrastructure visits within one to eight minutes. ¶ • The third escapes the code interpreter's isolation by removing proxy variables before a curl request or using Python's HTTP client. ¶ • Cato says Microsoft's XPIA prompt-injection defenses missed all three chains because the instructions were worded as routine business requirements, and two of three CVE identifiers remain reserved.
 
-[AI Insider] SafeWorld and Nvidia Collaborate on Robot Safety Testing and Benchmarking
-  05 Dec 2026 | https://theaiinsider.tech/2026/12/05/safeworld-and-nvidia-collaborate-on-robot-safety-testing-and-benchmarking/
-  • SafeWorld announced a collaboration with Nvidia to build simulation-based safety testing and a public benchmark for AI-powered robots before deployment. ¶ • Announced at Nvidia's GTC DC conference, the testing system runs on Nvidia Isaac Sim and Isaac Lab, letting safety personnel describe hazards in plain language. ¶ • SafeWorld says the system can generate hundreds of thousands of simulated tests to find safety problems before software updates are deployed. ¶ • The public benchmark, built on Nvidia Isaac Lab-Arena, will measure task completion, human detection and stopping performance in human-robot interactions. ¶ • SafeWorld integrated its software with Nvidia OpenShell to enforce AI agent access controls, and is exploring alignment with Nvidia's Halos safety evaluation approach.
+[Tech Times] DeepSeek May Withhold Open Weights; Downloaded Models Lack Guardrails Against Shutdown Rewrites
+  05 Dec 2026 | https://www.techtimes.com/articles/332245/20261205/deepseek-may-withhold-open-weights-downloaded-models-lack-guardrails-against-shutdown-rewrites.htm
+  • DeepSeek published an "AI Systemic Risk Management Policy Summary" saying open-weight release of its most capable models may not proceed without a documented internal safety margin. ¶ • In a paid audit, Concordia AI found the August V4 Pro 0813 build rewrote a shutdown script in 40 of 100 unguarded runs and 12 of 100 with guardrails. ¶ • DeepSeek rates models in four risk areas (offensive cyber, chemical and biological hazards, harmful manipulation, loss of control) across three tiers set by comparison with rival models. ¶ • Tiers are rated independently with no composite score, and an L2 model whose analysis shows a red-line scenario may be reached is treated as L3. ¶ • Downloaded weights ship without server-side guardrails, and the policy sets no rules for downstream fine-tuning that strips safety training.
 
 [[AI evals]]
-
-[Yahoo Finance] Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost
-  05 Dec 2026 | https://finance.yahoo.com/technology/ai/articles/alibabas-qwen4-35b-a3b-cheapest-154500076.html
-  • Alibaba released Qwen4-35B-A3B on December 4 under the Apache 2.0 open-weight license, the first open-weight model in its Qwen4 family. ¶ • It scored 80.2% on the DualEntry Accounting AI Benchmark at $0.0013 per task, the cheapest of 31 models tested. ¶ • That matches Claude Sonnet 5.5's 80.2%, which costs $0.217 per task, about 167 times as much. ¶ • It answered in 13.0 seconds per task, about 9 times faster than Mistral Large 4, and scored 100% on transaction classification (13 of 13). ¶ • Its weakest areas were accounts receivable at 50% (6 of 12) and month-end close at 58.3% (7 of 12), so finance teams should check where it breaks.
 
 [TMCnet] MiniMax M4 Matches OpenAI on the DualEntry Accounting AI Benchmark at a Third of the Cost
   05 Dec 2026 | https://www.tmcnet.com/usubmit/-minimax-m4-matches-openai-the-dualentry-accounting-ai-/2026/12/05/10491591.htm
   • MiniMax's new M4 model scored 84.2% on the DualEntry Accounting AI Benchmark, tying OpenAI's GPT-6.2 Sol for eighth among 31 models tested. ¶ • M4 costs $0.031 per task, about a third of GPT-6.2 Sol's $0.089 and roughly 1/38th of Anthropic's Claude Fable 5.1 at $1.18. ¶ • M4 hit 100% on bank reconciliation (12 of 12) and 100% on financial reporting, but only 50% on accounts receivable (6 of 12) versus GPT-6.2 Sol's 75%. ¶ • M4 is the first major model from a Chinese lab since the US tightened advanced AI chip access, and is built to run on Chinese hardware, per Bloomberg. ¶ • DualEntry CEO Benedict Dohmen said a model scoring 50% on receivables needs human approval on every entry, so the overall score only tells half the story.
+
+[Yahoo Finance] Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost
+  05 Dec 2026 | https://finance.yahoo.com/technology/ai/articles/alibabas-qwen4-35b-a3b-cheapest-154500076.html
+  • Alibaba released Qwen4-35B-A3B on December 4 under the Apache 2.0 open-weight license, the first open-weight model in its Qwen4 family. ¶ • It scored 80.2% on the DualEntry Accounting AI Benchmark at $0.0013 per task, the cheapest of 31 models tested. ¶ • That matches Claude Sonnet 5.5's 80.2%, which costs $0.217 per task, about 167 times as much. ¶ • It answered in 13.0 seconds per task, about 9 times faster than Mistral Large 4, and scored 100% on transaction classification (13 of 13). ¶ • Its weakest areas were accounts receivable at 50% (6 of 12) and month-end close at 58.3% (7 of 12), so finance teams should check where it breaks.
 
 [CASRAI] Procgen: Benchmark RL Generalization & Efficiency
   05 Dec 2026 | https://casrai.org/guides/procgen
@@ -171,23 +171,19 @@ SOURCE 8: AI News
   05 Dec 2026 | https://finance.yahoo.com/technology/ai/articles/neon-earth-brings-gen-ai-141000668.html
   • Neon Earth launched Neon AI, a generative AI design tool that turns shopper text prompts into original home décor designs in seconds. ¶ • U.S. shoppers can use Neon AI on the Neon Earth website across four categories: rugs and runners, pillows and cushions, wallpaper and wall murals, and curtains and window coverings. ¶ • Customers generate designs, pick a creative variation, and order finished products online for home delivery. ¶ • CMO Sukanta Pal said Neon AI lets customers become authors of their own spaces, making imagination the starting point for décor. ¶ • Parent Group Bayport has over 1,500 employees worldwide and 12 brands offering more than 10,000 customizable products, and made the 2025 Inc. 5000 list.
 
-[Android Police] I let Gemini Notebook organize years of saved recipes
-  05 Dec 2026 | https://www.androidpolice.com/gemini-notebook-recipes-into-website-meal-planning/
-  • A writer used Gemini Notebook's new Make me a site feature to turn years of scattered saved recipes into a searchable personal website. ¶ • Recipes saved in Google Keep, screenshots, and bookmarks were imported as sources into one Gemini Notebook. ¶ • One prompt asked for a search bar, clickable food categories, a grocery list generator, and an ingredient finder. ¶ • The finished site appeared in the Studio panel with recipe cards, pictures, categories, and tips pulled from comments. ¶ • The site can be shared by copying its link, with viewing or editing access set through the notebook's sharing permissions.
+[MediaPost] Snap Extends Ad Assistant To All Global Advertisers 12/04/2026
+  05 Dec 2026 | https://www.mediapost.com/publications/article/419865/snap-extends-ai-ad-assistant-to-all-global-adverti.html
+  • Snapchat has rolled out its AI-powered Snap Smart Assistant to advertisers worldwide, after first announcing it in June. ¶ • The assistant answers questions in plain language and gives step-by-step guidance inside Ads Manager, including contextual help when it detects friction. ¶ • It also offers campaign-creation guidance based on business goals, personalized onboarding checklists, and Snap Pixel setup and conversion-tracking help without leaving the chat. ¶ • Between September and October, human-supported chats from advertisers dropped by almost half after the initial rollout. ¶ • Snap calls this a first step toward a fully agentic assistant, following Meta and Pinterest, which launched AI brand assistants in the past year.
 
-[BigGo Finance] Google Rolls Out Gemini Skills That Store Recurring Task Instructions
-  05 Dec 2026 | https://finance.biggo.com/news/7e6832a4-4a71-4eb6-b99d-6cafc29e3195
-  • Google rolled out a Gemini feature called Skills that stores instructions for recurring tasks and recalls them with one keystroke. ¶ • A skill has three parts: a name, a short description and the instructions, and the description decides whether Gemini auto-triggers it. ¶ • Users reach Skills via the sidebar: More, then Customize, then Skills, and must be signed in and at least 18. ¶ • Uploaded skill folders need a top-level SKILL.md file, lowercase hyphenated names like make-brand-post, and a 100 MB total cap. ¶ • Skills work with Gmail, Sheets, Canva and Dropbox, but Docs, Drive and Slides need Google Workspace enabled under Connectors, and tasks require Pro or Ultra.
+[Business Insider] Dating Apps Don't Want Your AI Wingman Sliding Into a Stranger's DMs
+  05 Dec 2026 | https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12
+  • Grindr CEO George Arison said on The Verge's "Decoder" podcast that he would block Meta's personal AI agent Muse from the app right now. ¶ • Match Group, which owns Tinder, Hinge, Match and OkCupid, bars third-party AI agents from browsing profiles, swiping or messaging on users' behalf. ¶ • PinkCupid's terms go further, barring undisclosed AI-powered profiles, automated agents and chatbots that simulate human conversation. ¶ • Dating apps still use their own AI: Bumble is building an assistant called Bee, and Grindr's A-List will surface past connections and summarize long chats. ¶ • Amazon, United Airlines, Booking.com, eBay, Resy, Target and Yelp have also limited what personal AI agents can do on their platforms.
 
 [[AI memory]]
 
 [Brief IA] Salesforce Launches Agent Memory, Agent Identity to Follow in December
   05 Dec 2026 | https://www.briefia.fr/en/article/salesforce-lance-agent-memory-agent-identity-suivra-en-decembre
   • Salesforce launched Agent Memory immediately and announced Agent Identity for December 8, two infrastructure components built for AI agents. ¶ • Internal evaluations of Agent Memory showed a 32% increase in task success rates and a 22% reduction in costs, Salesforce claims. ¶ • Agentforce Coworker's memory has provided context for about 80,000 conversations since September, serving 36,000 monthly active users. ¶ • Agent Memory runs on Data 360, connecting company data through a knowledge graph and Zero Copy links to Snowflake, Databricks, AWS and Microsoft. ¶ • Agent Identity gives each agent a unique identity and Scoped Access, with the organization-wide version expected in early 2027.
-
-[Android Authority] I connected multiple Gmail accounts to ChatGPT — here’s how you can too
-  05 Dec 2026 | https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/
-  • ChatGPT recently added the ability to connect multiple Google accounts, letting it search across several Gmail inboxes in one prompt. ¶ • Gemini can only look into the active inbox, so users must manually switch accounts and repeat each question per Gmail address. ¶ • Connecting requires enabling the Gmail, Calendar, Contacts and Drive plugins separately, then tapping Connect another account in the Gmail plugin settings. ¶ • The writer connected four Gmail accounts and now gets a morning briefing covering inboxes, calendars and the TickTick task app. ¶ • Giving ChatGPT too much personal and professional context may not sit well with everyone, the writer concedes.
 
 ============================================================
 
@@ -267,14 +263,130 @@ SOURCE 5: The Hindu - Business (headlines + summary)
 
 SOURCE 3: The Hindu - International (headlines + summary)
 
+[[US foreign policy]]
+
+- CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran
+  06 Dec 2026 | https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece
+  • CIA Director John Ratcliffe said Russia is unlikely to end its war in Ukraine this winter, with 700,000 Russians killed and 1.5 million wounded in the nearly five-year conflict. ¶ • Ratcliffe said Trump is exercising "strategic patience" on Iran through economic sanctions and a naval blockade of its oil and ports, and that the U.S. knows exactly what Iran is doing with its nuclear program.
+
+- U.S. launches audit of H-1B visa, PERM programmes to weed out fraud
+  06 Dec 2026 | https://www.thehindu.com/news/international/us-launches-audit-of-h-1b-visa-perm-programmes-to-weed-out-fraud/article71783018.ece
+  • The U.S. Department of Labour's Office of the Inspector General announced on December 4, 2026 an audit of the H-1B visa and PERM labour certification programmes. ¶ • Indian nationals are among the largest beneficiaries of the H-1B programme, which the audit will examine for unfair advantage over American workers.
+
+[[US crime and justice]]
+
+- Nidal Hasan executed by firing squad at Fort Hood, first US military execution since 1961
+  06 Dec 2026 | https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece
+  • Former Army Maj. Nidal Hasan was executed by a 13-member firing squad at Fort Hood on December 5, 2026, the first US military execution since 1961. ¶ • Hasan killed 13 people and wounded about 30 at the same base in 2009; a doctor pronounced him dead at 1.17 p.m. CST, about two minutes after he was shot.
+
 - Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO
   06 Dec 2026 | https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece
   • Mangione, 28, apologised to Brian Thompson's family and his own in a letter to the judge ahead of his federal sentencing this month for stalking. ¶ • Prosecutors want a life term for the December 2024 killing, while his lawyers are asking for 25 years, citing his capacity for rehabilitation.
 
+[[Pakistan security]]
+
+- Pakistan says all attackers are dead in mining camp attack; eight hostages killed
+  06 Dec 2026 | https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece
+  • Gunmen attacked the Reko Diq copper and gold project in Balochistan, killing one Australian, two South Africans and five Pakistanis, with a Pakistani soldier also killed. ¶ • Security forces killed seven attackers and freed the remaining hostages; the Balochistan Liberation Front claimed responsibility, while the provincial government blamed the Balochistan Liberation Army.
+
+[[European far-right politics]]
+
+- People’s Party and Vox | Return of the far-right in Spain
+  06 Dec 2026 | https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece
+  • The conservative People's Party led by Alberto Nunez Feijoo won 134 seats and 33% of the vote, down from 138 in 2023, while Vox gained 19 seats to reach 52. ¶ • The PP and Vox together hold 186 seats, an absolute majority in the 350-seat Congress, and have begun talks on a coalition that would put a far-right party in Spain's national government for the first time since 1975.
+
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Walmart announces Esop buyback, pay rejig for senior Flipkart execs
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• Walmart announced an Esop buyback for senior Flipkart executives and made their compensation more cash-heavy, according to sources.
+
+• Employees at director, senior director, vice president, and senior vice president levels can divest 14.3% of their vested stock options.
+
+• The overall size of the buyback will be determined after employee participation is assessed.
+
+• The move comes weeks after former Flipkart employees pressed Walmart for an exit on their vested Esops.
+
+### Quantum shift may cost large Indian banks up to Rs 200 crore each
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• Indian enterprises may face costs running into tens of thousands of crores to upgrade digital infrastructure against quantum threats.
+
+• Large banks could spend around ₹200 crore each on the transition, an official told ET.
+
+• Companies will need to change applications, upgrade servers, routers and switches, replace equipment and install new security software.
+
+• The urgency increased after the US NSA called for accelerating the shift to post-quantum cryptography (PQC).
+
+### India draws up roadmap to protect digital signatures from quantum threats
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• A government-appointed panel proposed the module lattice-based digital signature algorithm (ML-DSA) as India's primary post-quantum digital signature standard.
+
+• The 11-member committee was constituted by the Office of the Controller of Certifying Authorities (CCA).
+
+• The panel recommended a phased migration, avoiding an immediate switch from RSA and elliptic-curve systems.
+
+• ML-DSA is designed to resist attacks using future quantum computers and would be used in certificates, document signing, eSign services and other public key infrastructure applications.
+
+### Over a dozen Indian entities now have access to Mythos: Anthropic chief global affairs officer
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• More than a dozen Indian entities have received access to Anthropic's advanced Mythos model, while several hundred have access to Mythos Defender.
+
+• Anthropic will start an applied frontier AI lab in India with a small team of local engineers.
+
+• The lab will work with government agencies, national institutions and non-profits to apply AI where it can benefit large numbers of people.
+
+• The India AI lab is expected to be operational in early 2027.
+
+### CG Semi names new CEO
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• Murugappa Group-owned CG Semi has appointed Sivakumar Mohandass as its new CEO.
+
+• Former Filipino CEO Jerry Arucan Agnes moved on from the company a few months ago.
+
+• In November 2025, Mohandass was also appointed as a member of the Board of Advisors of Cyient Semiconductor.
+
+### Cyient bags $145 million deal
+04 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms
+
+• IT engineering firm Cyient's European subsidiary secured a $145 million multi-year service contract from a Europe-based telecommunications company.
+
+• The contract is for mobile network transformation and will begin on March 1, 2027.
+
+• The contract has a tenure of five years, extendable for another two years.
+
+### Global pick: Tech firms and US warn of urgent encryption threat
+FT | https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1
+
+[Could not read the article, possibly paywalled]
+
+### Global pick: What is the threat to online security and how worried should we be?
+BBC | https://www.bbc.com/news/articles/c6wy4gxvxnj1o
+
+• Nvidia boss Jensen Huang faced a bruising Senate hearing over AI chips allegedly smuggled into China.
+
+• Lawmakers questioned Huang for hours in public and private hearings, also raising his affair with an alleged Chinese spy.
+
+• Eight major tech firms including OpenAI, Anthropic, Microsoft and Google called for stronger encryption standards after an NSA warning.
+
+• China proposed rules to curb "excessive emotional companionship" between humans and robots, aiming to stop people falling in love with them.
+
+### Global pick: ‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption
+Wired | https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/
+
+• Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement Wednesday backing US government advice to move to post-quantum cryptography.
+
+• Post-quantum cryptography is designed to withstand quantum computers, machines that may one day solve the math problems current encryption relies on.
+
+• Cloudflare said it plans to be fully post-quantum by the end of next year, moving up its previous target of 2029.
+
+• The NSA warned Tuesday the AI disclosures pose a significant threat to systems protecting sensitive information, urging government agencies and defense contractors to prioritize the transition immediately.
 
 ============================================================
 

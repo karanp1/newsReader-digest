@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -179,7 +179,7 @@
   "sector": "Financial services",
   "description": "Indian brokerage and financial services firm; values Jio Platforms and rates Reliance Industries a buy.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "flipkart": {
   "name": "Flipkart",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "adobe": {
   "name": "Adobe",
@@ -1320,7 +1320,7 @@
   "sector": "Engineering services",
   "description": "Engineering research and development services company; shares jumped 6%.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "tvsmotor": {
   "name": "TVS Motor",
@@ -1348,7 +1348,7 @@
   "sector": "Consumer electronics",
   "description": "iPhone and MacBook maker; discounts on MacBook Neo offered during Flipkart's sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "icicibank": {
   "name": "ICICI Bank",
@@ -1439,7 +1439,7 @@
   "sector": "Banking",
   "description": "Investment bank; maintains Buy on Info Edge with up to 27% upside.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "nuvama": {
   "name": "Nuvama",
@@ -1908,7 +1908,7 @@
   "sector": "Financial services",
   "description": "Investment bank appointed for Jio Platforms' IPO.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "bankofamerica": {
   "name": "Bank of America",
@@ -2643,7 +2643,7 @@
   "sector": "Banking",
   "description": "Swiss bank; kept a $5,400 gold target for September 2027 while warning of a $4,000 retest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-06"
  },
  "crditagricole": {
   "name": "Crédit Agricole",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "accenture": {
   "name": "Accenture",
@@ -2937,7 +2937,7 @@
   "sector": "Financial services",
   "description": "Research firm; downgraded Tech Mahindra to Sell and cut Usha Martin's grade to Hold.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-06"
  },
  "alphawaveventures": {
   "name": "Alpha Wave Ventures",
@@ -3266,14 +3266,14 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-06"
  },
  "gartner": {
   "name": "Gartner",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -5590,7 +5590,7 @@
   "sector": "AI",
   "description": "Chinese AI lab that released the DeepSeek-V4.1-Flash-1017 model and search APIs.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "amazonconnect": {
   "name": "Amazon Connect",
@@ -7928,7 +7928,7 @@
   "sector": "Enterprise software",
   "description": "Database and cloud firm partnering with M42 and AstraZeneca on AI health infrastructure.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "m42": {
   "name": "M42",
@@ -9559,7 +9559,7 @@
   "sector": "Dating apps",
   "description": "Owner of Tinder and Hinge; a US Senate report found its apps connected users with nearly 1.5 million scammers.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-10-26"
+  "last_mentioned": "2026-12-06"
  },
  "tinder": {
   "name": "Tinder",
@@ -15516,7 +15516,7 @@
   "sector": "Semiconductors",
   "description": "Indian OSAT/ATMP facility that became operational this year.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "cdil": {
   "name": "CDIL",
@@ -17490,7 +17490,7 @@
   "sector": "Cloud services",
   "description": "Web infrastructure and security company; a GitBook attacker reached a Cloudflare API key.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-06"
  },
  "dgft": {
   "name": "DGFT",
@@ -25946,7 +25946,7 @@
   "sector": "Dating app",
   "description": "Agreed in October to go private in a $1.3 billion deal, far below its peak valuation.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-06"
  },
  "unblocked": {
   "name": "Unblocked",
@@ -27639,6 +27639,20 @@
   "name": "Avenir Capital",
   "sector": "Venture capital",
   "description": "Investor in Cognition's $3 billion raise at a $78 billion valuation.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "snap": {
+  "name": "Snap",
+  "sector": "Social media",
+  "description": "Snapchat parent; rolled out its AI-powered Snap Smart Assistant to advertisers worldwide.",
+  "first_added": "2026-12-06",
+  "last_mentioned": "2026-12-06"
+ },
+ "grindr": {
+  "name": "Grindr",
+  "sector": "Dating apps",
+  "description": "LGBTQ+ dating app; its CEO said he would block Meta's Muse AI agent from the platform.",
   "first_added": "2026-12-06",
   "last_mentioned": "2026-12-06"
  }
