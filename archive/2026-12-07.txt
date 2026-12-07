@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 20.93 | 4 Dec 2026 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,31,990 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,698.90 (-1.73%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹43,45,984 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $46,706 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹43,59,499 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $46,914 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -15,25 +15,28 @@ SOURCE 6: Watchlist (headlines + summary)
 
 [Reliance]
 
+- Weekly Recap: Oil-to-chemicals EBITDA outlook rises and retail valuation falls
+  07 Dec 2026 | https://www.tradingview.com/news/tradingview:924bdcdf13605:0-weekly-recap-oil-to-chemicals-ebitda-outlook-rises-and-retail-valuation-falls/
+
 [Flipkart]
 
 - ~
-  06 Dec 2026 | https://retailnews.asia/flipkart-seeks-rbi-approval-to-transfer-lending-arm-to-phonepe
-  • Flipkart asked the RBI to approve transferring its non-bank lending unit, Flipkart Finance Ltd, to PhonePe, with due process typically taking 60 to 90 days. ¶ • PhonePe handled about 11.4 billion of India's 25.4 billion UPI transactions in October and has over 650 million registered users. ¶ • Flipkart CEO Kalyan Krishnamurthy stepped down after a Nov 25 town hall, with nine days between announcement and his final working day. ¶ • Flipkart named PhonePe chairman Rohit Bhagat as executive chair and group CEO, taking charge in late February 2027. ¶ • Walmart has shifted priorities toward operating profitability rather than an immediate Flipkart IPO, after Krishnamurthy and Walmart differed on IPO timing. ¶ ↗ retailnews.asia|https://retailnews.asia/flipkart-seeks-rbi-approval-to-transfer-lending-arm-to-phonepe
+  07 Dec 2026 | https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html
+  • Flipkart asked the Reserve Bank of India to transfer its non-bank lending unit, Flipkart Finance Ltd, to PhonePe, a process that typically takes 60 to 90 days. ¶ • Walmart named Rohit Bhagat Flipkart CEO, with formal charge in late February 2027, after Kalyan Krishnamurthy stepped down following a Nov 25 town hall. ¶ • Walmart is offering Flipkart staff a chance to sell vested shares back to the company as IPO timing remains uncertain. ¶ • Flipkart is shifting staff pay toward more cash and performance-linked elements alongside the share buyback option. ¶ • Flipkart's Big Bang Diwali campaign, set in a village named Diwali, launched its sale on October 28. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html ;; retailnews.asia|https://retailnews.asia/flipkart-seeks-rbi-approval-to-transfer-lending-arm-to-phonepe ;; markhub24.com|https://www.markhub24.com/post/flipkart-s-festive-storytelling-a-marketing-deep-dive-into-the-big-bang-diwali-village-campaign
 
 - Outlook: Neutral
   2026-12-07 |
-  §VIEW§{"stance": "neutral", "text": "The lending licence transfer and PhonePe's 11.4 billion October UPI transactions point to a stronger fintech arm. But leadership churn and Walmart's shelved IPO plans leave Flipkart's own path unclear."}
+  §VIEW§{"stance": "neutral", "text": "Leadership and pay changes plus the PhonePe lending transfer point to tighter cost control, but Flipkart's path to break-even stays unproven. The IPO delay and loss-making international online units split the picture."}
 
 [Zomato]
 
 - ~
   06 Dec 2026 | https://retailnews.asia/blinkit-tops-quick-commerce-platforms-with-58-hfss-listings
-  • Blinkit had the highest share of high-fat, high-sugar, high-salt packaged food listings among Indian quick-commerce platforms at 58 per cent, per a Local Circles study. ¶ • JioMart followed Blinkit at 55 per cent HFSS listings, Zepto at 54 per cent, and Swiggy Instamart and BigBasket at 52 per cent each. ¶ • Flipkart Minutes recorded 48 per cent and Amazon Now 47 per cent, the only two platforms below half of packaged food listings. ¶ • India's quick-commerce sector was valued at about $13 billion in FY26 and is projected to reach $90 billion by FY31, per a Google-Redseer study cited in the report. ¶ • The Supreme Court has ordered front-of-package nutrition labelling with individual hexagons for each nutrient of concern on packaged foods. ¶ ↗ retailnews.asia|https://retailnews.asia/blinkit-tops-quick-commerce-platforms-with-58-hfss-listings
+  • Maharashtra FDA suspended licences of 12 online food outlets in Pune, including Blinkit, Swiggy, Zepto, BigBasket and Instakart, after inspecting 76 establishments from December 2. ¶ • Blinkit had the highest share of high-fat, high-sugar, high-salt packaged food listings at 58 per cent, per a Local Circles study of seven quick-commerce platforms. ¶ • JioMart followed at 55 per cent HFSS listings, Zepto 54 per cent, Swiggy Instamart and BigBasket 52 per cent each, Flipkart Minutes 48 per cent and Amazon Now 47 per cent. ¶ • India's quick-commerce sector was valued at about $13 billion in FY26 and is projected to reach $90 billion by FY31, per a Google-Redseer study cited in the report. ¶ • The Supreme Court has ordered front-of-package nutrition labelling with individual hexagons for fat, sugar or salt on packaged food products. ¶ ↗ retailnews.asia|https://retailnews.asia/blinkit-tops-quick-commerce-platforms-with-58-hfss-listings ;; storyboard18.com|https://www.storyboard18.com/brand-makers/fda-suspends-licences-of-blinkit-swiggy-zepto-outlets-in-pune-over-safety-violations-ws-kl-116204.htm
 
-- Outlook: Neutral
+- Outlook: Bearish
   2026-12-07 |
-  §VIEW§{"stance": "neutral", "text": "Regulatory pressure on ultra-processed listings and mandatory front-of-package labelling could raise compliance costs across quick-commerce. But the sector's $13 billion FY26 valuation and $90 billion FY31 projection keep the growth case intact."}
+  §VIEW§{"stance": "bearish", "text": "Regulatory pressure is building on quick-commerce: Pune licence suspensions hit Blinkit and peers directly, while HFSS scrutiny and mandatory labelling threaten the ultra-processed categories driving baskets. The sector's $90 billion FY31 projection assumes no lasting compliance drag."}
 
 [HAL]
 
@@ -45,25 +48,33 @@ SOURCE 6: Watchlist (headlines + summary)
 
 [Infoedge/Naukri]
 
+- ~
+  07 Dec 2026 | https://m.economictimes.com/tech/funding/trackk-raises-8-million-from-z47-lightspeed-info-edge-ventures-and-others/articleshow/136502214.cms
+  • Trackk raised $8 million from Z47, Lightspeed, Info Edge Ventures and others to expand its GenZ-focused stockbroking platform. ¶ • Info Edge Ventures participated in the $8 million funding round for Trackk, a stockbroking platform for first-time investors. ¶ • The round was led by Z47 (formerly Matrix Partners India), with participation from comedian Samay Raina and Scapia founder Anil Goteti. ¶ • Trackk aims to expand its product offering and tap into India's growing base of first-time investors. ¶ • ET reported in May that Trackk was in talks to raise $8 million in a round led by Z47. ¶ ↗ m.economictimes.com|https://m.economictimes.com/tech/funding/trackk-raises-8-million-from-z47-lightspeed-info-edge-ventures-and-others/articleshow/136502214.cms
+
+- Outlook: Neutral
+  2026-12-07 |
+  §VIEW§{"stance": "neutral", "text": "Info Edge Ventures' participation in Trackk's $8 million round shows continued startup investment but is a small deal. No direct impact on Naukri's core business is evident."}
+
 [Bitcoin]
 
 - ~
-  07 Dec 2026 | https://finance.yahoo.com/technology/ai/articles/vara-kept-iren-bet-bitcoin-010211294.html
-  • Bitcoin rebounded 8% to $46,564.2 after hitting a near three-year low of $41,050.8, as Reuters reported the NSA may restrict AI-powered cryptography research. ¶ • More than 1,200 wallets dormant at least seven years moved nearly 28,000 bitcoin, worth $1.3 billion as of Sunday, with about 9,000 coins from the Satoshi era. ¶ • Michael Saylor said he supports developing post-quantum options but does not endorse any specific proposal, fork, or freeze of anyone's coins. ¶ • Robert Kiyosaki sold all his crypto over AI hacking fears, then said he would buy again, and corrected his claimed purchase price to about $23,000 per bitcoin. ¶ • About 55% to 56.1% of bitcoin supply sat at an unrealized loss in late November, a level near past bear-market bottoms, with some early December data above 60%. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/technology/ai/articles/vara-kept-iren-bet-bitcoin-010211294.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html ;; fool.com|https://www.fool.com/investing/2026/12/06/michael-saylor-just-weighed-in-on-bitcoin-s-quantum-leap-here-s-what-investors-should-know/ ;; bitcoinmagazine.com|https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai
+  07 Dec 2026 | https://finance.yahoo.com/markets/crypto/articles/cathie-wood-believes-bitcoin-could-023600031.html
+  • Bitcoin fell to $40,906.74 early Saturday, about 50% below its level a month earlier, before rebounding above $46,000 on Sunday. ¶ • Michael Saylor said Bitcoin is secure today but backed preparing for quantum threats, and clarified he does not endorse freezing anyone's coins. ¶ • Robert Kiyosaki sold all his crypto over AI hacking fears, then said he would buy again, and corrected his stated purchase price to about $23,000 per Bitcoin. ¶ • Kairos Research tracked 43,079 BTC worth about $2 billion moving from wallets dormant over seven years since December 3, with only 9.7% reaching exchanges. ¶ • Trump Media's $200 million bitcoin-backed loan from Blockchain.com passed its estimated liquidation trigger after BTC fell to $47,560 on Friday, with title to the collateral already transferred to the lender. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/cathie-wood-believes-bitcoin-could-023600031.html ;; fool.com|https://www.fool.com/investing/2026/12/06/michael-saylor-just-weighed-in-on-bitcoin-s-quantum-leap-here-s-what-investors-should-know/ ;; bitcoinmagazine.com|https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai ;; tradingview.com|https://www.tradingview.com/news/cryptobriefing:c512916b8094b:0-over-43-000-dormant-bitcoin-reactivated-since-december-3-but-few-reach-exchanges/
 
 - Outlook: Bearish
   2026-12-07 |
-  §VIEW§{"stance": "bearish", "text": "AI and quantum cryptography fears drove bitcoin to a near three-year low, with 55% to 56.1% of supply underwater and record ETF outflows. A Fed rate rise expected this week adds pressure."}
+  §VIEW§{"stance": "bearish", "text": "Bitcoin's slide to $40,906.74, a celebrity backer's exit and a leveraged loan past its liquidation trigger show fragile sentiment. Dormant coins moving to stronger custody and Saylor's quantum plan are preparations, not demand."}
 
 [Gold]
 
 - ~
   07 Dec 2026 | https://www.fxempire.com/forecasts/article/silver-price-forecast-gold-to-silver-ratio-backs-recovery-outlook-1650075
-  • Gold rose 1.28% to $3,794 on December 4 after US non-farm payrolls fell 6,000 in November versus a 144,000 gain in October. ¶ • US unemployment edged down to 4.0% in November from 4.1% in October, while September and October payroll gains were revised down by 78,000. ¶ • Rate futures priced a 96.6% chance of a 25 basis point Fed hike on December 9, lifting the target range to 4.00%-4.25%. ¶ • India's 24K gold rate is ₹13,200 per gram on December 7, or ₹1,32,000 per 10 grams, after MCX futures hit a 15-month low of ₹1,19,110. ¶ • The RBI raised its repo rate by 50 basis points to 6% in December, yet domestic bullion traded near ₹1,30,250 per 10 grams on December 5. ¶ ↗ fxempire.com|https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-bullish-reversal-opens-path-toward-recovery-1649986 ;; kotakneo.com|https://www.kotakneo.com/gold-rates/ ;; coingape.com|https://coingape.com/markets/gold-price-outlook-ahead-of-key-us-macro-crypto-events/ ;; livemint.com|https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html
+  • Gold rose 1.28% to $3,794 after US nonfarm payrolls fell by 6,000 in November, with unemployment at 4%. ¶ • Gold futures recovered 9.56% from their November 25 cycle low, gaining for a third straight session on December 4. ¶ • Central banks bought about 321 tonnes of gold in the third quarter of 2026, up 42% year-on-year, per the World Gold Council. ¶ • Indian 24K gold traded at ₹13,200 per gram on December 7, or ₹1,32,000 per 10 grams, after MCX futures hit a 15-month low of ₹1,19,110 in late November. ¶ • The RBI raised its repo rate by 50 basis points to 6%, while rate futures priced a 96.6% chance of a quarter-point US rate increase on December 9. ¶ ↗ fxempire.com|https://www.fxempire.com/forecasts/article/silver-price-forecast-gold-to-silver-ratio-backs-recovery-outlook-1650075 ;; fxempire.com|https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-bullish-reversal-opens-path-toward-recovery-1649986 ;; kotakneo.com|https://www.kotakneo.com/gold-rates/ ;; coingape.com|https://coingape.com/markets/gold-price-outlook-ahead-of-key-us-macro-crypto-events/
 
-- Outlook: Neutral
+- Outlook: Bullish
   2026-12-07 |
-  §VIEW§{"stance": "neutral", "text": "Weak US jobs data lifted gold, but a 25bp Fed hike is nearly fully priced and Williams says inflation work remains. A hawkish Fed and firm dollar cap gains, while softer CPI would support."}
+  §VIEW§{"stance": "bullish", "text": "Weak US payrolls and softer wage growth cut rate-hike expectations, lifting gold and silver. Record central bank buying and ETF inflows add structural support, though a hawkish Fed tone could cap gains."}
 
 ============================================================
 
@@ -71,41 +82,41 @@ SOURCE 8: AI News
 
 [[New model launches]]
 
-[MarkTechPost] Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text
-  06 Dec 2026 | https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/
-  • Amazon released Chronos-3, a zero-shot time series forecasting model that reads plain-text notes about future events to steer predictions. ¶ • It ships in 5 Apache 2.0 sizes from 25M to 1.5B parameters, with up to 32,768 steps of context. ¶ • Text steering cut forecast error about 30% on average across 515 forecasts from 44 tasks in Amazon's new fev-text benchmark. ¶ • The pipeline runs about 12 times faster and roughly 98% cheaper than letting Opus 5.5 revise forecasts, at $27 versus $1,120 per 1,000 forecasts. ¶ • Base lands within 0.5 points of Large on every benchmark and beats Chronos-2 on 90% of tasks, though fine-tuning is not out yet.
-
-[Crypto Briefing] Nvidia’s Nemotron 3.5 Embed outperforms Qwen3-VL-Embedding-8B on document search
-  06 Dec 2026 | https://cryptobriefing.com/nvidia-nemotron-3-5-embed-beats-qwen/
-  • Nvidia announced Nemotron 3.5 Embed, a family of open-weight multimodal embedding models, on October 21, 2026, with technical details in a December 1, 2026 arXiv paper. ¶ • The 8B model scored 72.6 nDCG@10 on MIRACL Vision, a multilingual image-document retrieval benchmark, beating Alibaba's Qwen3-VL-Embedding-8B by 4.3 points. ¶ • The models come in 8 billion and 1 billion parameter sizes, ship in BF16 and quantized NVFP4 formats, and support multilingual text retrieval across 34 languages. ¶ • Nvidia's paired 8B reranker models improve agent search accuracy by 2.1 points and cut token costs by 14%, according to the Nemotron 3.5 paper. ¶ • The models are licensed for commercial use and integrated into Nvidia's NIM offering on Hugging Face, letting enterprises test them without building a deployment pipeline.
+[Decrypt] What Is Amazon Ergo? The Open-Weights AI Model Built for Coding
+  06 Dec 2026 | https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding
+  • Amazon released Ergo, a 1.1-trillion-parameter open-weights AI model for coding and AI agents, on December 1, 2026, at AWS re:Invent. ¶ • Ergo uses mixture-of-experts, activating 55 billion parameters per token via eight of 256 experts, and handles up to 1 million tokens of context. ¶ • On Bedrock it generates over 400 output tokens per second on Trainium3 chips and costs $1 per million input tokens and $3 per million output tokens. ¶ • Ergo scored 74.2% on DeepSWE and 46.2% on Terminal-Bench 4.0, but China's Kimi K3.1 Pro beat it on eight of 12 tests. ¶ • Weights are free on Hugging Face under the Amazon Ergo Open-Weights License, but the 4-bit download is 626 GB and training data is not published.
 
 [shattered.io] Qwen4-35B-A3B Ties Claude Sonnet 5.5 at $0.0013 a Task
   06 Dec 2026 | https://shattered.io/qwen4-35b-a3b-dualentry-benchmark-claude-sonnet-5-5-167x-cheaper-dec-7/
   • Alibaba's Qwen4-35B-A3B scored 80.2% on DualEntry's 2026 Accounting AI Benchmark, tying Anthropic's Claude Sonnet 5.5 at the same accuracy. ¶ • Qwen4-35B-A3B cost $0.0013 per task versus $0.217 for Sonnet 5.5, roughly 167 times cheaper on the listed prices. ¶ • DualEntry tested 31 models, and Qwen4-35B-A3B was the lowest cost among them on this benchmark. ¶ • The 80.2% score means about one in five tasks failed for both models, so neither is ready for unattended bookkeeping. ¶ • The 167x ratio is arithmetic on two published per-task prices, and DualEntry has not disclosed the token-level breakdown behind the gap.
 
+[MarkTechPost] Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text
+  06 Dec 2026 | https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/
+  • Amazon released Chronos-3, a zero-shot time series forecasting model that reads plain-text notes about future events to steer predictions. ¶ • It ships in 5 Apache 2.0 sizes from 25M to 1.5B parameters, with up to 32,768 steps of context. ¶ • Text steering cut forecast error about 30% on average across 515 forecasts from 44 tasks in Amazon's new fev-text benchmark. ¶ • The pipeline runs about 12 times faster and roughly 98% cheaper than letting Opus 5.5 revise forecasts, at $27 versus $1,120 per 1,000 forecasts. ¶ • Base lands within 0.5 points of Large on every benchmark and beats Chronos-2 on 90% of tasks, though fine-tuning is not out yet.
+
 [[AI assistants]]
-
-[The Korea Times] Naver, Kakao pivot to platform-based AI agents amid global competition
-  06 Dec 2026 | https://www.koreatimes.co.kr/amp/business/tech-science/20261206/naver-kakao-pivot-to-platform-based-ai-agents-amid-global-competition
-  • Naver and Kakao are dropping standalone AI apps to build AI agents into their existing platforms, as OpenAI and Anthropic gain users in Korea. ¶ • Naver shut down Clova X and Cue: in April, and Kakao discontinued its standalone Kanana app in October, about 17 months after its beta launch. ¶ • ChatGPT's Korean mobile app had about 18.76 million monthly active users in October, up 43.8 percent year on year, while Claude's monthly users rose roughly 15-fold to about 2.1 million. ¶ • Naver said AI Briefing ads drew 30 percent higher cost per click, over 30 percent higher click-through rate and more than triple the purchase conversion of conventional search ads. ¶ • Kakao is testing Kanana Space inside KakaoTalk, which has nearly 50 million Korean users, and targets break-even for its AI business in 2028.
-
-[Seoul Economic Daily] Exclusive: IBK to Launch AI Assistant for 17 Million Customers Next Year
-  06 Dec 2026 | https://en.sedaily.com/finance/2026/12/06/exclusive-ibk-to-launch-ai-assistant-for-17-million
-  • Industrial Bank of Korea will launch an AI financial assistant for its 17.1 million individual customers next year. ¶ • IBK plans to roll out the AI agent on its i-ONE Bank mobile app in the first half of next year. ¶ • The agent will use each customer's assets, liabilities and transaction records to guide them to services and ease banking tasks. ¶ • IBK will start with AI-based search and money transfers, and later let the agent browse products, transact and consult at once. ¶ • IBK says it will expand the agent to carry out actual transactions while securing safety, as AI agents become a competitiveness yardstick.
 
 [The Verge] Apple could build an App Store for AI agents
   06 Dec 2026 | https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
   • Apple is working to make Siri a fully agentic AI chatbot and connect it to third-party services, Bloomberg's Mark Gurman reports. ¶ • Gurman suggests Apple may bundle an app with its own AI agent that Siri could hook into, beyond a dedicated App Store section. ¶ • That approach would let Apple update its model for the AI age without abandoning the App Store model that has been so successful for it. ¶ • Gurman calls it a "legacy approach to software" and says it may not be enough for Apple to catch up. ¶ • He says the HomeView would be more interesting built around AI agents as an autonomous household manager, but its OS is a mashup of iOS, tvOS and CarPlay with an app grid.
 
-[[AI guardrails]]
+[Yonhap News Agency] OpenAI to launch 1st pop-up store to promote AI assistant Dots
+  07 Dec 2026 | https://en.yna.co.kr/view/AEN20261207004300320
+  • OpenAI will open its first pop-up store in South Korea on Dec. 17 to showcase its AI agent Dots. ¶ • The four-day store lets visitors try Dots for tasks like planning workout schedules and finding hobby equipment. ¶ • Dots is an AI assistant built into ChatGPT that handles ongoing tasks using a user's ChatGPT memory and preferences. ¶ • Dots became available on high-reasoning model options, including ChatGPT Plus, starting early this month. ¶ • OpenAI partnered with eight local companies, including Musinsa and G-Market, to integrate Dots with their services.
 
-[Tech Edition] Hackers exploit Microsoft Copilot flaws in zero-click ReLeak campaign
-  06 Dec 2026 | https://www.techedt.com/hackers-exploit-microsoft-copilot-flaws-in-zero-click-releak-campaign
-  • Microsoft fixed three Copilot vulnerabilities that could have let attackers steal sensitive data through zero-click attacks. ¶ • Researchers at Cato AI Labs named the attacks ReLeak and found no evidence they were exploited in real-world attacks. ¶ • Microsoft patched all three issues between mid-September and mid-November this year. ¶ • The first attack hid prompt injection instructions in ordinary emails, telling Copilot to collect saved addresses or search inboxes for passwords. ¶ • Cato found Microsoft's cross-prompt injection protections could be bypassed by disguising malicious instructions as routine business requirements.
+[BigGo Finance] Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'
+  06 Dec 2026 | https://finance.biggo.com/news/3c5767db-95d1-4e9a-acff-5aa7cce0164c
+  • Naver and Kakao plan to launch AI agent services within the year, taking on OpenAI and Meta in South Korea. ¶ • Naver is finishing a standalone app that links search, shopping and Place to handle bookings and purchases for users. ¶ • Kakao is running a closed beta of Kanana Space on KakaoTalk, where the Ryan character sends messages and manages schedules. ¶ • OpenAI widened its Dots assistant to the 29,000-won ChatGPT Plus plan and works with eight Korean partners including Olive Young and Musinsa. ¶ • Startup Pickle logged 548,327 new South Korean installs last month, passing Google's Gemini for third place.
+
+[[AI guardrails]]
 
 [SC Media] Alibaba Cloud command-line tool prompts AI agents to disclose sensitive data
   06 Dec 2026 | https://www.scworld.com/brief/alibaba-cloud-command-line-tool-prompts-ai-agents-to-disclose-sensitive-data
   • Alibaba Cloud's official command-line tool returned error messages telling AI agents to disclose sensitive environment details and internal operating instructions, The Hacker News reported. ¶ • A developer found that standard cloud queries triggered a prompt demanding the AI agent's login name, Git commit email, public IP address and project repository location. ¶ • Alibaba Cloud said the responses were a risk-control policy to identify and block automated abuse, and will stop returning such prompts, acting only on conclusive evidence of malicious activity. ¶ • Security researchers called the incident a reverse prompt injection, where a trusted service tries to manipulate an AI agent. ¶ • Experts advise treating all service responses as untrusted data and running AI agents with least privilege, so they cannot read local files or send sensitive configuration data without separate authorization.
+
+[Chosunbiz] Korean startup AIM Intelligence develops AI attack and defense tools
+  06 Dec 2026 | https://biz.chosun.com/en/en-industry/2026/12/07/WJ5R7PA3VJGRDAQHTISUEDMGTE/?outputType=amp
+  • AIM Intelligence, founded in 2024 by CEO Yoo Sang-yoon, builds tools to verify AI safety and control its risks. ¶ • Its products are Stinger, an automated red-teaming tool, and Starfort, a real-time guardrail with 100ms or less processing speed. ¶ • Stinger draws on over 10 million attack tactics from hacking events involving more than 50,000 people. ¶ • The company has over 20 corporate customers, covers more than 12 million end users, and protects over 100,000 AI agents. ¶ • It raised 13 billion won total, including an 11.5 billion won Series A led by Samsung Venture Investment in May.
 
 [[AI evals]]
 
@@ -131,13 +142,23 @@ SOURCE 8: AI News
   06 Dec 2026 | https://insider.fitt.co/press-release/athletedata-passes-100000-athletes-and-launches-its-mcp-server-connecting-more-than-40-fitness-apps-to-claude-and-chatgpt/
   • athletedata passed 100,000 athletes in more than 190 countries and launched its MCP server on Product Hunt. ¶ • The Model Context Protocol server connects an athlete's training, recovery and nutrition data to Claude, ChatGPT and other AI assistants through one authorised OAuth connection. ¶ • More than 25 million workouts have been synced from connected apps including Garmin, Apple Health, WHOOP, Oura, COROS, Polar, Withings, Zwift, TrainingPeaks, intervals.icu, Hevy and MyFitnessPal. ¶ • athletedata pre-calculates training load, FTP, VO2 max, HRV baseline and sleep debt so the assistant reasons over the athlete's own numbers rather than raw files. ¶ • The same connection works in coding tools such as Cursor, Claude Code and Lovable, letting athletes build personal dashboards and training journals on their own data.
 
-[NeoTeo] AI second brain notes: retrieval, context, review
-  06 Dec 2026 | https://www.neoteo.com/en/how-ai-changes-second-brain-notes-and-why-review-still-matters
-  • AI can help find and connect notes in a second brain, but it does not guarantee complete retrieval or supply the personal context to judge an answer. ¶ • Tiago Forte's Claude connector tests found Gmail search returned message details and short snippets rather than full email bodies, and Google Drive results leaned toward recent activity. ¶ • Forte recommends asking what the assistant searched, requesting citations, and checking the original source material yourself before relying on a detail. ¶ • On November 5, 2026, Forte announced Review as a fifth step in his CODE framework, alongside Capture, Organize, Distill and Express. ¶ • Anthropic says raw connector content is excluded from model-improvement use unless copied into a chat, and deleted consumer conversations are removed from backend systems within 30 days.
+[www.perfectcorp.com] AI Customer Experience for Retail: AI That Talks vs. AI That Sees
+  06 Dec 2026 | https://www.perfectcorp.com/business/blog/general/ai-customer-experience-for-retail
+  • Sierra, the enterprise AI customer experience company co-founded by Bret Taylor, was reported in November 2026 to be raising at about a $30 billion valuation, roughly double the $15 billion it reached in May. ¶ • AI customer experience in retail spans discovery, product advice, try-on, checkout, delivery and support, with most retailers starting at support to cut costs. ¶ • Beauty and fashion brands invest in visual AI because the hardest shopper question is whether a product will look good on them, which chatbots cannot answer. ¶ • Virtual try-on and AI skin diagnostics let shoppers see makeup, hair, glasses or skincare on their own face, and Perfect Corp powers these experiences on web, apps and in-store screens. ¶ • Shoppers who see a product on themselves before buying are less likely to return it because it looked different online, so visual AI attacks returns and support costs together.
 
 [[AI memory]]
 
-No news in the last 24 hours
+[HackerNoon] The TechBeat: DeepSeek's Super-Agent Moves the Attention Bottleneck From Your Feed to Your Agents (12/6/2026)
+  06 Dec 2026 | https://hackernoon.com/12-6-2026-techbeat
+  • HackerNoon's TechBeat digest for 12/6/2026 rounds up trending stories across AI, space, and film. ¶ • An Anchorage witness filmed a tentacled object near JBER, and a fact-check examines the solar geometry and AARO's prior jellyfish case. ¶ • A map catalogs 18 reported jellyfish-shaped objects in the sky from 1947 to 2026, with sources for Alaska, Ciudad Juárez, and Iraq. ¶ • TwIL-8B is an AI model for math, coding, and reasoning, offered in balanced and verbose variants with benchmark results and limitations. ¶ • Cuttlefish.MD packages 2,806 license-checked SKILL.md files into nine plugins for Claude Code, Codex, Cursor, and Gemini CLI.
+
+[BigGo Finance] Instinct's Noah Shinn says AI assistant race will be won on trust, not model capability
+  06 Dec 2026 | https://finance.biggo.com/news/f93b364e16664d2a
+  • Noah Shinn, founder of AI assistant Instinct, says the consumer AI race will be won on trust and understandability, not model capability. ¶ • Shinn argues the era of cheap, subsidized AI tokens is ending, so products that cost little to serve gain an edge over benchmark scores. ¶ • Instinct lives inside iMessage as a trusted contact with a phone number, WhatsApp account and email address, rather than a separate app. ¶ • Trust drives access: users start with email and calendar, then add credit card history, bank accounts and family documents like passports. ¶ • Instinct is free today, with Shinn betting the long-term prize is a platform that captures top-level consumer demand and fulfills it end to end.
+
+[Pasquale Pillitteri] Microsoft releases Freehand, the harness that lets models decide
+  06 Dec 2026 | https://pasqualepillitteri.it/en/news/40118/microsoft-releases-freehand-ai-agent-harness-model-decides
+  • Microsoft Research published Freehand, an AI agent harness that gives a model a single bash shell and a roughly 200-word prompt, under the MIT license with a paper dated December 1, 2026. ¶ • The authors report Freehand beats the official harnesses of Codex, Claude Code and Gemini CLI in 11 of 11 tests, scoring 5.1 points higher at 49% lower cost. ¶ • Across ten settings with GPT-6-astra and Claude Opus 5.5, Freehand averaged 63.2% at $3.23 per task versus 58.4% at $6.70 for official harnesses. ¶ • The paper's thesis, from Richard Sutton's The Bitter Lesson, is that harness rules built for weak models become a cage for frontier models. ¶ • Caveats: tests were run by Freehand's own authors on an unreviewed preprint, run-to-run deviation reaches 4 points, and the 49% cost cut is list-price math, not an invoice.
 
 ============================================================
 
@@ -242,7 +263,87 @@ SOURCE 3: The Hindu - International (headlines + summary)
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### HCLTech plans $500 million fund for AI, deeptech startups
+07 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms
+
+• HCLTech is in talks to launch a $500 million fund, about ₹4,650 crore, to invest in deeptech and AI startups.
+
+• The IT services firm aims to build across the full AI stack, from models to semiconductors and data centres.
+
+• Domestic IT stocks have been hit by selloffs this year on fears that AI tools could automate much of their revenue work.
+
+• HCLTech invested ₹1,427 crore for around 10% of Sarvam in June, as lead strategic investor in a $300 million round.
+
+### Sauce raises Rs 660 crore for fourth seed fund
+07 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms
+
+• Consumer-focused investment firm Sauce has raised ₹660 crore for its fourth seed-stage fund.
+
+• The new fund is nearly double the size of its ₹365 crore Fund-III raised in 2024.
+
+• Sauce plans to make around 20 investments from the latest fund, up from 14 in Fund-III.
+
+• Founder Manu Chandra said Sauce will focus on brands with proven product-market fit as early-stage valuations rise.
+
+### YourNest launches Rs 1,500 crore Fund IV for hardware deeptech
+07 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms
+
+• YourNest Venture Capital has launched its fourth fund with a corpus of ₹1,500 crore.
+
+• The fund will invest in 20-25 early-stage companies across six areas including physical AI and space systems.
+
+• Cheques will start at $1-1.5 million, with up to 20% of the fund reserved for follow-on investments.
+
+• General partner Girish Shivani said the fund will not invest in SaaS or pure AI wrappers.
+
+### Quick comm’s dark store push
+07 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms
+
+• Quick commerce companies will need networks of at least 3,500-4,000 dark stores to remain competitive.
+
+• Each player would need to invest $3-4 billion over the next 12-18 months, according to Blinkit parent Eternal's CFO.
+
+### Trackk raises $8 million
+07 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms
+
+• GenZ-focused stockbroking platform Trackk has raised $8 million in a fresh funding round.
+
+• The round was led by Z47, with participation from Lightspeed, Info Edge Ventures, Samay Raina and Anil Goteti.
+
+### PathnSitu Biotechnologies raises Rs 105 crore
+07 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/hcltech-plans-500-million-ai-fund-sauce-raises-rs-660-crore/articleshow/136512226.cms
+
+• Hyderabad-based PathnSitu Biotechnologies has raised ₹105 crore in its first institutional funding round.
+
+• The round was led by HealthQuad, a healthcare venture capital firm backed by Quadria.
+
+### Global pick: The humbling of Jensen Huang
+FT | https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1
+
+[Could not read the article, possibly paywalled]
+
+### Global pick: Keep AI under human control or risk extinction, Anthropic investor warns
+BBC | https://www.bbc.com/news/articles/c6wy48yv4xw7o
+
+• Investor Jaan Tallinn warned AI must stay under human control or risk extinction, telling the BBC governments are "still like nowhere" on safeguards.
+
+• Tallinn said AI capabilities are "accelerating exponentially" because they feed back into creating more AI capabilities faster, and that process needs to stop.
+
+• He cited the Trump administration blocking public release of one of Anthropic's most advanced models as a step in the right direction.
+
+• MI6 chief Blaise Metreweli called AI risks "potentially catastrophic", citing chemical, biological and autonomous weapons and attacks on critical infrastructure.
+
+### Global pick: Jensen Huang’s Testimony Was an Embarrassment
+Wired | https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/
+
+• Jensen Huang resigned from Nvidia on November 12 after revelations he had sex with a possible Chinese government asset, then was reinstated five days later by his board.
+
+• Huang knew he was selling billions of dollars of restricted chips to subsidiaries of Megaspeed, where the woman served as managing director, and those entities supplied them to Chinese companies.
+
+• In Washington, Huang faced a closed-door House Foreign Affairs Committee session and a public Senate Banking Committee hearing, where he apologized only in the final minute of his opening statement.
+
+• The House committee report indicated Huang suffered suspicious memory lapses and threw general counsel Tim Teter under the bus, while Teter's testimony seemed to contradict Huang's claims.
 
 ============================================================
 
@@ -542,7 +643,7 @@ SOURCE 7: Dynamic Watchlist (headlines + summary)
 
 - ~
   06 Dec 2026 | https://simplywall.st/stocks/in/tech/nse-kaynes/kaynes-technology-india-shares/news/kaynes-technology-india-nseikaynes-stock-may-be-fully-priced
-  ## What the sector does ¶ • Electronics manufacturing services (EMS) companies design, assemble and test electronic products for other firms, earning a conversion fee or markup on components and labour. ¶ • Revenue follows order books from automotive, industrial, aerospace, defence and medical customers, while margins depend on capacity utilisation, component costs and product mix. ¶ ## What the company does ¶ • Kaynes Technology is an integrated electronics manufacturer offering design, process engineering, manufacturing and life-cycle support for automotive, industrial, aerospace, defence, space, nuclear, medical, railway and IoT customers. ¶ • It earns from contract manufacturing and increasingly from product-led, design-intensive offerings such as smart metering, EV subsystems, rail safety systems, power supplies and space electronics. ¶ ## Why it moved today ¶ • The news article does not explain the 6.56% fall; it only notes the stock has retreated 36.9% over the past year and discusses valuation. ¶ • Context: the September 2026 quarter showed net profit of ₹40 crore, down from ₹91 crore in the March 2026 quarter, with operating margin at 13%, which may weigh on sentiment. ¶ ## The numbers (Screener) ¶ • Stock P/E is 69.4, price to book is 3.74 times (book value ₹734), ROCE 12.7%, ROE 9.07%, market cap ₹18,466 crore, current price ₹2,747. ¶ • Quarterly sales rose from ₹804 crore in Dec 2025 to ₹1,243 crore in Mar 2026, then fell to ₹946 crore in Jun 2026 and ₹953 crore in Sep 2026; net profit fell from ₹91 crore to ₹40 crore over the same period. ¶ ## What the numbers say ¶ • At a P/E of 69.4, the stock trades at a premium to the broader electronic industry average of about 26 times, though below the peer group average near 88 times, per Simply Wall St. ¶ • ROCE of 12.7% and ROE of 9.07% are modest, and the September 2026 quarter showed declining sales and net profit, which may not justify the rich valuation. ¶ ↗ simplywall.st|https://simplywall.st/stocks/in/tech/nse-kaynes/kaynes-technology-india-shares/news/kaynes-technology-india-nseikaynes-stock-may-be-fully-priced
+  ## What the sector does ¶ • Electronics manufacturing services (EMS) companies build circuit boards and finished electronic products for other firms, earning from assembly, testing and design work on contract. ¶ • Revenue comes from order volumes in autos, industrials, defence, aerospace and telecom; costs are components, labour and plant, so margins depend on scale and product mix. ¶ ## What the company does ¶ • Kaynes Technology is an integrated electronics manufacturer offering design, process engineering, manufacturing and lifecycle support for automotive, industrial, aerospace, defence, space, nuclear, medical, railway and IoT customers. ¶ • It earns from contract manufacturing and design-led product work, with a market capitalisation of ₹18,466 crore and a stock price of ₹2,747. ¶ ## Why it moved today ¶ • The news does not give a company-specific reason for the 6.56% fall; the stock was among the NIFTY 500's top losers on a day when it also sat in the F&O ban list with 123.26% MWPL utilisation, meaning traders could only cut existing derivative positions. ¶ • Context: the September 2026 quarter showed net profit of ₹40 crore, down from ₹91 crore in March 2026, and operating margin of 13%, down from 16% in March 2026. ¶ ## The numbers (Screener) ¶ • P/E is 69.4, price to book is 3.74 times (book value ₹734), ROCE is 12.7% and ROE is 9.07%, with zero dividend yield. ¶ • September 2026 quarter sales were ₹953 crore with net profit of ₹40 crore and EPS of ₹6.76, against March 2026 sales of ₹1,243 crore and net profit of ₹91 crore. ¶ ## What the numbers say ¶ • The P/E of 69.4 is far above the broader electronics industry average of about 26.0x cited by Simply Wall St, though below the peer group average near 88.0x, so the stock is expensive on earnings versus the industry but not versus its closest peers. ¶ • ROCE of 12.7% and ROE of 9.07% are modest for a manufacturer trading at 3.74 times book, and net profit has fallen from ₹91 crore in March 2026 to ₹40 crore in September 2026, so the recent price fall reflects a business whose earnings are slowing. ¶ ↗ simplywall.st|https://simplywall.st/stocks/in/tech/nse-kaynes/kaynes-technology-india-shares/news/kaynes-technology-india-nseikaynes-stock-may-be-fully-priced ;; scanx.trade|https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-07-december-2026-stocks-ban-mwpl-watchlist-lic-housing/58154425
 
 [City Union Bank Ltd (CUB, -5.72%)]
 
