@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "naukri": {
   "name": "Naukri",
@@ -17406,7 +17406,7 @@
   "sector": "AI",
   "description": "Chinese AI company; hiring Silicon Valley engineers with about 16 San Francisco job openings.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-08"
  },
  "moonshotai": {
   "name": "Moonshot AI",
@@ -28437,6 +28437,20 @@
   "name": "Danantara",
   "sector": "Sovereign wealth",
   "description": "Indonesian sovereign wealth fund organising the New Asia Forum.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "antling": {
+  "name": "Ant Ling",
+  "sector": "AI",
+  "description": "Ant Group's AI lab that open-sourced the Ling-3.2-flash mixture-of-experts model.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "westerndigital": {
+  "name": "Western Digital",
+  "sector": "Hardware",
+  "description": "Storage hardware maker whose executive urged buyers to pick gear supporting multiple encryption algorithms.",
   "first_added": "2026-12-08",
   "last_mentioned": "2026-12-08"
  }
