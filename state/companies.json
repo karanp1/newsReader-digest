@@ -200,7 +200,7 @@
   "sector": "E-commerce",
   "description": "Online fashion retailer owned by Flipkart; former CEO Mukesh Bansal among ESOP petitioners.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-08"
  },
  "accel": {
   "name": "Accel",
@@ -662,7 +662,7 @@
   "sector": "IT services",
   "description": "Issued a Rs 1,537 crore Letter of Intent to Tejas for BSNL 4G RAN equipment.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "blinkit": {
   "name": "Blinkit",
@@ -984,7 +984,7 @@
   "sector": "IT services",
   "description": "IT services firm; launched 20 purpose-built Industry AI Solutions across sectors.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "airindia": {
   "name": "Air India",
@@ -1229,7 +1229,7 @@
   "sector": "IT services",
   "description": "Indian IT services firm; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "hcl": {
   "name": "HCL",
@@ -1425,7 +1425,7 @@
   "sector": "Brokerage",
   "description": "Brokerage; upgraded Info Edge to Buy with a Rs 1,400 target.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-08"
  },
  "jpmorgan": {
   "name": "JPMorgan",
@@ -1621,7 +1621,7 @@
   "sector": "Venture capital",
   "description": "Indian venture fund that invested in quantum startup Quanfluence.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-10-14"
+  "last_mentioned": "2026-12-08"
  },
  "rainmatter": {
   "name": "Rainmatter",
@@ -2587,7 +2587,7 @@
   "sector": "IT services",
   "description": "Indian IT services firm; cited as a peer for Persistent Systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "honeywellauto": {
   "name": "Honeywell Auto",
@@ -3266,14 +3266,14 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "gartner": {
   "name": "Gartner",
@@ -3413,7 +3413,7 @@
   "sector": "Collaboration software",
   "description": "Workplace collaboration platform; being acquired by Bending Spoons for $1.355 billion.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-13"
+  "last_mentioned": "2026-12-08"
  },
  "astonmartin": {
   "name": "Aston Martin",
@@ -4127,7 +4127,7 @@
   "sector": "AI",
   "description": "xAI's AI assistant, bundled with Cursor and X Premium in The X Subscription.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "xpremium": {
   "name": "X Premium",
@@ -4155,7 +4155,7 @@
   "sector": "AI",
   "description": "Anthropic's AI assistant, adopted by GovTech Singapore and 15 federal agencies.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "claudecode": {
   "name": "Claude Code",
@@ -4330,7 +4330,7 @@
   "sector": "Media",
   "description": "Reported a small group of founders and engineers have embraced cigarettes for networking.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-08"
  },
  "cnbc": {
   "name": "CNBC",
@@ -4890,7 +4890,7 @@
   "sector": "AI research",
   "description": "Analytics firm ranking speech-to-speech AI models.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-10-30"
+  "last_mentioned": "2026-12-08"
  },
  "harrispoll": {
   "name": "Harris Poll",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -6248,14 +6248,14 @@
   "sector": "Markets",
   "description": "Indian benchmark index that fell 876.37 points to 73,852.90.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "nifty": {
   "name": "Nifty",
   "sector": "Markets",
   "description": "Indian benchmark index that dropped 257.20 points to 22,888.95.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "bsecapitalgoodsindex": {
   "name": "BSE Capital Goods Index",
@@ -6479,7 +6479,7 @@
   "sector": "AI",
   "description": "Meta's AI agent that generates explicit text in private chats with adult users.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "gpt61sol": {
   "name": "GPT-6.1 Sol",
@@ -7109,7 +7109,7 @@
   "sector": "AI",
   "description": "Google's AI model family; its transcription model was compared with Voxtral 3.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "scribe": {
   "name": "Scribe",
@@ -7130,7 +7130,7 @@
   "sector": "AI",
   "description": "OpenAI's AI assistant; its Work version is used by a restaurant franchisee.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "himadri": {
   "name": "Himadri",
@@ -8439,14 +8439,14 @@
   "sector": "Government",
   "description": "Formed a special team to investigate the eMudhra security incident.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-08"
  },
  "rbi": {
   "name": "RBI",
   "sector": "Central bank",
   "description": "Raised the repo rate 25 basis points to 5.5% and flagged widening inflation.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "deendayalport": {
   "name": "Deendayal Port",
@@ -9244,7 +9244,7 @@
   "sector": "Crypto exchange",
   "description": "Global cryptocurrency exchange; transferred BTC to Fidelity's ETF wallet.",
   "first_added": "2026-10-24",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-08"
  },
  "kilitchdrugs": {
   "name": "Kilitch Drugs",
@@ -9965,7 +9965,7 @@
   "sector": "AI",
   "description": "AI search company whose assistant powers the voice features in Hyundai's Bayon SUV.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "soundhoundai": {
   "name": "SoundHound AI",
@@ -10224,7 +10224,7 @@
   "sector": "Cloud computing",
   "description": "AWS service hosting Claude Opus 4.8 for Rescale's triage agent.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "amazoneks": {
   "name": "Amazon EKS",
@@ -11351,7 +11351,7 @@
   "sector": "Wearables",
   "description": "Brain-monitoring wearable backed by Zomato founder Deepinder Goyal; pre-orders open November 1 at Rs 85,000.",
   "first_added": "2026-10-28",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2026-12-08"
  },
  "gridlockoracle": {
   "name": "Gridlock Oracle",
@@ -11428,7 +11428,7 @@
   "sector": "Technology",
   "description": "Google's parent and a backer of Jio Platforms.",
   "first_added": "2026-10-28",
-  "last_mentioned": "2026-11-13"
+  "last_mentioned": "2026-12-08"
  },
  "chinamobile": {
   "name": "China Mobile",
@@ -12205,7 +12205,7 @@
   "sector": "AI",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-08"
  },
  "nemotronpersonasuk": {
   "name": "Nemotron-Personas-UK",
@@ -12632,7 +12632,7 @@
   "sector": "E-commerce",
   "description": "E-commerce platform; CEO Tobi Lütke connected wearable data to a personal AI agent.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-08"
  },
  "relationshipsaustraliasa": {
   "name": "Relationships Australia SA",
@@ -13388,7 +13388,7 @@
   "sector": "Fintech",
   "description": "Digital lending platform partnering Hygge Energy to finance rooftop solar.",
   "first_added": "2026-11-01",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-08"
  },
  "hyggeenergy": {
   "name": "Hygge Energy",
@@ -14543,7 +14543,7 @@
   "sector": "Investment firm",
   "description": "Indian investment firm; in talks to back defence electronics maker Sanlayan and aerospace components manufacturer Hical.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-08"
  },
  "sanlayantechnologies": {
   "name": "Sanlayan Technologies",
@@ -16440,7 +16440,7 @@
   "sector": "Semiconductors",
   "description": "Chip buyer whose employee Alice Huang was reportedly involved in an intelligence effort around Nvidia's CEO.",
   "first_added": "2026-11-09",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "jiohotstar": {
   "name": "JioHotstar",
@@ -17413,7 +17413,7 @@
   "sector": "AI",
   "description": "Chinese AI company; recruiting Silicon Valley-based engineers to work on its models.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "fact": {
   "name": "FACT",
@@ -17847,7 +17847,7 @@
   "sector": "Software",
   "description": "Microsoft spreadsheet tool integrated with Northern Trust's onboarding agent.",
   "first_added": "2026-11-12",
-  "last_mentioned": "2026-11-12"
+  "last_mentioned": "2026-12-08"
  },
  "alphagenome2": {
   "name": "AlphaGenome 2",
@@ -18806,7 +18806,7 @@
   "sector": "Social media",
   "description": "Short-video platform; a marketer's AI agent researched winning formats on it.",
   "first_added": "2026-11-14",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-08"
  },
  "postiz": {
   "name": "Postiz",
@@ -19688,7 +19688,7 @@
   "sector": "Political party",
   "description": "Indian opposition party criticising the government over rising household prices.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-08"
  },
  "pboc": {
   "name": "PBoC",
@@ -22460,7 +22460,7 @@
   "sector": "Government",
   "description": "Indian government initiative to fund and support AI development.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-08"
  },
  "iitkanpur": {
   "name": "IIT Kanpur",
@@ -22796,7 +22796,7 @@
   "sector": "Judiciary",
   "description": "International Court of Justice ruled Myanmar committed genocide against the Rohingya.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-08"
  },
  "unsecuritycouncil": {
   "name": "UN Security Council",
@@ -24042,7 +24042,7 @@
   "sector": "Politics",
   "description": "India's ruling party; allied with SAD(B) in Punjab ahead of elections.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "aap": {
   "name": "AAP",
@@ -25806,7 +25806,7 @@
   "sector": "Enterprise software",
   "description": "Workplace messaging platform whose plug-in OpenAI's Dots agent can use.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-08"
  },
  "opentable": {
   "name": "OpenTable",
@@ -26604,7 +26604,7 @@
   "sector": "AI",
   "description": "Google platform hosting the Token Misuse detector in private preview.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "wizdefend": {
   "name": "Wiz Defend",
@@ -26653,7 +26653,7 @@
   "sector": "AI",
   "description": "Model Context Protocol, the standard interface for agents reaching Splunk.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "gpt6cyber": {
   "name": "GPT-6 Cyber",
@@ -26926,7 +26926,7 @@
   "sector": "Internet",
   "description": "Indian internet classifieds firm operating Naukri job portal.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-08"
  },
  "newmodellaunches": {
   "name": "New model launches",
@@ -27717,7 +27717,7 @@
   "sector": "Cybersecurity",
   "description": "Tel Aviv startup, acquired by SentinelOne, guarding enterprise AI use and prompt injection.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "firsthand": {
   "name": "Firsthand",
@@ -27731,7 +27731,7 @@
   "sector": "AI",
   "description": "Launched AI Context Flow, a universal memory layer shared across AI assistants.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "trackk": {
   "name": "Trackk",
@@ -27787,7 +27787,7 @@
   "sector": "AI",
   "description": "AI sidebar from Plurality Network that summarizes browsing content.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "centurypulpandpaper": {
   "name": "Century Pulp and Paper",
@@ -27815,7 +27815,7 @@
   "sector": "Research",
   "description": "Stockholm International Peace Research Institute, tracks arms production.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "faisaliahtower": {
   "name": "Faisaliah Tower",
@@ -28094,6 +28094,314 @@
   "name": "Razorpay Curlec",
   "sector": "Fintech",
   "description": "Razorpay's Malaysian subsidiary; a breach there diverted MYR 21.67 million.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "edera": {
+  "name": "Edera",
+  "sector": "Cybersecurity",
+  "description": "Security startup using object capability-based bounded authority to keep OAuth tokens from AI agents.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "kaggle": {
+  "name": "Kaggle",
+  "sector": "AI",
+  "description": "Google-owned data science platform; co-launching a 5-Day AI Evaluation Intensive in January 2027.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "kakaobank": {
+  "name": "KakaoBank",
+  "sector": "Banking",
+  "description": "South Korean digital bank; launched AI Spending Analysis for customers' card transactions.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "pgatour": {
+  "name": "PGA Tour",
+  "sector": "Sports",
+  "description": "Golf tour operator; runs over 300 automated AI agent test cases during live tournament play.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "hofi": {
+  "name": "Hofi",
+  "sector": "Fintech",
+  "description": "Consumer AI wealthtech startup; in talks to raise Rs 250-270 crore seed led by Premji Invest.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "jungleventures": {
+  "name": "Jungle Ventures",
+  "sector": "Venture capital",
+  "description": "Singapore-based venture capital firm; co-leading Hofi's seed round.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "valarventures": {
+  "name": "Valar Ventures",
+  "sector": "Venture capital",
+  "description": "Peter Thiel's venture firm; in talks to lead a $50-60 million round in Soma Insurance.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "somainsurance": {
+  "name": "Soma Insurance",
+  "sector": "Insurance",
+  "description": "AI-led licensed insurance broker founded in 2025; uses AI to automate distribution.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "eightroads": {
+  "name": "Eight Roads",
+  "sector": "Venture capital",
+  "description": "Investment firm; set to clock up to 10x returns from Fibe's IPO.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "unbound": {
+  "name": "Unbound",
+  "sector": "Venture capital",
+  "description": "Shravin Bharti Mittal's growth-stage tech investment firm; raised $200 million for its third fund.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "arkleenergy": {
+  "name": "Arkle Energy",
+  "sector": "Energy storage",
+  "description": "Hyderabad-based battery-tech startup; raised Rs 20 crore led by Gruhas for long-duration storage.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "gruhas": {
+  "name": "Gruhas",
+  "sector": "Venture capital",
+  "description": "Investment firm founded by Nikhil Kamath and Abhijeet Pai; led Arkle Energy's Rs 20 crore round.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "sanmargroupinternational": {
+  "name": "Sanmar Group International",
+  "sector": "Conglomerate",
+  "description": "Indian group; buying Chemplast Sanmar's value-added chemicals business and Chemplast Cuddalore Vinyls stake.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "chemplastcuddalorevinyls": {
+  "name": "Chemplast Cuddalore Vinyls",
+  "sector": "Chemicals",
+  "description": "Chemplast Sanmar subsidiary whose entire stake is being sold to Sanmar Group International.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "northerntkventure": {
+  "name": "Northern TK Venture",
+  "sector": "Investment",
+  "description": "Seller of Gleneagles Healthcare India stake to Fortis and funder of Fortis's Rs 20 billion fundraise.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "sanmar": {
+  "name": "Sanmar",
+  "sector": "Conglomerate",
+  "description": "Not enough detail in today's digest.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "googledrive": {
+  "name": "Google Drive",
+  "sector": "Cloud storage",
+  "description": "Google's file storage service; a data source for Viktor's AI agent.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "microsoftteams": {
+  "name": "Microsoft Teams",
+  "sector": "Software",
+  "description": "Workplace collaboration platform; Viktor's AI agent works inside it.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "amazonnova2lite": {
+  "name": "Amazon Nova 2 Lite",
+  "sector": "AI",
+  "description": "Amazon's AI model; PGA Tour moved to it from Claude Haiku, cutting inference costs 40%.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "claudehaiku": {
+  "name": "Claude Haiku",
+  "sector": "AI",
+  "description": "Anthropic's small AI model; PGA Tour moved away from it to Amazon Nova 2 Lite.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "mistralforge": {
+  "name": "Mistral Forge",
+  "sector": "AI",
+  "description": "Mistral's platform for fine-tuning models such as Crashtral.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "vertexai": {
+  "name": "Vertex AI",
+  "sector": "Cloud computing",
+  "description": "Google's AI platform; being sunset and replaced by Gemini Enterprise Agent Platform.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "wppmedia": {
+  "name": "WPP Media",
+  "sector": "Advertising",
+  "description": "Media buying group; expects generative search ad revenue to more than double in 2027.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "ergo": {
+  "name": "Ergo",
+  "sector": "AI",
+  "description": "Amazon's first in-house open-weight model with 1.1 trillion parameters, priced at $1 per million input tokens.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "happywan": {
+  "name": "HappyWan",
+  "sector": "AI",
+  "description": "Alibaba's AI video model; generates up to 45 seconds of video with native audio.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "crashtral": {
+  "name": "Crashtral",
+  "sector": "AI",
+  "description": "Mistral's physics foundation model predicting vehicle crash trajectories with millimeter accuracy.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "claudesheets": {
+  "name": "Claude Sheets",
+  "sector": "AI",
+  "description": "Anthropic's spreadsheet feature built into its chatbot, competing with Microsoft Excel.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "claudewhiteboards": {
+  "name": "Claude Whiteboards",
+  "sector": "AI",
+  "description": "Anthropic's whiteboard feature launched alongside Claude Sheets and Claude Data.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "claudedata": {
+  "name": "Claude Data",
+  "sector": "AI",
+  "description": "Anthropic's data feature launched alongside Claude Sheets and Claude Whiteboards.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "aicontextflow": {
+  "name": "AI Context Flow",
+  "sector": "AI",
+  "description": "Plurality Network's universal memory layer shared across AI tools.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "memorystudio": {
+  "name": "Memory Studio",
+  "sector": "AI",
+  "description": "Plurality Network feature organizing saved files and conversations into spaces.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "agentruntime": {
+  "name": "Agent Runtime",
+  "sector": "Cybersecurity",
+  "description": "Edera's product, formerly Lunchbox, provisioning and revoking capabilities for AI agent pods.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "ocap": {
+  "name": "OCAP",
+  "sector": "Cybersecurity",
+  "description": "Object capability-based bounded authority approach proposed by Edera for AI agents.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "lunchbox": {
+  "name": "Lunchbox",
+  "sector": "Cybersecurity",
+  "description": "Former name of Edera's Agent Runtime product.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "agenticproducer": {
+  "name": "Agentic Producer",
+  "sector": "Sports",
+  "description": "PGA Tour concept slated for 2027 targeting tournament shots that never make it to air.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "tasks": {
+  "name": "Tasks",
+  "sector": "AI",
+  "description": "Google Search feature that would send emails, make calls and help users complete purchases.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "aispendinganalysis": {
+  "name": "AI Spending Analysis",
+  "sector": "Banking",
+  "description": "KakaoBank service analyzing customers' spending patterns and suggesting ways to manage expenses.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "agentskills": {
+  "name": "Agent Skills",
+  "sector": "AI",
+  "description": "Open standard for reusable AI agent skills, cited in the interoperable context letter.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "agentplugins": {
+  "name": "Agent Plugins",
+  "sector": "AI",
+  "description": "Open standard for AI agent plugins, cited in the interoperable context letter.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "interoperablecontext": {
+  "name": "Interoperable Context",
+  "sector": "AI",
+  "description": "Standard proposed by OpenAI, Microsoft, Nvidia and Notion for moving data between AI agents.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "samudramanthan": {
+  "name": "Samudra Manthan",
+  "sector": "Government",
+  "description": "India's offshore exploration scheme; Canada was invited to join.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "cepa": {
+  "name": "CEPA",
+  "sector": "Government",
+  "description": "India-Canada trade agreement being finalised during Modi-Carney talks.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "gangawatertreaty": {
+  "name": "Ganga Water Treaty",
+  "sector": "Government",
+  "description": "Three-decade-old India-Bangladesh water treaty set to lapse on December 12.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "unhrc": {
+  "name": "UNHRC",
+  "sector": "Government",
+  "description": "UN Human Rights Council; adopted a call for Myanmar to comply with the ICJ ruling.",
   "first_added": "2026-12-08",
   "last_mentioned": "2026-12-08"
  }
