@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-08"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -683,7 +683,7 @@
   "sector": "Quick commerce",
   "description": "Ranked fourth in product availability at 82.5%, per Bernstein.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "criteo": {
   "name": "Criteo",
@@ -5506,7 +5506,7 @@
   "sector": "E-commerce",
   "description": "Online grocery platform that received an FSSAI notice over health claims on rice bran oil.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-08"
  },
  "geminiedibles": {
   "name": "Gemini Edibles",
@@ -8817,7 +8817,7 @@
   "sector": "Defence manufacturing",
   "description": "Indian forging and defence company; leads a group competing for AMCA prototype contract.",
   "first_added": "2026-10-23",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-08"
  },
  "heatbit": {
   "name": "Heatbit",
@@ -15152,7 +15152,7 @@
   "sector": "Professional services",
   "description": "Audit and advisory firm; scrutinised the judging process for the Asia Insurance Industry Awards.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-08"
  },
  "icicidirect": {
   "name": "ICICI Direct",
@@ -21123,21 +21123,21 @@
   "sector": "Beverages",
   "description": "French spirits maker with bulk Scotch containers stuck at Indian ports over a customs dispute.",
   "first_added": "2026-11-19",
-  "last_mentioned": "2026-11-19"
+  "last_mentioned": "2026-12-08"
  },
  "diageo": {
   "name": "Diageo",
   "sector": "Beverages",
   "description": "British spirits maker with bulk Scotch containers stuck at Indian ports over a customs dispute.",
   "first_added": "2026-11-19",
-  "last_mentioned": "2026-11-19"
+  "last_mentioned": "2026-12-08"
  },
  "bacardi": {
   "name": "Bacardi",
   "sector": "Beverages",
   "description": "Bermuda-based spirits maker with bulk Scotch containers stuck at Indian ports over a customs dispute.",
   "first_added": "2026-11-19",
-  "last_mentioned": "2026-11-19"
+  "last_mentioned": "2026-12-08"
  },
  "caplinsteriles": {
   "name": "Caplin Steriles",
@@ -28402,6 +28402,41 @@
   "name": "UNHRC",
   "sector": "Government",
   "description": "UN Human Rights Council; adopted a call for Myanmar to comply with the ICJ ruling.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "bitkey": {
+  "name": "Bitkey",
+  "sector": "Crypto wallet",
+  "description": "Jack Dorsey-backed bitcoin self-custody wallet.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "openeurollm": {
+  "name": "OpenEuroLLM",
+  "sector": "AI",
+  "description": "European consortium releasing fully open large language models with training data.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "hautai": {
+  "name": "Haut.AI",
+  "sector": "AI",
+  "description": "Skin analysis AI company publishing the SkinBench benchmark.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "hyundaihomeshopping": {
+  "name": "Hyundai Home Shopping",
+  "sector": "Retail",
+  "description": "South Korean home shopping retailer launching a conversational AI shopping assistant.",
+  "first_added": "2026-12-08",
+  "last_mentioned": "2026-12-08"
+ },
+ "danantara": {
+  "name": "Danantara",
+  "sector": "Sovereign wealth",
+  "description": "Indonesian sovereign wealth fund organising the New Asia Forum.",
   "first_added": "2026-12-08",
   "last_mentioned": "2026-12-08"
  }
