@@ -1908,7 +1908,7 @@
   "sector": "Financial services",
   "description": "Investment bank appointed for Jio Platforms' IPO.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-09"
  },
  "bankofamerica": {
   "name": "Bank of America",
@@ -2706,7 +2706,7 @@
   "sector": "Insurance regulator",
   "description": "India's insurance regulator; proposed changes to insurance commissions and product rules.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-09"
  },
  "centralelectricityregulatorycommission": {
   "name": "Central Electricity Regulatory Commission",
@@ -5107,7 +5107,7 @@
   "sector": "Government",
   "description": "Indian ministry that announced HAL's engine capacity expansion.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-09"
  },
  "michaelsaylor": {
   "name": "Michael Saylor",
@@ -8446,7 +8446,7 @@
   "sector": "Central bank",
   "description": "Raised the repo rate 25 basis points to 5.5% and flagged widening inflation.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "deendayalport": {
   "name": "Deendayal Port",
@@ -8887,7 +8887,7 @@
   "sector": "Credit ratings",
   "description": "Called Jio Platforms' IPO credit positive for Reliance.",
   "first_added": "2026-10-23",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-09"
  },
  "auspicecapital": {
   "name": "Auspice Capital",
@@ -9272,7 +9272,7 @@
   "sector": "Pharmaceuticals",
   "description": "Indian injectables maker; US FDA issued four observations at its Dundigal facility.",
   "first_added": "2026-10-24",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-09"
  },
  "zhongguacunacademy": {
   "name": "Zhongguacun Academy",
@@ -12170,7 +12170,7 @@
   "sector": "AI security",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-09"
  },
  "artificialanalysisintelligenceindex": {
   "name": "Artificial Analysis Intelligence Index",
@@ -14802,7 +14802,7 @@
   "sector": "Credit ratings",
   "description": "Ratings agency that affirmed Reliance Industries' 'A-' rating with a stable outlook.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-09"
  },
  "marketgauge": {
   "name": "MarketGauge",
@@ -15390,7 +15390,7 @@
   "sector": "IT monitoring",
   "description": "US provider of cloud-based infrastructure monitoring software.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-11-06"
+  "last_mentioned": "2026-12-09"
  },
  "alembicpharma": {
   "name": "Alembic Pharma",
@@ -17490,7 +17490,7 @@
   "sector": "Cloud services",
   "description": "Web infrastructure and security company; a GitBook attacker reached a Cloudflare API key.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-09"
  },
  "dgft": {
   "name": "DGFT",
@@ -29599,6 +29599,76 @@
   "name": "Buckinghamshire New University",
   "sector": "Education",
   "description": "UK university; its licence to recruit international students was revoked.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "openlayer": {
+  "name": "Openlayer",
+  "sector": "AI observability",
+  "description": "Startup whose software tests AI models, monitors agents and enforces governance policies.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "janusworld": {
+  "name": "JanusWorld",
+  "sector": "AI research",
+  "description": "Video world-model research project merging memory and generation into one diffusion transformer.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "rawtrail": {
+  "name": "RawTrail",
+  "sector": "AI security",
+  "description": "Open-source macOS tool recording what AI coding agents do on a machine.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "ombro": {
+  "name": "Ombro",
+  "sector": "AI",
+  "description": "Personal AI agent harness that connects to workplace apps and supports multiple model providers.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "questglobal": {
+  "name": "Quest Global",
+  "sector": "Engineering services",
+  "description": "Engineering services firm; acquired Italy's Torino Design to add vehicle styling and prototyping.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "torinodesign": {
+  "name": "Torino Design",
+  "sector": "Automotive design",
+  "description": "Italy-based mobility design and engineering company in Turin, acquired by Quest Global.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "generalicentralinsurance": {
+  "name": "Generali Central Insurance",
+  "sector": "Insurance",
+  "description": "Insurer fined Rs 1.89 crore by IRDAI for operating without an Appointed Actuary.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "bofasecurities": {
+  "name": "BofA Securities",
+  "sector": "Financial services",
+  "description": "Investment bank; raised its Reliance target price to Rs 1,700 on clean energy progress.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "labourministry": {
+  "name": "Labour Ministry",
+  "sector": "Government",
+  "description": "Indian ministry that published draft rules bringing gig workers into social security codes.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "unioncabinet": {
+  "name": "Union Cabinet",
+  "sector": "Government",
+  "description": "Indian cabinet that approved Sagarmala 2.0 with an Rs 8,872.85 crore outlay.",
   "first_added": "2026-12-09",
   "last_mentioned": "2026-12-09"
  }
