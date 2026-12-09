@@ -4,7 +4,7 @@
   "sector": "Fintech",
   "description": "Online investment platform offering stock trading, mutual funds, bonds and wealth advisory services to retail investors in India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-09"
  },
  "fisdom": {
   "name": "Fisdom",
@@ -67,7 +67,7 @@
   "sector": "Electric vehicles",
   "description": "Manufacturer of electric scooters and two-wheelers in India; raised Rs 1,000 crore via rights issue.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-09"
  },
  "razorpay": {
   "name": "Razorpay",
@@ -354,7 +354,7 @@
   "sector": "Defence aerospace",
   "description": "US engine maker shipping F404-IN20 engines to HAL for Tejas LCA Mk 1A fighter jets.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "hindustanaeronautics": {
   "name": "Hindustan Aeronautics",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "godigit": {
   "name": "Go Digit",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-09"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1460,7 +1460,7 @@
   "sector": "Brokerage",
   "description": "Brokerage; its analyst Dilip Parmar gave rupee resistance and support levels.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-09"
  },
  "equinomicsresearch": {
   "name": "Equinomics Research",
@@ -2895,7 +2895,7 @@
   "sector": "Eyewear retail",
   "description": "Omnichannel eyewear brand; fell 4.5% as Alpha Wave sold a ₹1,895 crore block stake.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-09"
  },
  "avenuesupermarts": {
   "name": "Avenue Supermarts",
@@ -3266,14 +3266,14 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "gartner": {
   "name": "Gartner",
@@ -3455,7 +3455,7 @@
   "sector": "Financial services",
   "description": "Investment bank; estimated Jio Platforms equity value at Rs 9.8-10.3 lakh crore.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-09"
  },
  "zomato": {
   "name": "Zomato",
@@ -3469,7 +3469,7 @@
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-09"
  },
  "cdot": {
   "name": "C-DoT",
@@ -3672,7 +3672,7 @@
   "sector": "Venture capital",
   "description": "Co-led Mesa School of Business's Rs 85 crore equity round.",
   "first_added": "2026-10-13",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-09"
  },
  "alteriacapital": {
   "name": "Alteria Capital",
@@ -3728,7 +3728,7 @@
   "sector": "AI research",
   "description": "Google's AI research unit; builds the Gemma and Gemini model families and on-device scam detection tools.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-09"
  },
  "palantir": {
   "name": "Palantir",
@@ -4148,14 +4148,14 @@
   "sector": "AI",
   "description": "Google's next-generation AI model being rolled out broadly with new safety protections.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-09"
  },
  "claude": {
   "name": "Claude",
   "sector": "AI",
   "description": "Anthropic's AI assistant, adopted by GovTech Singapore and 15 federal agencies.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "claudecode": {
   "name": "Claude Code",
@@ -4169,7 +4169,7 @@
   "sector": "AI",
   "description": "OpenAI's model used by Higgsfield AI to generate instructional videos over 10 minutes.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-09"
  },
  "gptimage25": {
   "name": "GPT-Image-2.5",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -6206,7 +6206,7 @@
   "sector": "Research",
   "description": "Precious metals research firm forecasting gold averaging $5,330 an ounce in 2027.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-09"
  },
  "uscensusbureau": {
   "name": "US Census Bureau",
@@ -6255,7 +6255,7 @@
   "sector": "Markets",
   "description": "Indian benchmark index that dropped 257.20 points to 22,888.95.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "bsecapitalgoodsindex": {
   "name": "BSE Capital Goods Index",
@@ -6479,14 +6479,14 @@
   "sector": "AI",
   "description": "Meta's AI agent that generates explicit text in private chats with adult users.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "gpt61sol": {
   "name": "GPT-6.1 Sol",
   "sector": "AI",
   "description": "OpenAI model reaching 86.6% accuracy on the COBOL migration evaluation at low reasoning effort.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-09"
  },
  "gpt56sol": {
   "name": "GPT-5.6 Sol",
@@ -7039,7 +7039,7 @@
   "sector": "Investment",
   "description": "Japanese technology investment group.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-09"
  },
  "certin": {
   "name": "CERT-In",
@@ -7109,7 +7109,7 @@
   "sector": "AI",
   "description": "Google's AI model family; its transcription model was compared with Voxtral 3.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "scribe": {
   "name": "Scribe",
@@ -7130,7 +7130,7 @@
   "sector": "AI",
   "description": "OpenAI's AI assistant; its Work version is used by a restaurant franchisee.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "himadri": {
   "name": "Himadri",
@@ -7676,7 +7676,7 @@
   "sector": "Stock exchange",
   "description": "Indian exchange where Jio Platforms' IPO bids and Reliance share moves were recorded.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-09"
  },
  "dcgi": {
   "name": "DCGI",
@@ -8278,7 +8278,7 @@
   "sector": "AI",
   "description": "OpenAI personal AI agent used by Cisco's president.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-09"
  },
  "copilotstudio": {
   "name": "Copilot Studio",
@@ -9167,7 +9167,7 @@
   "sector": "Quick commerce",
   "description": "Swiggy's quick commerce grocery delivery service.",
   "first_added": "2026-10-24",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-09"
  },
  "bijnis": {
   "name": "Bijnis",
@@ -12863,7 +12863,7 @@
   "sector": "Industry body",
   "description": "Indian industry chamber; named Sanmar's Vijay Sankar President-Elect for its centenary year.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-09"
  },
  "electioncommission": {
   "name": "Election Commission",
@@ -13633,7 +13633,7 @@
   "sector": "Real estate",
   "description": "Company that moved into the Willis Building with ambitions to create 5,000 jobs in 10 years.",
   "first_added": "2026-11-02",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2026-12-09"
  },
  "valve": {
   "name": "Valve",
@@ -14088,7 +14088,7 @@
   "sector": "Market research",
   "description": "Research firm whose data showed quick commerce took over three-fourths of e-commerce FMCG sales in top metros.",
   "first_added": "2026-11-02",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2026-12-09"
  },
  "sterlitetech": {
   "name": "Sterlite Tech",
@@ -14529,7 +14529,7 @@
   "sector": "Venture capital",
   "description": "Investor leading a $108-110 million round in AI chip startup Agrani Labs.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-09"
  },
  "samsungventures": {
   "name": "Samsung Ventures",
@@ -14543,7 +14543,7 @@
   "sector": "Investment firm",
   "description": "Indian investment firm; in talks to back defence electronics maker Sanlayan and aerospace components manufacturer Hical.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "sanlayantechnologies": {
   "name": "Sanlayan Technologies",
@@ -15761,7 +15761,7 @@
   "sector": "AI",
   "description": "Google's imperceptible watermark; applied to Gemini Omni 1.2 Flash outputs.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-11-06"
+  "last_mentioned": "2026-12-09"
  },
  "geminiapi": {
   "name": "Gemini API",
@@ -17371,14 +17371,14 @@
   "sector": "Investment",
   "description": "Global technology investor; plans to increase fintech investments in India.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-09"
  },
  "navi": {
   "name": "Navi",
   "sector": "Fintech",
   "description": "Sachin Bansal-founded financial services firm; received $100 million from Prosus.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-09"
  },
  "mintifi": {
   "name": "Mintifi",
@@ -18148,7 +18148,7 @@
   "sector": "Investment",
   "description": "Singapore state investor; agreed to invest Rs 2,500 crore in Godrej Capital.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-11-13"
+  "last_mentioned": "2026-12-09"
  },
  "pageindustries": {
   "name": "Page Industries",
@@ -20094,7 +20094,7 @@
   "sector": "AI",
   "description": "OpenAI model for complex professional work, priced below GPT-6 Astra.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-09"
  },
  "gpt62sol": {
   "name": "GPT-6.2 Sol",
@@ -22236,7 +22236,7 @@
   "sector": "Internet",
   "description": "South Korean internet portal and search company.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-09"
  },
  "vodafone": {
   "name": "Vodafone",
@@ -23489,7 +23489,7 @@
   "sector": "Consumer goods",
   "description": "Indian beauty and personal care firm behind Mamaearth, holding gross margins near 70%.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-09"
  },
  "shadowfaxtechnologies": {
   "name": "Shadowfax Technologies",
@@ -23678,7 +23678,7 @@
   "sector": "Banking",
   "description": "US bank that more than doubled its iShares Bitcoin Trust stake to about $2.4 billion.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-09"
  },
  "agnicai": {
   "name": "Agnic.AI",
@@ -23895,7 +23895,7 @@
   "sector": "Think tank",
   "description": "US libertarian think tank; an analyst called the Intel stake straight-up coercion.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-09"
  },
  "queensuniversity": {
   "name": "Queen's University",
@@ -24406,7 +24406,7 @@
   "sector": "Quick commerce",
   "description": "Indian quick services startup; reported operating revenue of Rs 64 crore and expenses of Rs 169.4 crore.",
   "first_added": "2026-11-27",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-09"
  },
  "adeccoindia": {
   "name": "Adecco India",
@@ -24427,7 +24427,7 @@
   "sector": "Venture capital",
   "description": "Investment firm; among Groww's early backers monetising its stake after the listing.",
   "first_added": "2026-11-27",
-  "last_mentioned": "2026-11-29"
+  "last_mentioned": "2026-12-09"
  },
  "ycombinator": {
   "name": "Y Combinator",
@@ -25589,7 +25589,7 @@
   "sector": "Consulting",
   "description": "Global professional services firm in audit, tax, consulting and transactions.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-09"
  },
  "tataelxsi": {
   "name": "Tata Elxsi",
@@ -26667,7 +26667,7 @@
   "sector": "AI",
   "description": "Anthropic model that led defense tasks on Cisco's Sec-ACE benchmark.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-09"
  },
  "claudefable51": {
   "name": "Claude Fable 5.1",
@@ -26681,7 +26681,7 @@
   "sector": "AI",
   "description": "Anthropic model that outperformed MedGemma 2 on some medical benchmarks.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-09"
  },
  "gemma4": {
   "name": "Gemma 4",
@@ -26926,7 +26926,7 @@
   "sector": "Internet",
   "description": "Indian internet classifieds firm operating Naukri job portal.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "newmodellaunches": {
   "name": "New model launches",
@@ -27815,7 +27815,7 @@
   "sector": "Research",
   "description": "Stockholm International Peace Research Institute, tracks arms production.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "faisaliahtower": {
   "name": "Faisaliah Tower",
@@ -28424,7 +28424,7 @@
   "sector": "AI",
   "description": "Skin analysis AI company publishing the SkinBench benchmark.",
   "first_added": "2026-12-08",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-09"
  },
  "hyundaihomeshopping": {
   "name": "Hyundai Home Shopping",
@@ -28612,6 +28612,846 @@
   "name": "Kingdom Tower",
   "sector": "Real estate",
   "description": "Riyadh's 99-storey tower that Houthis called a legitimate target.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "catonetworks": {
+  "name": "Cato Networks",
+  "sector": "Cybersecurity",
+  "description": "Israeli-founded security firm offering SASE and a new AI Gateway for AI app control.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "alphawaveglobal": {
+  "name": "Alpha Wave Global",
+  "sector": "Investment",
+  "description": "Investment firm among sellers in post-listing share sales of Indian startups.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "slice": {
+  "name": "Slice",
+  "sector": "Fintech",
+  "description": "Indian fintech running Slice Small Finance Bank; closed a $100 million round.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "venturipartners": {
+  "name": "Venturi Partners",
+  "sector": "Investment",
+  "description": "Consumer-focused investment firm in talks to back FirstClub.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "dotkey": {
+  "name": "Dot & Key",
+  "sector": "Skincare",
+  "description": "Nykaa-owned skincare brand suing Honasa Consumer over alleged disparagement.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "lovable": {
+  "name": "Lovable",
+  "sector": "AI",
+  "description": "AI coding startup using White Circle's supervision layer.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "svangel": {
+  "name": "SV Angel",
+  "sector": "Investment",
+  "description": "US seed investor that joined White Circle's Series A.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "hummingbirdventures": {
+  "name": "Hummingbird Ventures",
+  "sector": "Venture capital",
+  "description": "European VC that invested in White Circle's Series A.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "comfy": {
+  "name": "Comfy",
+  "sector": "AI",
+  "description": "Creative AI tool integrating Google's Nano Banana 3 model.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "unrealengine": {
+  "name": "Unreal Engine",
+  "sector": "Software",
+  "description": "Epic Games' engine integrating Google's Nano Banana 3 image model.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "damcapital": {
+  "name": "DAM Capital",
+  "sector": "Financial services",
+  "description": "Indian investment bank projecting Jio Platforms' free cash flow and debt.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gamestop": {
+  "name": "GameStop",
+  "sector": "Retail",
+  "description": "US video game retailer that sold its entire Bitcoin holdings in Q3.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "benjamincowen": {
+  "name": "Benjamin Cowen",
+  "sector": "Crypto research",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gitexglobal": {
+  "name": "Gitex Global",
+  "sector": "Events",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "tamm": {
+  "name": "Tamm",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "goviq": {
+  "name": "GovIQ",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "incentiveresearchfoundation": {
+  "name": "Incentive Research Foundation",
+  "sector": "Research",
+  "description": "Body studying participant reward preferences.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "openreview": {
+  "name": "OpenReview",
+  "sector": "Research",
+  "description": "Academic review platform using SPECTER2 for reviewer matching.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "semanticscholar": {
+  "name": "Semantic Scholar",
+  "sector": "Research",
+  "description": "AI-powered academic search engine whose corpus trained SPECTER3.",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "asta": {
+  "name": "Asta",
+  "sector": "Research",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "matryoshka": {
+  "name": "Matryoshka",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "dabstep": {
+  "name": "DABStep",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "policydesk": {
+  "name": "PolicyDesk",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "swemarathon": {
+  "name": "SWE-Marathon",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "salesbench": {
+  "name": "SalesBench",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "skinbench": {
+  "name": "SkinBench",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "skinfm": {
+  "name": "SkinFM",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "dejavubench": {
+  "name": "DejaVuBench",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "theorewards": {
+  "name": "THEO Rewards",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "miracore": {
+  "name": "Mira Core",
+  "sector": "Femtech",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "supernori": {
+  "name": "SuperNori",
+  "sector": "Consumer AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "norifamilyhub": {
+  "name": "Nori Family Hub",
+  "sector": "Consumer hardware",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "cora": {
+  "name": "Cora",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "nanobanana3": {
+  "name": "Nano Banana 3",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "museember11": {
+  "name": "Muse Ember 1.1",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "specter3": {
+  "name": "SPECTER3",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "catoaigateway": {
+  "name": "Cato AI Gateway",
+  "sector": "Cybersecurity",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "dotmails": {
+  "name": "Dotmails",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "projectjaagrook": {
+  "name": "Project Jaagrook",
+  "sector": "Financial regulation",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "bbdaily": {
+  "name": "bbDaily",
+  "sector": "Online grocery",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "maskani": {
+  "name": "Maskani",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "autogov": {
+  "name": "AutoGov",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "udaan": {
+  "name": "uDaan",
+  "sector": "Education",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "musecode": {
+  "name": "Muse Code",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "metamodelapi": {
+  "name": "Meta Model API",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "specterbench": {
+  "name": "SPECTER-Bench",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "c2pacontentcredentials": {
+  "name": "C2PA Content Credentials",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "figmaweave": {
+  "name": "Figma Weave",
+  "sector": "Design software",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "terminalbench": {
+  "name": "Terminal-Bench",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudehaiku55": {
+  "name": "Claude Haiku 5.5",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gpt61terra": {
+  "name": "GPT-6.1 Terra",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudeopus46": {
+  "name": "Claude Opus 4.6",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudeopus48": {
+  "name": "Claude Opus 4.8",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "museember10": {
+  "name": "Muse Ember 1.0",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "specter2": {
+  "name": "SPECTER2",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "craft": {
+  "name": "Craft",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "brush": {
+  "name": "Brush",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "megatronbridge": {
+  "name": "Megatron-Bridge",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "endpoint": {
+  "name": "Endpoint",
+  "sector": "AI security",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "connector": {
+  "name": "Connector",
+  "sector": "AI security",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "controlplane": {
+  "name": "Control Plane",
+  "sector": "AI security",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "catoaiengine": {
+  "name": "Cato AI Engine",
+  "sector": "Cybersecurity",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "catoaisecurity": {
+  "name": "Cato AI Security",
+  "sector": "Cybersecurity",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "theo": {
+  "name": "THEO",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "curatedcollections": {
+  "name": "Curated Collections",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "assistedsearch": {
+  "name": "Assisted Search",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "chat": {
+  "name": "Chat",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "maskanispace": {
+  "name": "Maskani Space",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "tamm50": {
+  "name": "Tamm 5.0",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "nanobanana": {
+  "name": "Nano Banana",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "specter": {
+  "name": "SPECTER",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "theorewardsbyaugeo": {
+  "name": "THEO Rewards by Augeo",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "miracoreai": {
+  "name": "Mira Core AI",
+  "sector": "Femtech",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "supernoriai": {
+  "name": "SuperNori AI",
+  "sector": "Consumer AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "coraai": {
+  "name": "Cora AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "nanobanana3ai": {
+  "name": "Nano Banana 3 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "museember": {
+  "name": "Muse Ember",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "specter3ai": {
+  "name": "SPECTER3 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "catoai": {
+  "name": "Cato AI",
+  "sector": "Cybersecurity",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "haloai": {
+  "name": "HALO AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "dotmailsai": {
+  "name": "Dotmails AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "dotsai": {
+  "name": "Dots AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "projectjaagrookai": {
+  "name": "Project Jaagrook AI",
+  "sector": "Financial regulation",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "bbdailyai": {
+  "name": "bbDaily AI",
+  "sector": "Online grocery",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "maskaniai": {
+  "name": "Maskani AI",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "autogovai": {
+  "name": "AutoGov AI",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "udaanai": {
+  "name": "uDaan AI",
+  "sector": "Education",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "musecodeai": {
+  "name": "Muse Code AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "metamodelapiai": {
+  "name": "Meta Model API AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "specterbenchai": {
+  "name": "SPECTER-Bench AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "c2pacontentcredentialsai": {
+  "name": "C2PA Content Credentials AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "synthidai": {
+  "name": "SynthID AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "figmaweaveai": {
+  "name": "Figma Weave AI",
+  "sector": "Design software",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "terminalbenchai": {
+  "name": "Terminal-Bench AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudehaiku55ai": {
+  "name": "Claude Haiku 5.5 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gpt6astraai": {
+  "name": "GPT-6 Astra AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gpt61terraai": {
+  "name": "GPT-6.1 Terra AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudeopus55ai": {
+  "name": "Claude Opus 5.5 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gpt61solai": {
+  "name": "GPT-6.1 Sol AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gpt62astraai": {
+  "name": "GPT-6.2 Astra AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "gemini4argonai": {
+  "name": "Gemini 4 Argon AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudeopus46ai": {
+  "name": "Claude Opus 4.6 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudeopus48ai": {
+  "name": "Claude Opus 4.8 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "claudeopus5ai": {
+  "name": "Claude Opus 5 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "museember10ai": {
+  "name": "Muse Ember 1.0 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "specter2ai": {
+  "name": "SPECTER2 AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "craftai": {
+  "name": "Craft AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "brushai": {
+  "name": "Brush AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "megatronbridgeai": {
+  "name": "Megatron-Bridge AI",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "endpointai": {
+  "name": "Endpoint AI",
+  "sector": "AI security",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "connectorai": {
+  "name": "Connector AI",
+  "sector": "AI security",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "controlplaneai": {
+  "name": "Control Plane AI",
+  "sector": "AI security",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "catoaiengineai": {
+  "name": "Cato AI Engine AI",
+  "sector": "Cybersecurity",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "catoaisecurityai": {
+  "name": "Cato AI Security AI",
+  "sector": "Cybersecurity",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "theoai": {
+  "name": "THEO AI",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "curatedcollectionsai": {
+  "name": "Curated Collections AI",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "assistedsearchai": {
+  "name": "Assisted Search AI",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "chatai": {
+  "name": "Chat AI",
+  "sector": "Loyalty",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "maskanispaceai": {
+  "name": "Maskani Space AI",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-09",
+  "last_mentioned": "2026-12-09"
+ },
+ "tamm50ai": {
+  "name": "Tamm 5.0 AI",
+  "sector": "Government services",
+  "description": "Not enough detail in today's digest",
   "first_added": "2026-12-09",
   "last_mentioned": "2026-12-09"
  }
