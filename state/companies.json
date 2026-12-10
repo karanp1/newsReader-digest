@@ -599,7 +599,7 @@
   "sector": "Housing finance",
   "description": "LIC-promoted mortgage lender whose shares rose 4.12% after the RBI repo rate hike.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-10-14"
+  "last_mentioned": "2026-12-10"
  },
  "paytm": {
   "name": "Paytm",
@@ -1159,7 +1159,7 @@
   "sector": "Conglomerate",
   "description": "Subhash Chandra's group; four linked firms offered to repay LIC Housing loans.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-10-09"
+  "last_mentioned": "2026-12-10"
  },
  "vasantsagarproperties": {
   "name": "Vasant Sagar Properties",
@@ -5016,7 +5016,7 @@
   "sector": "Oil and gas",
   "description": "Indian state oil and gas explorer, a peer to Vedanta Oil and Gas.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-10"
  },
  "oilindia": {
   "name": "Oil India",
@@ -14319,7 +14319,7 @@
   "sector": "Technology",
   "description": "Chinese internet and gaming group that develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-10"
  },
  "baluforge": {
   "name": "Balu Forge",
@@ -27668,7 +27668,7 @@
   "sector": "Financial services",
   "description": "Indian non-bank lender; launching an IPO next week to raise about Rs 1,184 crore.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-10"
  },
  "kakao": {
   "name": "Kakao",
@@ -29977,6 +29977,48 @@
   "name": "Hurun",
   "sector": "Research",
   "description": "Research firm that publishes the India Self-made 500 list of business valuations.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "repsol": {
+  "name": "Repsol",
+  "sector": "Oil and gas",
+  "description": "Spanish energy company; close to signing a joint Venezuela oil deal with Reliance and ONGC.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "spellguard": {
+  "name": "Spellguard",
+  "sector": "AI security",
+  "description": "Security startup; launched commit provenance and MCP guardrails for AI coding agents.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "twentylabs": {
+  "name": "Twenty Labs",
+  "sector": "Healthtech",
+  "description": "Healthcare AI company; launched AI CareMatch, a HIPAA-compliant patient engagement and clinician-matching tool.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "cerebral": {
+  "name": "Cerebral",
+  "sector": "Behavioral health",
+  "description": "US mental healthcare provider; using Twenty Labs' AI CareMatch in real behavioral healthcare workflows.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "veeamsoftware": {
+  "name": "Veeam Software",
+  "sector": "Data protection",
+  "description": "US data protection company; with Women in Cloud launched a programme to train 100,000 women in AI and cybersecurity.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "veeam": {
+  "name": "Veeam",
+  "sector": "Data protection",
+  "description": "US data protection company; partnered with Women in Cloud to train women in AI and cybersecurity.",
   "first_added": "2026-12-10",
   "last_mentioned": "2026-12-10"
  }
