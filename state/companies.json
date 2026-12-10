@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "starlink": {
   "name": "Starlink",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "walmart": {
   "name": "Walmart",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "naukri": {
   "name": "Naukri",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -683,7 +683,7 @@
   "sector": "Quick commerce",
   "description": "Ranked fourth in product availability at 82.5%, per Bernstein.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "criteo": {
   "name": "Criteo",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "adobe": {
   "name": "Adobe",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -2223,7 +2223,7 @@
   "sector": "Software",
   "description": "Work management software company; cut browser agent model costs 76x in tests using GPT-6.1 Sol.",
   "first_added": "2026-10-11",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "stackai": {
   "name": "StackAI",
@@ -2398,7 +2398,7 @@
   "sector": "Aerospace",
   "description": "European planemaker; building a commercial MRO hub in Nashik with HAL.",
   "first_added": "2026-10-11",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "choicebroking": {
   "name": "Choice Broking",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-10"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3462,14 +3462,14 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "swiggy": {
   "name": "Swiggy",
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "cdot": {
   "name": "C-DoT",
@@ -4120,7 +4120,7 @@
   "sector": "AI coding",
   "description": "AI coding tool bundled into xAI's new X Subscription plan alongside Grok.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "grok": {
   "name": "Grok",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5317,7 +5317,7 @@
   "sector": "AI",
   "description": "French AI company that released Timestral, a family of time-series foundation models running on standard CPUs.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "mckinsey": {
   "name": "McKinsey",
@@ -9272,7 +9272,7 @@
   "sector": "Pharmaceuticals",
   "description": "Indian injectables maker; US FDA issued four observations at its Dundigal facility.",
   "first_added": "2026-10-24",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "zhongguacunacademy": {
   "name": "Zhongguacun Academy",
@@ -11659,7 +11659,7 @@
   "sector": "Financial services",
   "description": "Card issuer cutting about 3,500 jobs and management layers ahead of AI automation.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-10"
  },
  "dangote": {
   "name": "Dangote",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-10"
  },
  "tencent": {
   "name": "Tencent",
@@ -15019,7 +15019,7 @@
   "sector": "Commercial vehicles",
   "description": "Hinduja group's truck and bus maker; shares jumped 10.67% as crude fell and October sales rose 23%.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "piindustries": {
   "name": "PI Industries",
@@ -15390,7 +15390,7 @@
   "sector": "IT monitoring",
   "description": "US provider of cloud-based infrastructure monitoring software.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "alembicpharma": {
   "name": "Alembic Pharma",
@@ -19184,7 +19184,7 @@
   "sector": "AI",
   "description": "Builds customer service AI agents; launched a Personal Agent Gateway with Hertz.",
   "first_added": "2026-11-17",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-10"
  },
  "bilt": {
   "name": "Bilt",
@@ -24434,7 +24434,7 @@
   "sector": "Venture capital",
   "description": "US startup accelerator; among Groww's early investors selling stakes after its debut.",
   "first_added": "2026-11-27",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "activate": {
   "name": "Activate",
@@ -26646,7 +26646,7 @@
   "sector": "Data analytics",
   "description": "Database used by Splunk for metrics analytics alongside log analytics.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-10"
  },
  "mcp": {
   "name": "MCP",
@@ -27983,7 +27983,7 @@
   "sector": "Software",
   "description": "Productivity software company; joined the Interoperable Context standards initiative.",
   "first_added": "2026-12-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "viktor": {
   "name": "Viktor",
@@ -28501,35 +28501,35 @@
   "sector": "AI security",
   "description": "Security startup that raised $35 million Series A to enforce least-privilege access for AI agents.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "andreessenhorowitz": {
   "name": "Andreessen Horowitz",
   "sector": "Venture capital",
   "description": "US venture firm that led Formal's $35 million Series A.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "thrivecapital": {
   "name": "Thrive Capital",
   "sector": "Venture capital",
   "description": "Investor that participated in Formal's Series A.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "definitioncapital": {
   "name": "Definition Capital",
   "sector": "Venture capital",
   "description": "Investor that participated in Formal's Series A.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "mercury": {
   "name": "Mercury",
   "sector": "Fintech",
   "description": "Business banking fintech listed as a Formal customer.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "activelyai": {
   "name": "Actively AI",
@@ -28550,7 +28550,7 @@
   "sector": "Femtech",
   "description": "Hormone tracking company that launched Mira Core, an AI layer personalizing hormone insights.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "liminary": {
   "name": "Liminary",
@@ -28655,7 +28655,7 @@
   "sector": "AI",
   "description": "AI coding startup using White Circle's supervision layer.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "svangel": {
   "name": "SV Angel",
@@ -29460,28 +29460,28 @@
   "sector": "AI security",
   "description": "AI security firm; released a Guardrails Benchmark testing 13 prompt-injection detectors.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "jev": {
   "name": "Jev",
   "sector": "AI security",
   "description": "AI guardrails vendor; ranked second in prompt-injection detection and first in moderation.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "qualifiresentinel": {
   "name": "Qualifire Sentinel",
   "sector": "AI security",
   "description": "AI guardrails product; ranked third in Alice's prompt-injection detection benchmark.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "shieldstral": {
   "name": "Shieldstral",
   "sector": "AI security",
   "description": "AI content moderation product; ranked second in Alice's harmful-content benchmark.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "alterion": {
   "name": "Alterion",
@@ -29537,14 +29537,14 @@
   "sector": "EV charging",
   "description": "Charging operator; partnering with Ashok Leyland on public electric truck charging network.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "vecv": {
   "name": "VECV",
   "sector": "Automotive",
   "description": "VE Commercial Vehicles, an Eicher-Volvo joint venture; targets 15% heavy truck share.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "adnocdistribution": {
   "name": "ADNOC Distribution",
@@ -29558,14 +29558,14 @@
   "sector": "Financial services",
   "description": "Indian depository at GIFT City; connected with Euroclear Bank to open global markets.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "euroclearbank": {
   "name": "Euroclear Bank",
   "sector": "Financial services",
   "description": "Belgian settlement house; tie-up gives Indian investors access to 50-plus markets.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "bis": {
   "name": "BIS",
@@ -29579,7 +29579,7 @@
   "sector": "Retail trade body",
   "description": "Indian retailers' association; warns 18.5 lakh kirana stores may shut by 2030-31.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "vinfast": {
   "name": "VinFast",
@@ -29607,7 +29607,7 @@
   "sector": "AI observability",
   "description": "Startup whose software tests AI models, monitors agents and enforces governance policies.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "janusworld": {
   "name": "JanusWorld",
@@ -29635,21 +29635,21 @@
   "sector": "Engineering services",
   "description": "Engineering services firm; acquired Italy's Torino Design to add vehicle styling and prototyping.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "torinodesign": {
   "name": "Torino Design",
   "sector": "Automotive design",
   "description": "Italy-based mobility design and engineering company in Turin, acquired by Quest Global.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "generalicentralinsurance": {
   "name": "Generali Central Insurance",
   "sector": "Insurance",
   "description": "Insurer fined Rs 1.89 crore by IRDAI for operating without an Appointed Actuary.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "bofasecurities": {
   "name": "BofA Securities",
@@ -29671,5 +29671,82 @@
   "description": "Indian cabinet that approved Sagarmala 2.0 with an Rs 8,872.85 crore outlay.",
   "first_added": "2026-12-09",
   "last_mentioned": "2026-12-09"
+ },
+ "tenstorrent": {
+  "name": "Tenstorrent",
+  "sector": "AI chips",
+  "description": "AI chip and hardware company; brought up an Ideogram 4.6 Dev endpoint generating 2K images in 3.6 seconds.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "ideogram": {
+  "name": "Ideogram",
+  "sector": "AI",
+  "description": "AI image generation company; published open weights for its 9.3-billion-parameter Ideogram 4.6 Dev model.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "thinkingmachines": {
+  "name": "Thinking Machines",
+  "sector": "AI",
+  "description": "AI company whose Inkling 2 Small open-weight model ranks second among Western models on Artificial Analysis.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "zscaler": {
+  "name": "Zscaler",
+  "sector": "Cybersecurity",
+  "description": "US cloud security firm; launched AI detection and response, Agent Time Machine and unified AI data protection controls.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "granola": {
+  "name": "Granola",
+  "sector": "AI",
+  "description": "AI meeting notes startup; listed as a customer of Formal's AI security proxy.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "langfuse": {
+  "name": "Langfuse",
+  "sector": "AI",
+  "description": "Open-source LLM observability platform founded in 2023; acquired by ClickHouse this year.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "evidentlyai": {
+  "name": "Evidently AI",
+  "sector": "AI",
+  "description": "Open-source AI evaluation platform founded in 2020; its Python library runs over 100 metrics.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "nannyml": {
+  "name": "NannyML",
+  "sector": "AI",
+  "description": "Belgian open-source model monitoring library and cloud platform; acquired by Soda in 2025.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "soda": {
+  "name": "Soda",
+  "sector": "Data quality",
+  "description": "Data quality company; acquired model monitoring platform NannyML in 2025.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "arthurai": {
+  "name": "Arthur AI",
+  "sector": "AI",
+  "description": "New York company founded in 2018 that monitors, evaluates and governs AI systems from one dashboard.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "resy": {
+  "name": "Resy",
+  "sector": "Restaurant tech",
+  "description": "Restaurant booking platform owned by American Express; piloting Resy Blends and trip recommendation features.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
  }
 }
