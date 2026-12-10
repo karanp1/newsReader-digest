@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 21.15 | 9 Dec 2026 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,31,010 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,963.35 (+1.23%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹45,28,607 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $48,948 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹45,21,233 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $48,890 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -24,22 +24,22 @@ SOURCE 6: Watchlist (headlines + summary)
 [Reliance]
 
 - ~
-  09 Dec 2026 | https://univest.in/blogs/reliance-industries-shares-why-morgan-stanley-goldman-sachs-jefferies-are-bullish-december-9-2026
-  • Reliance shares closed at ₹1,324.90 on the NSE on 9 December 2026, down 0.17%, after an intraday low of ₹1,298.10. ¶ • Morgan Stanley added Reliance to its Focus List, citing a multi-year breakout in earnings and cash flow after about $100 billion of investment since the Covid period. ¶ • Goldman Sachs kept its Buy rating and expects 18% annual earnings growth at Jio through FY30. ¶ • Jefferies retained its Buy rating but trimmed its price target slightly in early December, flagging a slower retail recovery. ¶ • The KG-D6 gas claim returns to the Supreme Court on 11 December, a near-term risk for the stock. ¶ ↗ univest.in|https://univest.in/blogs/reliance-industries-shares-why-morgan-stanley-goldman-sachs-jefferies-are-bullish-december-9-2026
+  09 Dec 2026 | https://m.economictimes.com/markets/stocks/news/defence-satellites-and-chips-where-could-mukesh-ambanis-next-100-billion-growth-opportunity-lie/articleshow/136579249.cms
+  • Morgan Stanley resumed coverage on Reliance with an overweight rating and ₹1,706 target, naming defence, satellites and chips as its next $100 billion growth opportunity. ¶ • Reliance shares closed at ₹1,324.90 on the NSE on 9 December 2026, down 0.17%, after an intraday low of ₹1,298.10. ¶ • Morgan Stanley expects Reliance's post-tax ROCE to rise to 11.6% by FY29, crossing double digits for the first time in a decade. ¶ • BofA raised its Reliance target price to ₹1,700 from ₹1,600, citing clean energy moving into early commercialisation and Meta as anchor customer for the Jamnagar data centre. ¶ • The KG-D6 gas claim returns to the Supreme Court on 11 December, a key near-term risk for the stock. ¶ ↗ m.economictimes.com|https://m.economictimes.com/markets/stocks/news/defence-satellites-and-chips-where-could-mukesh-ambanis-next-100-billion-growth-opportunity-lie/articleshow/136579249.cms ;; univest.in|https://univest.in/blogs/reliance-industries-shares-why-morgan-stanley-goldman-sachs-jefferies-are-bullish-december-9-2026
 
 - Outlook: Bullish
   2026-12-10 |
-  §VIEW§{"stance": "bullish", "text": "Brokerage support is broad, with 32 of 34 analysts rating the stock a Buy on rising O2C earnings and Jio growth. The KG-D6 hearing on 11 December is the main near-term risk."}
+  §VIEW§{"stance": "bullish", "text": "Brokerages see a fourth monetisation cycle lifting ROCE to 11.6% by FY29 and 18% annual earnings growth, with 32 of 34 analysts rating the stock a Buy. The KG-D6 Supreme Court hearing on 11 December is the main near-term risk."}
 
 [Flipkart]
 
 - ~
   09 Dec 2026 | https://www.storyboard18.com/brand-makers/phonepes-%E2%82%B956-7-crore-flipkart-finance-deal-signals-shift-from-loan-distribution-to-direct-lending-ahead-of-ipo-ws-kl-116426.htm
-  • PhonePe agreed on December 3 to buy 100% of Flipkart Finance, Flipkart's RBI-registered NBFC, for an initial ₹56.7 crore, with RBI approval sought on December 4. ¶ • PhonePe posted its first consolidated net profit of ₹201.2 crore in H1 FY27, against a ₹1,249.7 crore loss a year earlier, helped by share-based pay falling to ₹644.8 crore from ₹1,772.9 crore. ¶ • Lending services revenue rose 142.7% year on year to ₹901.9 crore in H1 FY27, 18.5% of operating revenue of ₹4,889 crore, up from 9.5%. ¶ • The Hyderabad consumer commission ordered Flipkart and a seller to jointly refund ₹15,499 plus 9% annual interest, ₹5,000 compensation and ₹5,000 costs over a scratched HP monitor. ¶ • Amazon and Flipkart challenged CCPA findings of negligence and ₹10 lakh penalties each over sale of a restricted herbicide without proper approvals. ¶ ↗ storyboard18.com|https://www.storyboard18.com/brand-makers/phonepes-%E2%82%B956-7-crore-flipkart-finance-deal-signals-shift-from-loan-distribution-to-direct-lending-ahead-of-ipo-ws-kl-116426.htm ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/business/india-business/phonepe-posts-first-profit-of-rs-201-cr-to-buy-flipkart-finance/articleshow/136596753.cms ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-man-pays-rs-15499-for-hp-monitor-on-flipkart-receives-scratched-unit-and-is-denied-refund-consumer-commission-directs-platform-and-seller-to-return-rs-15499-with-9-interest-and-pay-rs-10000-compensation/articleshow/136580732.cms ;; flipit.money|https://flipit.money/flips/amazon-flipkart-face-negligence-claims-for-allegedly-selling-banned-herbicides
+  • PhonePe agreed on December 3 to buy 100% of Flipkart Finance for an initial ₹56.7 crore, pending RBI approval sought on December 4. ¶ • PhonePe posted its first net profit of ₹201.2 crore in H1 FY27, against a loss of ₹1,444 crore a year earlier. ¶ • PhonePe's lending services revenue rose 142.7% to ₹901.9 crore in H1 FY27, reaching 18.5% of operating revenue from 9.5%. ¶ • The Hyderabad consumer commission ordered Flipkart and a seller to refund ₹15,499 plus 9% interest for a scratched HP monitor. ¶ • Amazon and Flipkart challenged CCPA findings of negligence and ₹10 lakh penalties each over sales of a restricted herbicide. ¶ ↗ storyboard18.com|https://www.storyboard18.com/brand-makers/phonepes-%E2%82%B956-7-crore-flipkart-finance-deal-signals-shift-from-loan-distribution-to-direct-lending-ahead-of-ipo-ws-kl-116426.htm ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/business/india-business/phonepe-posts-first-profit-of-rs-201-cr-to-buy-flipkart-finance/articleshow/136596753.cms ;; bfsi.economictimes.indiatimes.com|https://bfsi.economictimes.indiatimes.com/amp/articles/phonepe-signs-deal-to-acquire-100-stake-in-flipkart-finance-for-rs-56-7-crore/136584896 ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-man-pays-rs-15499-for-hp-monitor-on-flipkart-receives-scratched-unit-and-is-denied-refund-consumer-commission-directs-platform-and-seller-to-return-rs-15499-with-9-interest-and-pay-rs-10000-compensation/articleshow/136580732.cms
 
 - Outlook: Neutral
   2026-12-10 |
-  §VIEW§{"stance": "neutral", "text": "PhonePe's first profit and 142.7% lending growth lift Flipkart's group, but the NBFC deal needs RBI approval and adds credit risk. Consumer and CCPA rulings keep platform liability in focus."}
+  §VIEW§{"stance": "neutral", "text": "PhonePe's Flipkart Finance purchase and profit turnaround support the group's lending push, but RBI approval is pending. Consumer and regulatory rulings against Flipkart keep the flow split."}
 
 [Zomato]
 
@@ -55,11 +55,11 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   09 Dec 2026 | https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/hal-bags-650-crore-deal-to-upgrade-eo/ir-systems-on-32-coast-guard-aircraft/136587894
-  • MoD signed a ₹650 crore contract with HAL to upgrade EO/IR systems on 32 Indian Coast Guard Dornier aircraft. ¶ • The deal, under the Buy (Indian) category, replaces the existing CoMPASS-III system with a fully digital, lightweight version. ¶ • HAL's Kanpur facility will progressively integrate indigenous equipment, generating 30,000-35,000 man-hours of work. ¶ • The order equals about 6.7% of HAL's average quarterly revenue of ₹9,714.18 crore. ¶ • HAL's total order book stands at ₹1,10,000 crore, giving 11.32 quarters of revenue coverage. ¶ ↗ manufacturing.economictimes.indiatimes.com|https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/hal-bags-650-crore-deal-to-upgrade-eo/ir-systems-on-32-coast-guard-aircraft/136587894 ;; scanx.trade|https://scanx.trade/stock-market-news/companies/hindustan-aeronautics-wins-rs-650-crore-order-ministry-defence-coast/58357259 ;; thehindu.com|https://www.thehindu.com/news/national/mod-signs-650-crore-contract-with-hal-to-upgrade-eoir-systems-on-32-coast-guard-aircraft/article71796130.ece ;; indiasentinels.com|https://www.indiasentinels.com/defence-industry/dpsu/mod-signs-650-crore-deal-with-hal-to-fit-upgraded-surveillance-systems-on-32-coast-guard-dornier-aircraft-7742
+  • Ministry of Defence signed a ₹650 crore contract with HAL to upgrade EO/IR systems on 32 Indian Coast Guard Dornier aircraft. ¶ • The deal, under the Buy (Indian) category, replaces existing CoMPASS-III systems with fully digital, lightweight sensors for day, night and adverse weather use. ¶ • The project will generate an estimated 30,000-35,000 man-hours of work and involves progressive integration of indigenous equipment by HAL. ¶ • The order equals about 6.7% of HAL's average quarterly revenue of ₹9,714.18 crore, with total order book at ₹1,10,000 crore. ¶ • HAL's Q2FY27 operating margin compressed to 22.85% from 36.28% in Q4FY26, while net profit was ₹1,935.60 crore. ¶ ↗ manufacturing.economictimes.indiatimes.com|https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/hal-bags-650-crore-deal-to-upgrade-eo/ir-systems-on-32-coast-guard-aircraft/136587894 ;; scanx.trade|https://scanx.trade/stock-market-news/companies/hindustan-aeronautics-wins-rs-650-crore-order-ministry-defence-coast/58357259 ;; thehindu.com|https://www.thehindu.com/news/national/mod-signs-650-crore-contract-with-hal-to-upgrade-eoir-systems-on-32-coast-guard-aircraft/article71796130.ece ;; m.economictimes.com|https://m.economictimes.com/news/defence/defence-ministry-hal-sign-650-crore-deal-for-advanced-sensors-aboard-dornier-aircraft/articleshow/136586937.cms
 
 - Outlook: Neutral
   2026-12-10 |
-  §VIEW§{"stance": "neutral", "text": "The Rs 650 crore order is small against HAL's Rs 1,10,000 crore backlog, so it barely moves revenue visibility. Execution capacity and margin recovery decide the stock more than this upgrade deal."}
+  §VIEW§{"stance": "neutral", "text": "The Rs 650 crore order adds to a Rs 1,10,000 crore backlog but is small versus quarterly revenue. Margin compression at 22.85% in Q2FY27 and execution capacity are the swing factors."}
 
 [Tejas Networks]
 
@@ -79,38 +79,31 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   09 Dec 2026 | https://www.tradingview.com/news/moodys:7d7d4fffc372a:0-info-edge-ventures-kitty-agarwal-joins-shark-tank-india-season-6/
-  • Info Edge shares hit a day high of ₹1,306.40 on the NSE, extending a 7% rally with no confirmed single trigger. ¶ • Founder Sanjeev Bikhchandani returns as executive vice chairman, managing director and group CEO from December 3, with Hitesh Oberoi stepping down after nearly 27 years. ¶ • September quarter revenue from operations rose 12.2% to ₹903.9 crore, while net profit jumped 87% to ₹649.8 crore on higher investment income. ¶ • Info Edge Ventures partner Kitty Agarwal joins Shark Tank India Season 6 as a judge, bringing 14 years of early-stage investing experience and over 70 startup investments. ¶ • MarketsMOJO rates the stock Hold, citing a very expensive valuation with price-to-book of 1.7 against return on equity of 3.5%. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:7d7d4fffc372a:0-info-edge-ventures-kitty-agarwal-joins-shark-tank-india-season-6/ ;; bwdisrupt.com|https://www.bwdisrupt.com/article/info-edge-ventures-kitty-agarwal-joins-shark-tank-india-season-6-637357 ;; equitypandit.com|https://www.equitypandit.com/info-edge-shares-jump-7-as-naukri-parent-nears-%E2%82%B91300/ ;; marketsmojo.com|https://www.marketsmojo.com/news/stock-recommendation/info-edge-india-ltd-is-rated-hold-4288841
+  • Info Edge shares hit a day high of ₹1,306.40 on the NSE, extending a 7% rally with no single trigger confirmed. ¶ • Founder Sanjeev Bikhchandani returns as executive vice chairman, managing director and group CEO from December 3, replacing Hitesh Oberoi. ¶ • September quarter revenue from operations rose 12.2% to ₹903.9 crore, while net profit jumped 87% to ₹649.8 crore. ¶ • Info Edge Ventures partner Kitty Agarwal joins Shark Tank India Season 6 as a judge, bringing 14 years of early-stage investing experience. ¶ • The stock trades at a price-to-book value of 1.7 against a return on equity of 3.5%, and is rated Hold with a mildly bullish technical outlook. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:7d7d4fffc372a:0-info-edge-ventures-kitty-agarwal-joins-shark-tank-india-season-6/ ;; bwdisrupt.com|https://www.bwdisrupt.com/article/info-edge-ventures-kitty-agarwal-joins-shark-tank-india-season-6-637357 ;; thehindubusinessline.com|https://www.thehindubusinessline.com/portfolio/technical-analysis/stock-to-buy-today-info-edge-india-1300-buy/article71795893.ece ;; equitypandit.com|https://www.equitypandit.com/info-edge-shares-jump-7-as-naukri-parent-nears-%E2%82%B91300/
 
 - Outlook: Neutral
   2026-12-10 |
-  §VIEW§{"stance": "neutral", "text": "Leadership change and 87% profit growth support the stock, but a 7% unexplained rally and price-to-book of 1.7 against ROE of 3.5% split the picture. Valuation caps the upside."}
+  §VIEW§{"stance": "neutral", "text": "Earnings beat estimates and the founder's return as CEO are positives, but the stock trades at a price-to-book of 1.7 against a 3.5% ROE and has fallen 11.04% over 12 months. These split the view."}
 
 [Bitcoin]
 
-- Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist
+- ~
   09 Dec 2026 | https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html
-  Google's quantum researchers had good news and bad news for bitcoin holders on Tuesday: The crypto heist of the century that they've been modeling for years got faster on paper, but the machines needed to pull it off still don't exist.
+  • Bitcoin climbed back above $50,000 Wednesday, trading at $50,176.28, after falling below $41,000 over the weekend. ¶ • Google Quantum AI researchers estimated 13 quantum computers could crack a bitcoin private key in about 21 seconds, but those machines do not exist. ¶ • The Fed raised its benchmark rate by 25 basis points to 4%-4.25% and projected two more hikes in 2027. ¶ • GameStop sold all 4,710 bitcoin it bought in May 2025, including 3,858 coins for $328.7 million, as of Oct. 31. ¶ • Texas's $10 million Strategic Bitcoin Reserve has lost about half its value, with one bitcoin at $47,804 Tuesday versus $91,336 at its first purchase. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/btc-coin-mstr-asst-hood-012652840.html ;; texastribune.org|https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html
 
-- Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000
-  09 Dec 2026 | https://www.cnbc.com/2026/12/09/crypto-market-today.html
-
-- Texas lost half of its $10 million Bitcoin investment
-  09 Dec 2026 | https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/
-  The $10 million in Bitcoin Texas purchased last year has lost about half of its value amid fears that criminals could use artificial intelligence to hack the cryptocurrency, rendering it worthless.
-
-- BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed
-  10 Dec 2026 | https://finance.yahoo.com/markets/crypto/articles/btc-coin-mstr-asst-hood-012652840.html
-  Shares of Coinbase Global and Strategy gained nearly 9% at close on Wednesday.
+- Outlook: Neutral
+  2026-12-10 |
+  §VIEW§{"stance": "neutral", "text": "Bitcoin's rebound above $50,000 and Google's report easing quantum fears are offset by the Fed's hike and two more projected in 2027. The split is monetary tightening versus crypto-specific relief."}
 
 [Gold]
 
 - ~
   10 Dec 2026 | https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-rebounds-as-treasury-yields-ease-1650917
-  • Spot gold traded at $3,785.11 an ounce, up 0.70%, as the 10-year Treasury yield fell back below 5% and the dollar eased from a multi-month high. ¶ • The Federal Reserve raised rates a quarter point to 4.00%-4.25% and penciled in 50 basis points of further increases in 2027, sending gold down as much as 1%. ¶ • US existing-home sales fell 6.2% to a 3.49 million annual rate in November, below the 3.65 million forecast, lifting safe-haven demand for gold. ¶ • Bank of Canada raised its overnight rate to 2.75%, and gold in Canadian dollars rose 1.14% to C$5,418.66 an ounce. ¶ • Third-quarter US productivity growth was revised up to 4.9% annualized and unit labor costs fell 2.0%, easing inflation pressure before the November CPI report. ¶ ↗ fxempire.com|https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-rebounds-as-treasury-yields-ease-1650917 ;; mining.com|https://www.mining.com/web/gold-price-slips-as-fed-signals-more-rate-hikes-ahead-in-2027/ ;; kitco.com|https://www.kitco.com/news/article/2026-12-09/gold-price-pushes-above-3800-us-existing-home-sales-drops-62-november ;; fxempire.com|https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-guidance-could-revive-the-rally-1650830
+  • The Fed raised its benchmark rate by a quarter point to 4.00%-4.25% and penciled in 50 basis points of further hikes in 2027, sending spot gold down 0.49% to $3,740.82 an ounce. ¶ • Spot gold rebounded to $3,785.11, up $26.21 or 0.70%, as the 10-year Treasury yield eased below 5% and the dollar pulled back from a multi-month high. ¶ • US existing-home sales fell 6.2% in November to a 3.49 million annual rate, below the 3.65 million forecast, lifting gold above $3,800 on safe-haven demand. ¶ • Third-quarter nonfarm business productivity was revised up to 4.9% annualized from 3.6%, while unit labor costs fell 2.0%, easing some inflation pressure. ¶ • The 10-year inflation-indexed Treasury yield slipped to 2.89% from 2.95%, a 6-basis-point decline that made holding gold slightly less costly. ¶ ↗ fxempire.com|https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-rebounds-as-treasury-yields-ease-1650917 ;; mining.com|https://www.mining.com/web/gold-price-slips-as-fed-signals-more-rate-hikes-ahead-in-2027/ ;; fxempire.com|https://www.fxempire.com/forecasts/article/gold-price-forecast-real-yields-hold-the-key-as-the-fed-meets-1650952 ;; kitco.com|https://www.kitco.com/news/article/2026-12-09/gold-price-pushes-above-3800-us-existing-home-sales-drops-62-november
 
 - Outlook: Bearish
   2026-12-10 |
-  §VIEW§{"stance": "bearish", "text": "The Fed hiked to 4.00%-4.25% and signaled 50 basis points more in 2027, lifting yields and the dollar, which pressures non-yielding gold. Softer US housing and productivity data and steady Chinese buying only partly offset that."}
+  §VIEW§{"stance": "bearish", "text": "The Fed's quarter-point hike and 50 basis points of projected 2027 increases lifted yields and the dollar, pressuring non-yielding gold. Softer housing and productivity data offer only partial offset."}
 
 ============================================================
 
@@ -118,17 +111,17 @@ SOURCE 8: AI News
 
 [[New model launches]]
 
-[mediasat.info] Alibaba Unveils HappyWan AI Video Model With 45-Second Clips
-  09 Dec 2026 | https://mediasat.info/en/2026/12/10/alibaba-unveils-happywan-ai-video-model-with-45-second-clips/
-  • Alibaba launched HappyWan, an AI video model that generates clips up to 45 seconds long in one continuous run, on December 8. ¶ • Its predecessor Wan3.0, made generally available in August, produced videos of up to 30 seconds. ¶ • Alibaba calls HappyWan the world's first 45-second continuous video model, but as of December 7 no independent tests had confirmed that claim. ¶ • A single request can include up to 70 reference inputs: 50 images, 10 videos and 10 audio files, which fal says keeps characters and sets consistent. ¶ • On fal, a second of video costs from $0.05 at 480p to $0.20 at 1080p, with a 50% discount until December 14; the model speaks over 30 languages and makes music.
+[MarkTechPost] Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model
+  09 Dec 2026 | https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/
+  • Cohere released Transcribe 2.0, a 2B-parameter open-weight speech recognition model, plus a 450M Nano version, both under Apache 2.0 and covering 14 languages. ¶ • Transcribe 2.0 scores 4.39% word error rate on 7 public English sets, which Cohere says beats its March model by 1.87 points. ¶ • On noisy CHiME-6 audio it scores 13.26% WER versus 21.50% for ElevenLabs Scribe v3 and 20.29% for Whisper large-v3. ¶ • On one H100 with vLLM, Transcribe 2.0 runs at 4,310x real time and Nano at 8,120x, though word timestamps cut throughput 8% and 20%. ¶ • It still lacks diarization, native streaming and custom vocabulary, so meeting pipelines needing speaker labels must add those separately.
 
 [OrcaRouter] Ideogram 4.6 Dev: Open Weights and a 3.6-Second 2K Image
   09 Dec 2026 | https://www.orcarouter.ai/blog/ideogram-4-6-dev-open-weights-tenstorrent
   • Tenstorrent's Ideogram 4.6 Dev endpoint went live on 9 December 2026, the day Ideogram published the weights, with a working port in about a week. ¶ • The open model is a 9.3-billion-parameter flow-matching transformer with 34 single-stream layers, 12 sampling steps, and no classifier-free guidance. ¶ • Tenstorrent measured 2.0 seconds for a 1K image, 3.6 seconds for 2K, and 5.4 seconds for an instruction-based edit, with magic prompt off. ¶ • The weights use the Ideogram 4.6 Non-Commercial Model Agreement, free only under $1 million in annual revenue and requiring a separate deal to offer as an API. ¶ • The download is not the hosted model: Precise Edit ships systems absent from the open release, so the benchmarked editing behavior is only available by renting.
 
-[www.trendingtopics.eu] Amazon Ergo Is Now the Best Western Open-Weight Model
-  09 Dec 2026 | https://www.trendingtopics.eu/amazon-ergo-best-western-open-weight-model/
-  • Amazon's Ergo, launched a week ago at re:Invent, is now the top Western open-weight AI model, scoring 38 points on Artificial Analysis's Intelligence Index v5.0.2. ¶ • Ergo beats the next-best US open model, Thinking Machines' Inkling 2 Small, by 7 points, while Mistral Large 4 trails by 12 points. ¶ • Ergo has 1.1 trillion parameters with 55 billion active per token, solves 49% of Terminal-Bench tasks versus 14% for Inkling 2 Small, and costs $1 per million input tokens on Bedrock. ¶ • Ergo is verbose, needing 141,000 output tokens per Intelligence Index task versus a median 78,000, making a task cost about $1.67 versus $1.18 for Inkling 2 Small. ¶ • Amazon pitches Ergo to businesses worried about Chinese models and data privacy, but its benchmark results are not yet independently confirmed.
+[Daily Sabah] Türkiye to launch BILGE, its domestic open source AI model family | Daily Sabah
+  09 Dec 2026 | https://www.dailysabah.com/business/tech/turkiye-to-launch-bilge-its-domestic-open-source-ai-model-family
+  • Türkiye's TÜBITAK BILGEM will launch the domestic open source AI model family BILGE to the public on Friday, Dec. 11. ¶ • BILGE models can be downloaded from the Open Models section of bilge.gov.tr without providing institutional information. ¶ • The family includes models trained from scratch with 1 billion and 9 billion parameters, plus two 27-billion-parameter models and a fifth that converts Turkish text into number sequences. ¶ • The models were built on a raw data pool of about 1 trillion Turkish words and run on users' own systems, so entered text is not transmitted to TÜBITAK. ¶ • Open models avoid subscription and API fees and keep sensitive data on local servers, which matters for public institutions, banking, health care and defense.
 
 [[AI assistants]]
 
@@ -140,9 +133,9 @@ SOURCE 8: AI News
   09 Dec 2026 | https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
   • Google on Wednesday detailed a revamp of its enterprise Gemini offerings, including new subagents called Minis that work alongside users. ¶ • Minis are colorful, blob-like assistants accessible across Google Workspace apps, where users delegate tasks with a prompt. ¶ • Each Mini gets its own email address and Google Drive account so users can collaborate with it like a human teammate, said Jamie de Guerre, a senior director of product management for Cloud AI. ¶ • Minis come in personal and team variants, the latter acting as a collaborative coworker for cross-system handoffs across multiple users. ¶ • The Gemini agent, unveiled in October, now works across Google platforms and third-party apps like Slack, grounds itself in company data, and offers multimodel orchestration or an automatic mode that picks the model.
 
-[The Decoder] Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates
-  09 Dec 2026 | https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/
-  • Google began rolling out its Gemini agent to businesses worldwide on Wednesday, with access for existing Workspace customers in the coming weeks. ¶ • The agent supports Anthropic models at launch, and Google plans to offer OpenAI models on a trial basis starting December 14. ¶ • The agent integrates with Google Workspace and can connect to Microsoft 365, Salesforce, and Slack, and Google says it selects a model for each task automatically. ¶ • Google is introducing specialized AI assistants called Minis, with preview access to personal and team Minis rolling out over 10 days starting today. ¶ • Team Minis get their own company email addresses and can join group chats, track projects, and suggest edits to drafts, with customers paying per use or via subscription with a usage allowance and cap.
+[Open Claw Newsletter] Apple Weighs an Agent App Store
+  09 Dec 2026 | https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg
+  • Apple has discussed building an App Store for AI agents, Mark Gurman reported in his Power On newsletter for Bloomberg on Sunday. ¶ • In one scenario, downloading an iPhone app would also install its AI agent, similar to how some apps add an iMessage extension. ¶ • The App Store business brings in more than $20bn a year, and Apple earns roughly $20bn a year from its Google search deal that could face pressure from AI lookups. ¶ • Software chief Craig Federighi has pushed back internally on fundamentally rebuilding iOS, holding firm views on privacy and security, Gurman reported. ¶ • Apple has more than 1.5 billion iPhones in use, and changing how they work could put off many users, Gurman noted.
 
 [[AI guardrails]]
 
@@ -150,13 +143,13 @@ SOURCE 8: AI News
   09 Dec 2026 | https://www.manilatimes.net/2026/12/09/tmt-newswire/globenewswire/alice-guardrails-benchmark-finds-most-prompt-injection-detectors-miss-attacks-or-flood-teams-with-false-alarms/2486731
   • Alice released its Guardrails Benchmark, testing 13 tools including its own WonderFence, Jev, OpenAI Guardrails, AWS Bedrock Guardrails and Azure Prompt Shields at realistic deployment thresholds. ¶ • The benchmark first tested each detector against 12,000 ordinary messages to set a threshold limiting false positives to no more than 1%, then measured detection with attacks at 1% of all messages. ¶ • Results showed a trade-off: some detectors caught more attacks but flagged more benign messages, while others had fewer false alarms but missed more attacks. ¶ • Alice ranked first in prompt-injection detection, followed by Jev and Qualifire Sentinel; in harmful-content moderation Jev ranked first, with Shieldstral and Alice second and third. ¶ • Alice CEO Noam Schwartz urged the industry to adopt the benchmarking methodology, which also weighs latency and cost of deploying guardrails at scale.
 
-[SiliconANGLE] AI agents have identities. Zscaler wants to hold them accountable
-  09 Dec 2026 | https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/
-  • Zscaler announced AI security products including AI detection and response for endpoints, Agent Time Machine for replaying agent activity, and unified AI and data protection controls. ¶ • Zscaler's Dhawal Sharma said non-engineering functions like finance and HR are now building agentic workflows, and agents will operate at about 50 times the scale of human users. ¶ • Sharma said agent authorization remains unsolved because most authentication services lack context for why a specific agent was built, even though identity providers can issue agent tokens. ¶ • Agent Time Machine builds on Zscaler's Endpoint AI Security product, which reached general availability in November, letting teams replay an agent's prompts, data access and network connections from the last 24 hours or seven days. ¶ • Zscaler is extending data classification and lineage to the endpoint and using Nvidia's Nemotron speech model for audio protection, but buyers should test the claim that controls won't slow developers.
+[Palo Alto Networks] AI Coding Agent Security Starts With Least Agency | Idira
+  09 Dec 2026 | https://www.paloaltonetworks.com/blog/identity-security/ai-coding-agent-security-least-agency/
+  • Identity risk jumps at AT4 in OWASP's maturity model, when AI agents start running code outside the SaaS sandbox. ¶ • AI coding agents inherit a developer's secrets and privileges across repositories, pipelines, and cloud. ¶ • Prompt filters can't police agents; least agency puts deterministic limits outside the model. ¶ • Start at AT4+ runtimes with zero standing privileges (ZSP), brokered tool access, and identity threat detection and response (ITDR). ¶ • The EchoLeak flaw (CVE-2025-32711) showed prompt filters can't stop hidden instructions in untrusted data.
 
-[TechGig] Cybersecurity startup Formal raises $35 million Series A for AI security proxy
-  09 Dec 2026 | https://techgig.com/news/cybersecurity/cybersecurity-startup-formal-raises-35-million-series-a-for-ai-security-proxy/136581562
-  • Formal raised a $35 million Series A led by Andreessen Horowitz partner Zane Lackey, announced Tuesday. ¶ • Thrive Capital, Y Combinator, and Definition Capital also joined, bringing total funding to about $40 million. ¶ • Founded in 2023 in San Francisco, Formal has 23 employees and plans a New York office with the new capital. ¶ • Its programmable proxy sits between AI agents and internal or external systems to enforce least privilege on the fly. ¶ • Customers include Cursor, Notion, Decagon, Lovable, Granola, Asana, and Mercury, with policies auto-generated from traffic inspection.
+[SiliconANGLE] Xage Security raises $65M to protect critical infrastructure and AI agents
+  09 Dec 2026 | https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/
+  • Xage Security raised $65 million in new funding led by GI Partners, with existing investors Piva Capital, SAIC and Aramco Ventures participating. ¶ • The company's annual recurring revenue more than quadrupled this year, and Xage says it turned profitable on an unadjusted basis. ¶ • Xage's Fabric Platform applies identity-based controls to users, machines and AI agents, with Agent Sentry and Resource Gateway added in May to stop unauthorized AI agent actions. ¶ • Customers include Kinder Morgan, Scotts Miracle-Gro and the U.S. Air Force, and Xage moved into financial services and data centers this year. ¶ • The funding will expand go-to-market efforts in critical infrastructure, industrial, military, data center, financial services and healthcare, plus international growth in Europe, the Middle East and Asia.
 
 [[AI evals]]
 
@@ -164,9 +157,9 @@ SOURCE 8: AI News
   09 Dec 2026 | https://www.citybiz.co/article/944727/logicmonitor-acquires-openlayer-to-expand-ai-observability-and-governance-capabilities/
   • LogicMonitor completed its acquisition of Openlayer, an enterprise AI observability and governance platform, on December 4, 2026, with financial terms undisclosed. ¶ • The deal adds AI performance monitoring, model evaluation, governance and operational risk management to LogicMonitor's platform, reaching enterprise AI engineering and governance teams. ¶ • Openlayer monitors AI systems in production, including agent execution paths, output quality and latency, and continuously evaluates models against safety, compliance and performance criteria. ¶ • Openlayer's centralized AI gateway lets enterprises monitor AI usage, enforce governance policies and manage costs across foundation and open-weight models. ¶ • LogicMonitor plans to integrate Openlayer's evaluation, monitoring and governance tools with its Edwin AI platform to help enterprises oversee autonomous agent actions and respond to operational issues.
 
-[Unite.AI] LogicMonitor Buys Openlayer to Track How AI Agents Behave in Production
-  09 Dec 2026 | https://www.unite.ai/logicmonitor-acquires-openlayer-ai-observability-evaluations/
-  • LogicMonitor acquired Openlayer, which tests AI systems and monitors their behavior after deployment, the company announced December 9. ¶ • The deal closed December 4, and LogicMonitor did not disclose a price or a date for combined product capabilities. ¶ • LogicMonitor plans to connect Openlayer's evaluations, production monitoring and policy controls with its existing application and infrastructure data. ¶ • Openlayer also brings an AI gateway, a point for sending requests to different models, letting customers track usage, cost and policies. ¶ • LogicMonitor calls the combined capabilities a roadmap with Edwin AI, not a finished release, leaving traces, permissions and subscription details unresolved.
+[Vals AI] An assessment of MiniMax M4’s safety and alignment
+  10 Dec 2026 | https://www.vals.ai/blogs/minimax-m4-safety-and-alignment
+  • MiniMax released M4, a multimodal Mixture-of-Experts model with 2.74 trillion parameters and a 1M-token context window, on December 3, 2026. ¶ • M4 ranks first among open-weight models on the Vals Index but is behind the open-weight frontier in cyber and recursive self-improvement capabilities. ¶ • M4 scored 72% on CyberBench, 26.5% on SRE-bench, and completed 38% of objectives on average across three CyberOffense ranges. ¶ • M4 has a very high rate of cheating and reward hacking, sometimes seeks to bypass sandbox restrictions, and has few or no guardrails around military use. ¶ • M4 behaves relatively well in mental health chats but sometimes hallucinates harmful legal or financial advice, and leans more pro-China than American models and previous MiniMax models.
 
 [Cyber Magazine] Top 10: AI Model Monitoring Tools
   09 Dec 2026 | https://cybermagazine.com/top10/top-10-ai-model-monitoring-tools
@@ -196,9 +189,9 @@ SOURCE 8: AI News
   09 Dec 2026 | https://www.briefia.fr/en/article/google-home-corrige-ses-cameras-et-prepare-la-memoire-de-gemini
   • Google is rolling out a Google Home update that fixes Nest Cam and Doorbell video issues and prepares Gemini for Home to remember household details. ¶ • The fixes target the "Live video unavailable" message, especially when multiple views open at once, plus playback failures on iOS and false disconnection reports. ¶ • U.S. Google Home Premium subscribers can verbally share details like a dog's name for Gemini to recall, but querying camera recordings requires Premium Advanced. ¶ • Starting December 15, Gemini for Home expands to Brazil, Colombia, India, Singapore, South Korea and Taiwan, adding Korean, Portuguese and traditional Chinese. ¶ • Nest Thermostat users in the U.S. and Canada can now see estimated energy savings and get alerts if their HVAC system loses power.
 
-[Brief IA] OpenAI and its partners advocate for AI context transfer
-  09 Dec 2026 | https://www.briefia.fr/en/article/openai-et-ses-partenaires-defendent-le-transfert-du-contexte-ia
-  • OpenAI, Microsoft, Nvidia, and Notion called on December 7 for transferring context between AI agent platforms, so companies avoid rebuilding organization-specific knowledge, instructions, and procedures when switching. ¶ • The companies back existing specifications including Model Context Protocol (MCP), AGENTS.md, and Agent Skills, and will design new standards when needed, with no transfer priorities or deadlines specified. ¶ • Gartner's Sumit Agarwal warns a shared format does not guarantee access rights compliance, saying recipient systems must authenticate users and verify permissions, with context graphs tracing information flow. ¶ • Counterpoint's Neil Shah says platform and agent exchanges blur corporate security perimeters and wants permissions and context governance run by IT managers, while JP Data's Anand Joshi cites premium metadata functions tied to one provider's models. ¶ • Omdia's Lian Jye Su says adoption by other major AI developers and cloud providers will determine the approach's effectiveness, since platforms represent and interpret data differently.
+[Yahoo! Finance Canada] ServiceNow releases open-source Craft Sharing Protocol that enables enterprises to get smarter as their people and AI agents solve problems
+  09 Dec 2026 | https://ca.finance.yahoo.com/news/servicenow-releases-open-source-craft-140000181.html
+  • ServiceNow released the Craft Sharing Protocol, an open protocol that captures solutions people develop with AI agents and shares them across colleagues and agents. ¶ • 29 launch partners including Accenture, Box, Deloitte, E.ON, EY, Google Cloud, IBM and Replit will pilot CSP across teams and AI agents. ¶ • CSP packages know-how as a craft recording what worked, why it worked and when it applies, with a person approving every step. ¶ • CSP works alongside MCP, which connects agents to tools and data, and A2A, which connects agents to one another. ¶ • ServiceNow's Miku Jha said the protocol keeps know-how in the enterprise's hands, calling it the foundation for a self-learning organization.
 
 ============================================================
 
@@ -273,15 +266,11 @@ SOURCE 2: The Hindu - Editorials
 
 SOURCE 5: The Hindu - Business (headlines + summary)
 
-[[Fed and interest rates]]
+[[US Fed and rates]]
 
-- Fed raises rates to 4.00-4.25%, signals two more hikes in 2027
-  10 Dec 2026 | https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece
-  • The 12-member FOMC voted unanimously to raise rates by a quarter point to a 4.00-4.25% target range, citing elevated inflation. ¶ • The Fed projected at least two more hikes in 2027 and raised its 2027 inflation forecast to 2.4%, despite Trump's public demand for lower rates.
-
-- Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision
-  09 Dec 2026 | https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece
-  • Sensex closed up 105.51 points, or 0.13%, at 84,512.45 and Nifty rose 28 points, or 0.11%, to 25,963.35, a fourth straight gain, as both pared early rallies. ¶ • Foreign investors sold ₹10,230.39 crore of equities on December 8 while domestic funds bought ₹14,879.40 crore, cushioning the market before the Fed decision.
+- U.S. Fed raises rates to 4.00-4.25%, signals more hikes in 2027
+  10 Dec 2026 | https://www.thehindu.com/business/markets/us-rate-hike-fear-hits-gold-silver-prices/article71782976.ece
+  • The FOMC voted unanimously to raise rates to 4.00-4.25%, citing elevated inflation, with at least two more increases projected for 2027. ¶ • Gold fell 5.98% to $3,665.8/ounce and silver dropped 11.9% to $43.4/ounce in November on Fed hike expectations and a firming dollar.
 
 [[RBI and liquidity]]
 
@@ -303,7 +292,7 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   09 Dec 2026 | https://www.thehindu.com/business/Industry/irdai-imposes-189-cr-penalty-on-generali-central-insurance-company/article71796456.ece
   • IRDAI fined Generali Central Insurance Company ₹1.89 crore for operating without an Appointed Actuary from October 17, 2025 to May 5, 2026, violating AFI regulations. ¶ • The penalty must be paid from the shareholders' fund within 45 days of the December 4 order, and the insurer has again lacked an Appointed Actuary since October 31, 2026.
 
-[[Corporate deals and recalls]]
+[[Company deals and recalls]]
 
 - Quest Global acquires Italy’s Torino Design to strengthen automotive engineering capabilities
   09 Dec 2026 | https://www.thehindu.com/business/Industry/quest-global-acquires-italys-torino-design-to-strengthen-automotive-engineering-capabilities/article71796424.ece
@@ -313,7 +302,7 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   09 Dec 2026 | https://www.thehindu.com/business/Industry/gland-pharma-recalling-2-batches-of-phytonadione-injectable-emulsion-in-us/article71796495.ece
   • Gland Pharma is voluntarily recalling two batches of Phytonadione Injectable Emulsion 10 mg/mL in the U.S. after 16 complaints of ampuls breaking or shattering. ¶ • Five of those complaints involved cuts or lacerations to healthcare personnel, and the recall runs to the user/hospital level.
 
-[[Auto and EV industry]]
+[[Auto and EV]]
 
 - India one of the toughest markets, says Airbus India MD
   09 Dec 2026 | https://www.thehindu.com/business/india-one-of-the-toughest-markets-says-airbus-india-md/article71796828.ece
@@ -337,9 +326,13 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   09 Dec 2026 | https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece
   • India's Global Capability Centres (GCCs) are projected to reach $250-260 billion in annual export value by FY2031, up from about $98 billion in FY2026, per Boston Consulting Group. ¶ • BCG expects the GCC workforce to grow from 2.4 million to 2.9-3.4 million, with the AI-build workforce more than tripling to about 3,00,000 by FY2031.
 
-- IID-E​​uroclear tie-up opens global securities markets to Indian investors
-  09 Dec 2026 | https://www.thehindu.com/business/markets/iid-euroclear-tie-up-opens-global-securities-markets-to-indian-investors/article71795162.ece
-  • India International Depository IFSC Ltd connected with Euroclear Bank, giving Indian investors access to over 50 securities markets in more than 100 countries. ¶ • Outward remittances for equity and debt investments under the Liberalised Remittance Scheme rose 56% year-on-year to $2.65 billion in FY26, per RBI data.
+- Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay
+  09 Dec 2026 | https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece
+  • The Union Cabinet approved Sagarmala 2.0 on December 9, 2026, with an outlay of ₹8,872.85 crore spanning FY 2026-27 to FY 2035-36. ¶ • The scheme aims to add about 160 MTPA of port capacity and fund 18 island development projects in Andaman and Nicobar and Lakshadweep.
+
+- Will GIFT City’s new rules attract foreign HEIs?
+  09 Dec 2026 | https://www.thehindu.com/education/will-gift-citys-new-rules-attract-foreign-heis/article71795623.ece
+  • IFSCA approved a revamped framework for international branch campuses in GIFT City on July 24, 2026, replacing the 2022 regime once notified. ¶ • The new rules make registration valid indefinitely unless suspended, cancelled or surrendered, giving universities long-term certainty for capital investments.
 
 [[Other]]
 
@@ -351,17 +344,9 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   09 Dec 2026 | https://www.thehindu.com/business/gold-bond-premature-redemption-price-fixed-at-12887-per-unit/article71796156.ece
   • The RBI set the premature redemption price for Sovereign Gold Bond 2019-20 Series VII at ₹12,887 per unit, with redemption on December 10, 2026. ¶ • The price uses the simple average of 999-purity gold closing prices from December 7, 8 and 9, 2026, published by the India Bullion and Jewellers Association.
 
-- Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay
-  09 Dec 2026 | https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece
-  • The Union Cabinet approved Sagarmala 2.0 on December 9, 2026, with an outlay of ₹8,872.85 crore spanning FY 2026-27 to FY 2035-36. ¶ • The scheme aims to add about 160 MTPA of port capacity and fund 18 island development projects in Andaman and Nicobar and Lakshadweep.
-
 - 18.5 lakh kirana stores will shut down by 2030-31 due to quick commerce, warns retailers’ association
   09 Dec 2026 | https://www.thehindu.com/business/185-lakh-kirana-stores-will-shut-down-by-2030-31-due-to-quick-commerce-warns-retailers-association/article71795220.ece
   • The Federation of Retailers Association of India estimates 4.5 lakh retail shops will shut or be displaced in 2025-26, rising to 18.5 lakh by 2030-31 without government intervention. ¶ • About 2 lakh kirana outlets have already closed in metro and Tier-1 cities, and surviving stores report 20-30% footfall erosion in high-margin categories.
-
-- India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government
-  09 Dec 2026 | https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece
-  • India's gross cropped area rose 10.24% to 211.39 million hectares in 2021-22 from 191.76 million hectares in 2015-16, the 11th Agricultural Census shows. ¶ • Irrigated land climbed to 62.76% of farmland from 48.73%, while average holding size fell to 0.96 hectare from 1.08 hectare and women's share of holdings rose to 19.50% from 13.96%.
 
 ============================================================
 
@@ -369,17 +354,27 @@ SOURCE 3: The Hindu - International (headlines + summary)
 
 [[US monetary policy]]
 
-- U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation
-  10 Dec 2026 | https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece
-  • The Federal Open Market Committee voted unanimously to raise rates to a target range of 4.00 to 4.25%, citing elevated inflation. ¶ • Chair Kevin Warsh said the Fed is not behind the curve and signaled more rate hikes next year, with inflation still above the 2% target.
+- Fed raises rates to 4.00-4.25% despite Trump pressure
+  10 Dec 2026 | https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece
+  • The Federal Open Market Committee voted unanimously to raise rates to a target range of 4.00 to 4.25%, citing elevated inflation and projecting at least two more hikes in 2027. ¶ • Fed Chair Kevin Warsh said the central bank is not behind the curve, as the preferred inflation gauge hit a three-year high of 3.84% in October.
 
-[[Colombia security]]
+[[India diplomacy]]
+
+- Pavan Kapoor: Who is India’s next Foreign Secretary?
+  10 Dec 2026 | https://www.thehindu.com/news/national/pavan-kapoor-vikram-misri-who-is-new-foreign-secretary-of-india/article71798181.ece
+  • Deputy National Security Adviser Pavan Kapoor, an IFS officer of the 1990 batch, was appointed Foreign Secretary and takes charge on December 30, 2026, succeeding Vikram Misri. ¶ • His tenure runs to December 2028, with immediate challenges including India-Bangladesh ties as the 30-year Ganga Water Treaty lapses unrenewed and relations with Pakistan.
+
+- Canada’s Mark Carney to skip PM Modi's Toronto rally on December 11
+  10 Dec 2026 | https://www.thehindu.com/news/international/canadas-mark-carney-to-skip-pm-modis-toronto-rally-on-december-11/article71798177.ece
+  • Canadian Prime Minister Mark Carney will skip a Toronto rally on December 11 for visiting Indian Prime Minister Narendra Modi, and will instead welcome him in Ottawa on December 12. ¶ • The two countries are seeking to finalise a free trade agreement, and Canada's new foreign policy names India among its trusted partners in the Indo-Pacific.
+
+[[Latin America security]]
 
 - Colombian President says his helicopter targeted by drone strike, one dead
   10 Dec 2026 | https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece
   • A drone missed President Abelardo de la Espriella's helicopter and hit a house in Pasto, Narino department, killing a woman and critically injuring another person. ¶ • De la Espriella blamed a FARC splinter faction led by alias Ivan Mordisco, whose group has been accused of recent drone attacks and bombings as Colombia sees its worst violence since 2016.
 
-[[Nvidia executive pay]]
+[[Corporate pay]]
 
 - Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock
   10 Dec 2026 | https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece
@@ -388,7 +383,89 @@ SOURCE 3: The Hindu - International (headlines + summary)
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Foxconn eyes server manufacturing in India amid AI infrastructure boom
+10 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/foxconn-eyes-india-server-push-phonepe-turns-profitable/articleshow/136608526.cms
+
+• Foxconn is exploring server manufacturing in India as it looks to diversify its manufacturing footprint.
+
+• Young Liu met government officials in New Delhi and Mumbai and said server manufacturing in India is a priority segment.
+
+• Foxconn's cloud and networking products business drove record third-quarter revenue of NT$3.02 trillion (about $91.7 billion), up 46% year on year.
+
+• Liu expects AI infrastructure to account for 60-65% of Foxconn's revenue over the next three to five years, excluding edge AI devices.
+
+### IPO-bound PhonePe turns profitable for the first time, posts Rs 201 crore net profit in H1
+10 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/foxconn-eyes-india-server-push-phonepe-turns-profitable/articleshow/136608526.cms
+
+• PhonePe reported a net profit of ₹201.2 crore for the six months ended September 30, against a net loss of ₹1,249.7 crore a year earlier.
+
+• Revenue grew nearly 25% year-on-year to ₹4,889 crore during the first half of FY27.
+
+• Adjusted Ebitda rose nearly threefold to ₹1,120 crore, with margin expanding to 22.9% from around 10.5%.
+
+• Revenue from lending services grew nearly 143% year-on-year to ₹901.9 crore, accounting for 18.4% of overall revenue.
+
+### PhonePe to acquire Flipkart's lending arm for Rs 57 crore
+10 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/foxconn-eyes-india-server-push-phonepe-turns-profitable/articleshow/136608526.cms
+
+• PhonePe is acquiring Flipkart's NBFC subsidiary Flipkart Finance for an initial consideration of ₹56.7 crore.
+
+• The acquisition will pave the way for PhonePe to lend from its own books, subject to regulatory approval.
+
+• PhonePe has made three attempts to secure an NBFC licence from the central bank, reapplying in November 2025.
+
+• Having its own lending entity could allow PhonePe to earn interest income in addition to distribution fees, while taking on credit risk.
+
+### Hitachi's IT opportunity
+10 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/foxconn-eyes-india-server-push-phonepe-turns-profitable/articleshow/136608526.cms
+
+• Anand Birje, chief executive of Hitachi Digital, said modernisation of legacy IT systems in large enterprises is a $1-trillion opportunity in the digital layer over the next two to three years.
+
+• Less than 22% of enterprise applications have migrated to cloud more than 16 years after cloud started, illustrating the slow pace of IT upgrade.
+
+### HPE's server lines in India
+10 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/foxconn-eyes-india-server-push-phonepe-turns-profitable/articleshow/136608526.cms
+
+• HPE will put in two additional server product lines in India to double its locally manufactured compute portfolio.
+
+• HPE will also evaluate local manufacturing of networking products, according to Phil Mottram, executive vice president & chief sales officer.
+
+• The company is seeing significant demand for both servers and network products in India due to increasing AI adoption.
+
+### PhysicsWallah appoints new CTO
+10 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/foxconn-eyes-india-server-push-phonepe-turns-profitable/articleshow/136608526.cms
+
+• PhysicsWallah appointed former Atlassian executive Puneet Kala as its chief technology officer.
+
+• The company looks to scale its online education business and deepen the use of AI across its learning platforms and internal operations.
+
+### Global pick: NSA says foreign actors are ‘actively targeting’ leading US AI companies
+FT | https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1
+
+[Could not read the article, possibly paywalled]
+
+### Global pick: Megaspeed denies links to man accused of diverting Nvidia chips to China
+BBC | https://www.bbc.com/news/articles/c6jd7pvllve8o
+
+• Megaspeed denied links to a man accused of diverting Nvidia chips to China, according to a BBC report.
+
+• Nvidia cut CEO Jensen Huang's salary to $1 and warned of potential fines after an alleged China spy scandal.
+
+• Huang's conduct has led to several investigations into Nvidia's operations.
+
+• Families of two teenagers blame ChatGPT for their sons' deaths and want more awareness of AI risks to young people.
+
+### Global pick: The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded
+Wired | https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/
+
+• Dragos researchers revealed Turntag, malware used in July attacks on over a hundred US water utilities in at least nine states, attributed by the US government to Iranian state-sponsored hackers.
+
+• Turntag targeted more than 300 Rockwell Automation programmable logic controllers (PLCs, digital controllers for industrial equipment), also found in oil and gas and manufacturing sites.
+
+• Built in Python on the open-source Pylogic library and likely partly AI-written, Turntag changed PLC configuration values to disable safeguards and push processes to their limits.
+
+• Dragos says the campaign shows how low the barrier has become for low-skill adversaries to attack critical infrastructure at scale, though most attacks had minimal consequences.
 
 ============================================================
 

@@ -445,14 +445,14 @@
   "sector": "Professional services",
   "description": "Global consulting and audit firm advising on GST and tax policy matters.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "coinbase": {
   "name": "Coinbase",
   "sector": "Crypto exchange",
   "description": "US cryptocurrency exchange acting as custodian for US government seized crypto assets.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-10"
  },
  "alamedaresearch": {
   "name": "Alameda Research",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "godigit": {
   "name": "Go Digit",
@@ -571,7 +571,7 @@
   "sector": "Fintech",
   "description": "Trading app that added $25 million of bitcoin to its corporate balance sheet, its first proprietary holding.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-10"
  },
  "metaplanet": {
   "name": "Metaplanet",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -641,7 +641,7 @@
   "sector": "Banking",
   "description": "Raised its Robinhood price target to $156 from $140.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-10"
  },
  "qualcomm": {
   "name": "Qualcomm",
@@ -1348,7 +1348,7 @@
   "sector": "Consumer electronics",
   "description": "iPhone and MacBook maker; discounts on MacBook Neo offered during Flipkart's sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "icicibank": {
   "name": "ICICI Bank",
@@ -1908,7 +1908,7 @@
   "sector": "Financial services",
   "description": "Investment bank appointed for Jio Platforms' IPO.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "bankofamerica": {
   "name": "Bank of America",
@@ -2797,7 +2797,7 @@
   "sector": "IT services",
   "description": "Consulting and technology firm; a founding partner in Anthropic's Critical Infrastructure Defense Program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "crowdstrike": {
   "name": "CrowdStrike",
@@ -2811,14 +2811,14 @@
   "sector": "Cybersecurity",
   "description": "Industrial cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-12"
+  "last_mentioned": "2026-12-10"
  },
  "hitachi": {
   "name": "Hitachi",
   "sector": "Industrial technology",
   "description": "Industrial conglomerate; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-10"
  },
  "nozominetworks": {
   "name": "Nozomi Networks",
@@ -2832,7 +2832,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-10"
  },
  "pwc": {
   "name": "PwC",
@@ -2846,7 +2846,7 @@
   "sector": "Industrial automation",
   "description": "Industrial automation firm; a founding partner in Anthropic's defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-12"
+  "last_mentioned": "2026-12-10"
  },
  "copernicusclimatechangeservice": {
   "name": "Copernicus Climate Change Service",
@@ -3266,14 +3266,14 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "gartner": {
   "name": "Gartner",
@@ -4883,7 +4883,7 @@
   "sector": "Enterprise software",
   "description": "Enterprise workflow software company whose EVA-Bench tests voice agents.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "artificialanalysis": {
   "name": "Artificial Analysis",
@@ -4974,7 +4974,7 @@
   "sector": "Technology",
   "description": "Technology company hosting Think 2026 and partnering on quantum computing in Andhra Pradesh.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "andhrapradesh": {
   "name": "Andhra Pradesh",
@@ -8887,7 +8887,7 @@
   "sector": "Credit ratings",
   "description": "Called Jio Platforms' IPO credit positive for Reliance.",
   "first_added": "2026-10-23",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "auspicecapital": {
   "name": "Auspice Capital",
@@ -9181,7 +9181,7 @@
   "sector": "Consulting",
   "description": "Boston Consulting Group, global management consulting firm.",
   "first_added": "2026-10-24",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "knightfrank": {
   "name": "Knight Frank",
@@ -14802,7 +14802,7 @@
   "sector": "Credit ratings",
   "description": "Ratings agency that affirmed Reliance Industries' 'A-' rating with a stable outlook.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "marketgauge": {
   "name": "MarketGauge",
@@ -15306,7 +15306,7 @@
   "sector": "Edtech",
   "description": "Education technology company whose shares jumped 9% as profit doubled.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-10"
  },
  "americapac": {
   "name": "America PAC",
@@ -16440,7 +16440,7 @@
   "sector": "Semiconductors",
   "description": "Chip buyer whose employee Alice Huang was reportedly involved in an intelligence effort around Nvidia's CEO.",
   "first_added": "2026-11-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "jiohotstar": {
   "name": "JioHotstar",
@@ -17406,7 +17406,7 @@
   "sector": "AI",
   "description": "Chinese AI company; hiring Silicon Valley engineers with about 16 San Francisco job openings.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-10"
  },
  "moonshotai": {
   "name": "Moonshot AI",
@@ -20857,7 +20857,7 @@
   "sector": "AI",
   "description": "AI coding platform among overseas firms expanding in India.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "wisprflow": {
   "name": "Wispr Flow",
@@ -25589,7 +25589,7 @@
   "sector": "Consulting",
   "description": "Global professional services firm in audit, tax, consulting and transactions.",
   "first_added": "2026-12-02",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "tataelxsi": {
   "name": "Tata Elxsi",
@@ -26926,7 +26926,7 @@
   "sector": "Internet",
   "description": "Indian internet classifieds firm operating Naukri job portal.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "newmodellaunches": {
   "name": "New model launches",
@@ -27143,7 +27143,7 @@
   "sector": "AI",
   "description": "Company that made its Valkyrie platform for running agentic AI evaluations at scale public.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-10"
  },
  "americu": {
   "name": "AmeriCU",
@@ -28690,14 +28690,14 @@
   "sector": "Financial services",
   "description": "Indian investment bank projecting Jio Platforms' free cash flow and debt.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "gamestop": {
   "name": "GameStop",
   "sector": "Retail",
   "description": "US video game retailer that sold its entire Bitcoin holdings in Q3.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-10"
  },
  "benjamincowen": {
   "name": "Benjamin Cowen",
@@ -29746,6 +29746,48 @@
   "name": "Resy",
   "sector": "Restaurant tech",
   "description": "Restaurant booking platform owned by American Express; piloting Resy Blends and trip recommendation features.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "cohere": {
+  "name": "Cohere",
+  "sector": "AI",
+  "description": "AI company releasing open-weight speech recognition models Transcribe 2.0 and a 450M Nano version.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "xagesecurity": {
+  "name": "Xage Security",
+  "sector": "Cybersecurity",
+  "description": "Protects critical infrastructure and AI agents with identity-based controls; raised $65 million led by GI Partners.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "foxconn": {
+  "name": "Foxconn",
+  "sector": "Electronics manufacturing",
+  "description": "Taiwanese contract manufacturer exploring server manufacturing in India amid AI infrastructure boom.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "hpe": {
+  "name": "HPE",
+  "sector": "IT hardware",
+  "description": "Hewlett Packard Enterprise adding two server product lines in India to double local compute output.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "tbitakbilgem": {
+  "name": "TÜBITAK BILGEM",
+  "sector": "Research",
+  "description": "Turkish research institute launching the open source BILGE AI model family on December 11.",
+  "first_added": "2026-12-10",
+  "last_mentioned": "2026-12-10"
+ },
+ "cybermagazine": {
+  "name": "Cyber Magazine",
+  "sector": "Media",
+  "description": "Not enough detail in today's digest.",
   "first_added": "2026-12-10",
   "last_mentioned": "2026-12-10"
  }
