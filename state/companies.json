@@ -4,7 +4,7 @@
   "sector": "Fintech",
   "description": "Online investment platform offering stock trading, mutual funds, bonds and wealth advisory services to retail investors in India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "fisdom": {
   "name": "Fisdom",
@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,14 +186,14 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "walmart": {
   "name": "Walmart",
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "myntra": {
   "name": "Myntra",
@@ -242,7 +242,7 @@
   "sector": "Oil refining",
   "description": "State-owned Bharat Petroleum refining and marketing fuels across India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "hpcl": {
   "name": "HPCL",
@@ -452,7 +452,7 @@
   "sector": "Crypto exchange",
   "description": "US cryptocurrency exchange acting as custodian for US government seized crypto assets.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "alamedaresearch": {
   "name": "Alameda Research",
@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "naukri": {
   "name": "Naukri",
@@ -599,7 +599,7 @@
   "sector": "Housing finance",
   "description": "LIC-promoted mortgage lender whose shares rose 4.12% after the RBI repo rate hike.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "paytm": {
   "name": "Paytm",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1012,7 +1012,7 @@
   "sector": "Aviation",
   "description": "India's largest airline; raised domestic fuel surcharges 37-50%.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "paytmpaymentsbank": {
   "name": "Paytm Payments Bank",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1159,7 +1159,7 @@
   "sector": "Conglomerate",
   "description": "Subhash Chandra's group; four linked firms offered to repay LIC Housing loans.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "vasantsagarproperties": {
   "name": "Vasant Sagar Properties",
@@ -1348,7 +1348,7 @@
   "sector": "Consumer electronics",
   "description": "iPhone and MacBook maker; discounts on MacBook Neo offered during Flipkart's sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "icicibank": {
   "name": "ICICI Bank",
@@ -1439,7 +1439,7 @@
   "sector": "Banking",
   "description": "Investment bank; maintains Buy on Info Edge with up to 27% upside.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "nuvama": {
   "name": "Nuvama",
@@ -2062,7 +2062,7 @@
   "sector": "E-commerce",
   "description": "Parent company of quick-commerce platform Blinkit.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "bernstein": {
   "name": "Bernstein",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "accenture": {
   "name": "Accenture",
@@ -2895,7 +2895,7 @@
   "sector": "Eyewear retail",
   "description": "Omnichannel eyewear brand; fell 4.5% as Alpha Wave sold a ₹1,895 crore block stake.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "avenuesupermarts": {
   "name": "Avenue Supermarts",
@@ -2923,7 +2923,7 @@
   "sector": "Financial services",
   "description": "Investment bank; raised Reliance's model portfolio weight to 7.50% and cut DMart's target to ₹4,000.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "clsa": {
   "name": "CLSA",
@@ -3259,14 +3259,14 @@
   "sector": "Industry body",
   "description": "Association of Mutual Funds in India; reported record SIP inflows of Rs 32,490 crore in September.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "godigitinsurance": {
   "name": "Godigit Insurance",
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -4771,7 +4771,7 @@
   "sector": "Pharmaceuticals",
   "description": "Indian drugmaker whose Moraiya plant received five US FDA observations.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "ticvictechnologies": {
   "name": "Ticvic Technologies",
@@ -4890,7 +4890,7 @@
   "sector": "AI research",
   "description": "Analytics firm ranking speech-to-speech AI models.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-11"
  },
  "harrispoll": {
   "name": "Harris Poll",
@@ -4925,7 +4925,7 @@
   "sector": "Government",
   "description": "Indian government policy think tank whose former member heads the sugarcane farmer panel.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-10-15"
+  "last_mentioned": "2026-12-11"
  },
  "bombayhighcourt": {
   "name": "Bombay High Court",
@@ -5016,7 +5016,7 @@
   "sector": "Oil and gas",
   "description": "Indian state oil and gas explorer, a peer to Vedanta Oil and Gas.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "oilindia": {
   "name": "Oil India",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -5205,7 +5205,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm in talks to invest in Skyroot Aerospace.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-11"
  },
  "benchmark": {
   "name": "Benchmark",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -8075,7 +8075,7 @@
   "sector": "AI",
   "description": "Personal AI agent startup that raised $1 billion in a Series C at a $10 billion valuation.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "7x24exchangeinternational": {
   "name": "7x24 Exchange International",
@@ -12863,7 +12863,7 @@
   "sector": "Industry body",
   "description": "Indian industry chamber; named Sanmar's Vijay Sankar President-Elect for its centenary year.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-11"
  },
  "electioncommission": {
   "name": "Election Commission",
@@ -14193,14 +14193,14 @@
   "sector": "Energy",
   "description": "Indian LNG importer; September quarter net profit rose 53.2% to Rs 1,235 crore.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "qatarenergy": {
   "name": "QatarEnergy",
   "sector": "Energy",
   "description": "Qatari state energy firm; declared force majeure on LNG cargoes until December-end.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "supremeinfrastructure": {
   "name": "Supreme Infrastructure",
@@ -14284,7 +14284,7 @@
   "sector": "AI",
   "description": "Startup realigning Chinese open-weight AI models to Western values by editing their weights.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "lazarusai": {
   "name": "Lazarus AI",
@@ -17406,7 +17406,7 @@
   "sector": "AI",
   "description": "Chinese AI company; hiring Silicon Valley engineers with about 16 San Francisco job openings.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "moonshotai": {
   "name": "Moonshot AI",
@@ -18302,7 +18302,7 @@
   "sector": "Airlines",
   "description": "Indian airline whose board will consider a fundraising proposal on November 18 amid weak market share.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-11"
  },
  "nammayatri": {
   "name": "Namma Yatri",
@@ -22306,7 +22306,7 @@
   "sector": "Quantum computing",
   "description": "Google's quantum computing research unit.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "dataform": {
   "name": "Dataform",
@@ -27115,7 +27115,7 @@
   "sector": "AI",
   "description": "German AI startup that launched the FLUX 3.1 Image generation and editing model.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-11"
  },
  "f5": {
   "name": "F5",
@@ -27668,7 +27668,7 @@
   "sector": "Financial services",
   "description": "Indian non-bank lender; launching an IPO next week to raise about Rs 1,184 crore.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "kakao": {
   "name": "Kakao",
@@ -29796,14 +29796,14 @@
   "sector": "Agritech",
   "description": "Indian agritech supply chain startup that raised $6.2M from Flipkart at a $700M valuation.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "medcordshealthcaresolutions": {
   "name": "Medcords Healthcare Solutions",
   "sector": "Healthtech",
   "description": "Indian healthcare startup that ceased to be an Info Edge joint venture after a stake sale.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "latentlabs": {
   "name": "Latent Labs",
@@ -29817,7 +29817,7 @@
   "sector": "AI",
   "description": "South Korean AI assistant company competing with Meta's Muse.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "aikidosecurity": {
   "name": "Aikido Security",
@@ -29852,7 +29852,7 @@
   "sector": "Retail tech",
   "description": "Company that launched Personalized Picks, an AI tool ranking retailer promotions by customer relevance.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "trustbanksingapore": {
   "name": "Trust Bank Singapore",
@@ -29866,28 +29866,28 @@
   "sector": "Biologics",
   "description": "Biologics company partnering with Zydus to license and sell a Tremfya biosimilar in the US and Canada.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "jswgroup": {
   "name": "JSW Group",
   "sector": "Conglomerate",
   "description": "Indian conglomerate raising its stake in JSW MG Motor India from 35% to 47.5% via fresh capital.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "mgmotorindia": {
   "name": "MG Motor India",
   "sector": "Automotive",
   "description": "Indian carmaker, a JSW and SAIC joint venture, expanding its Halol plant and localising models.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "saicmotor": {
   "name": "SAIC Motor",
   "sector": "Automotive",
   "description": "Chinese automaker whose stake in JSW MG Motor India will fall from 49% to 38.7%.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "meituan": {
   "name": "Meituan",
@@ -29978,14 +29978,14 @@
   "sector": "Research",
   "description": "Research firm that publishes the India Self-made 500 list of business valuations.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "repsol": {
   "name": "Repsol",
   "sector": "Oil and gas",
   "description": "Spanish energy company; close to signing a joint Venezuela oil deal with Reliance and ONGC.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "spellguard": {
   "name": "Spellguard",
@@ -30013,7 +30013,7 @@
   "sector": "Data protection",
   "description": "US data protection company; with Women in Cloud launched a programme to train 100,000 women in AI and cybersecurity.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-11"
  },
  "veeam": {
   "name": "Veeam",
@@ -30021,5 +30021,75 @@
   "description": "US data protection company; partnered with Women in Cloud to train women in AI and cybersecurity.",
   "first_added": "2026-12-10",
   "last_mentioned": "2026-12-10"
+ },
+ "speakeasy": {
+  "name": "Speakeasy",
+  "sector": "AI security",
+  "description": "Startup with about $27 million raised; launched an Agent Identity module giving AI agents their own identities.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "livingsecurity": {
+  "name": "Living Security",
+  "sector": "Cybersecurity",
+  "description": "Launched AI Agent Governance in its Human Risk Management platform to track employee AI tool use.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "vesslai": {
+  "name": "Vessl AI",
+  "sector": "AI infrastructure",
+  "description": "Released GC-Bench, a benchmark testing AI agents responding to failures in GPU clusters.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "curium": {
+  "name": "Curium",
+  "sector": "AI marketing",
+  "description": "San Francisco startup helping brands appear in AI assistant answers; raised $9 million in a seed round.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "nexusventurepartners": {
+  "name": "Nexus Venture Partners",
+  "sector": "Venture capital",
+  "description": "Venture firm; participated in Curium's $9 million seed round.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "vicusventures": {
+  "name": "Vicus Ventures",
+  "sector": "Venture capital",
+  "description": "Venture firm; participated in Curium's $9 million seed round.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "profound": {
+  "name": "Profound",
+  "sector": "AI marketing",
+  "description": "Competitor to Curium in generative engine optimization; raised a $180 million Series D at a $1.8 billion valuation.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "beaconpointe": {
+  "name": "Beacon Pointe",
+  "sector": "Wealth management",
+  "description": "Advisory firm; partnered with TIFIN @Work to launch an AI-powered workplace wealth platform.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "tifinwork": {
+  "name": "TIFIN @Work",
+  "sector": "Fintech",
+  "description": "Partnered with Beacon Pointe Advisors on an AI-native, multi-agent workplace wealth platform.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
+ },
+ "womenincloud": {
+  "name": "Women in Cloud",
+  "sector": "Tech training",
+  "description": "Partnered with Veeam Software on a three-year programme to train 100,000 women in AI and cybersecurity.",
+  "first_added": "2026-12-11",
+  "last_mentioned": "2026-12-11"
  }
 }
