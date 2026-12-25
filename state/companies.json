@@ -3273,7 +3273,7 @@
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "gartner": {
   "name": "Gartner",
@@ -30824,6 +30824,20 @@
   "name": "Tata Capital Growth Fund",
   "sector": "Private equity",
   "description": "Investment arm of Tata Capital; led a Rs 75 crore round in bags brand Zouk.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "zhipuai": {
+  "name": "Zhipu AI",
+  "sector": "AI",
+  "description": "Chinese AI developer that released open weights for its GLM-5.4 flagship model.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "odysseus": {
+  "name": "Odysseus",
+  "sector": "AI",
+  "description": "Not enough detail in today's digest",
   "first_added": "2026-12-25",
   "last_mentioned": "2026-12-25"
  }
