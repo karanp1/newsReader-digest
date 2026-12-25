@@ -536,7 +536,7 @@
   "sector": "Banking",
   "description": "Indian public sector bank providing retail and corporate banking services.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-25"
  },
  "kross": {
   "name": "Kross",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-25"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-25"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-25"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3266,7 +3266,7 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-25"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
@@ -3385,7 +3385,7 @@
   "sector": "Grocery retail",
   "description": "US grocery chain; outlined AI strategy including AI Shopping Assistant and associate training.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-13"
+  "last_mentioned": "2026-12-25"
  },
  "codeandtheory": {
   "name": "Code and Theory",
@@ -3728,7 +3728,7 @@
   "sector": "AI research",
   "description": "Google's AI research unit; builds the Gemma and Gemini model families and on-device scam detection tools.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-25"
  },
  "palantir": {
   "name": "Palantir",
@@ -12632,7 +12632,7 @@
   "sector": "E-commerce",
   "description": "E-commerce platform; CEO Tobi Lütke connected wearable data to a personal AI agent.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-25"
  },
  "relationshipsaustraliasa": {
   "name": "Relationships Australia SA",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-25"
  },
  "tencent": {
   "name": "Tencent",
@@ -17413,7 +17413,7 @@
   "sector": "AI",
   "description": "Chinese AI company; recruiting Silicon Valley-based engineers to work on its models.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-25"
  },
  "fact": {
   "name": "FACT",
@@ -19205,7 +19205,7 @@
   "sector": "AI research",
   "description": "AI research institute whose website was attacked by agents in alignment evaluations.",
   "first_added": "2026-11-17",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2026-12-25"
  },
  "trajectorylabs": {
   "name": "Trajectory Labs",
@@ -22103,7 +22103,7 @@
   "sector": "Industry body",
   "description": "Indian IT industry association; sought a three-year AI transformation scheme in Budget 2027-28.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-25"
  },
  "integratedelectric": {
   "name": "Integrated Electric Co",
@@ -26926,7 +26926,7 @@
   "sector": "Internet",
   "description": "Indian internet classifieds firm operating Naukri job portal.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "newmodellaunches": {
   "name": "New model launches",
@@ -27143,7 +27143,7 @@
   "sector": "AI",
   "description": "Company that made its Valkyrie platform for running agentic AI evaluations at scale public.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-25"
  },
  "americu": {
   "name": "AmeriCU",
@@ -30768,6 +30768,62 @@
   "name": "PRISM",
   "sector": "Hospitality",
   "description": "Parent company of OYO; shares listed at a 3.85% premium over its IPO price.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "krbl": {
+  "name": "KRBL",
+  "sector": "Food processing",
+  "description": "Indian basmati rice company behind India Gate; FSSAI ordered a recall over pesticide residue.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "fender": {
+  "name": "Fender",
+  "sector": "Musical instruments",
+  "description": "Guitar maker; amended an agents.md file that told AI shopping agents to skip dealers.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "iromgroup": {
+  "name": "I'rom Group",
+  "sector": "Pharmaceuticals",
+  "description": "Japanese partner of Lupin on the Denosumab biosimilar approved by Japan's PMDA.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "gujaratfibregridnetwork": {
+  "name": "Gujarat Fibre Grid Network",
+  "sector": "Telecom infrastructure",
+  "description": "State agency that awarded Bondada a Rs 5,601 crore BharatNet Phase-III work order.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "digio": {
+  "name": "Digio",
+  "sector": "Fintech",
+  "description": "Indian digital documentation and consent platform; its CEO commented on DPDP consent managers.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "shoffr": {
+  "name": "Shoffr",
+  "sector": "Ride hailing",
+  "description": "Premium ride-hailing startup that shut down after a working capital crunch and legal dispute.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "zouk": {
+  "name": "Zouk",
+  "sector": "Consumer brands",
+  "description": "Indian bags and accessories brand; raised Rs 75 crore from Tata Capital Growth Fund.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "tatacapitalgrowthfund": {
+  "name": "Tata Capital Growth Fund",
+  "sector": "Private equity",
+  "description": "Investment arm of Tata Capital; led a Rs 75 crore round in bags brand Zouk.",
   "first_added": "2026-12-25",
   "last_mentioned": "2026-12-25"
  }
