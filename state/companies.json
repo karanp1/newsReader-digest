@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-25"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "walmart": {
   "name": "Walmart",
@@ -368,7 +368,7 @@
   "sector": "Pharmaceuticals",
   "description": "Indian drugmaker launching a triple-combination inhaler for COPD treatment in India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-25"
  },
  "granulesindia": {
   "name": "Granules India",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-25"
  },
  "godigit": {
   "name": "Go Digit",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1026,7 +1026,7 @@
   "sector": "Pharmaceuticals",
   "description": "Drugmaker; its Andhra Pradesh plant received two U.S. FDA observations.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-25"
  },
  "paramount": {
   "name": "Paramount",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1621,7 +1621,7 @@
   "sector": "Venture capital",
   "description": "Indian venture fund that invested in quantum startup Quanfluence.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-25"
  },
  "rainmatter": {
   "name": "Rainmatter",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-25"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "accenture": {
   "name": "Accenture",
@@ -2832,7 +2832,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "pwc": {
   "name": "PwC",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -3504,7 +3504,7 @@
   "sector": "Logistics",
   "description": "Logistics and supply chain company; past ET Startup Award winner.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2026-12-25"
  },
  "ofbusiness": {
   "name": "OfBusiness",
@@ -3931,7 +3931,7 @@
   "sector": "Venture capital",
   "description": "Indian early-stage venture capital firm in the first cohort of the government's RDI scheme.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-25"
  },
  "specialeinvest": {
   "name": "Speciale Invest",
@@ -5093,7 +5093,7 @@
   "sector": "Retail",
   "description": "Indian supermarket chain operated by Avenue Supermarts.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "indianairforce": {
   "name": "Indian Air Force",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "yaraj": {
   "name": "Yara J",
@@ -13388,7 +13388,7 @@
   "sector": "Fintech",
   "description": "Digital lending platform partnering Hygge Energy to finance rooftop solar.",
   "first_added": "2026-11-01",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-25"
  },
  "hyggeenergy": {
   "name": "Hygge Energy",
@@ -14319,7 +14319,7 @@
   "sector": "Technology",
   "description": "Chinese internet and gaming group that develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-25"
  },
  "baluforge": {
   "name": "Balu Forge",
@@ -25442,7 +25442,7 @@
   "sector": "Fintech",
   "description": "Amazon's Indian payments arm; promotional bill reached Rs 1,768 crore.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-25"
  },
  "ambak": {
   "name": "Ambak",
@@ -25477,7 +25477,7 @@
   "sector": "Fintech",
   "description": "Google's payments app; newer UPI apps are spending to attract its users.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-25"
  },
  "relianceindustrialinfrastructure": {
   "name": "Reliance Industrial Infrastructure",
@@ -27675,7 +27675,7 @@
   "sector": "Internet",
   "description": "Korean messaging and internet company; testing Kanana Space AI agent inside KakaoTalk.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "industrialbankofkorea": {
   "name": "Industrial Bank of Korea",
@@ -28536,7 +28536,7 @@
   "sector": "AI",
   "description": "Company that released SalesBench, a benchmark testing AI models on end-to-end sales work.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-25"
  },
  "augeo": {
   "name": "Augeo",
@@ -28571,7 +28571,7 @@
   "sector": "Consumer appliances",
   "description": "Fan and appliance maker opening a Rs 1,330-crore IPO on December 11, 2026.",
   "first_added": "2026-12-09",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "vscienves": {
   "name": "V-Scienves",
@@ -30307,7 +30307,7 @@
   "sector": "Cybersecurity",
   "description": "Israeli startup whose AI agents run penetration tests; being acquired by Palo Alto Networks.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "thinkingmachineslab": {
   "name": "Thinking Machines Lab",
@@ -30391,7 +30391,7 @@
   "sector": "Consumer products",
   "description": "Raised Rs 600 crore led by Premji Invest; report does not describe what it does.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "asianafund": {
   "name": "Asiana Fund",
@@ -30405,14 +30405,14 @@
   "sector": "Defence aerospace",
   "description": "Noida-based drone manufacturer; became India's first defence technology unicorn.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "constl": {
   "name": "Constl",
   "sector": "Not enough detail in today's digest",
   "description": "Subsidiary of Space World Group; raised about $60 million led by 360 ONE Asset.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "spaceworldgroup": {
   "name": "Space World Group",
@@ -30426,7 +30426,7 @@
   "sector": "Supply chain",
   "description": "Supply chain services company; raised Rs 330 crore in a Series C led by L Catterton.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "lcatterton": {
   "name": "L Catterton",
@@ -30440,35 +30440,35 @@
   "sector": "Dairy",
   "description": "Direct-to-home platform for dairy and daily kitchen essentials; raised $25 million from Temasek.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "sugarfit": {
   "name": "Sugar.fit",
   "sector": "Healthcare",
   "description": "Healthcare startup; among the week's growth-stage deals.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "genworks": {
   "name": "GenWorks",
   "sector": "Healthcare",
   "description": "Healthcare startup; among the week's growth-stage deals.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "probus": {
   "name": "Probus",
   "sector": "Insurance",
   "description": "Insurance distribution platform; among the week's growth-stage deals.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "solara": {
   "name": "SOLARA",
   "sector": "Consumer appliances",
   "description": "Hyderabad-based home and kitchen appliances brand; raised Rs 250 crore from Faering Capital.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "faeringcapital": {
   "name": "Faering Capital",
@@ -30482,14 +30482,14 @@
   "sector": "Space",
   "description": "Bengaluru startup developing a low Earth orbit satellite navigation constellation; raised $11.5 million.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "nabhdrishtiaerospace": {
   "name": "Nabhdrishti Aerospace",
   "sector": "Defence aerospace",
   "description": "Bengaluru-based jet engine startup; raised Rs 77 crore led by 35North Ventures.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "35northventures": {
   "name": "35North Ventures",
@@ -30503,7 +30503,7 @@
   "sector": "Defence technology",
   "description": "Defence tech startup; raised $8.3 million from Elevation Capital.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "merakilabs": {
   "name": "Meraki Labs",
@@ -30517,7 +30517,7 @@
   "sector": "Semiconductors",
   "description": "Y Combinator-backed startup developing diamond-based semiconductor technologies; raised $8.2 million.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "initializedcapital": {
   "name": "Initialized Capital",
@@ -30531,28 +30531,28 @@
   "sector": "Robotics",
   "description": "Robotics startup; raised $6 million in a seed round led by Accel.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "unmannd": {
   "name": "Unmannd",
   "sector": "Deeptech",
   "description": "Deeptech startup; raised funds this week.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "cremecastle": {
   "name": "Creme Castle",
   "sector": "Foodtech",
   "description": "Foodtech startup; raised funds this week.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "dynolt": {
   "name": "Dynolt",
   "sector": "Not enough detail in today's digest",
   "description": "Raised funds this week; report does not describe what it does.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "alphaschool": {
   "name": "Alpha School",
@@ -30574,5 +30574,201 @@
   "description": "Thai cooperative league with over 11 million members; a potential buyer of solidarity AI tools.",
   "first_added": "2026-12-24",
   "last_mentioned": "2026-12-24"
+ },
+ "rabbit": {
+  "name": "Rabbit",
+  "sector": "AI hardware",
+  "description": "Maker of the R1 AI gadget; released OS3 software overhaul it calls a rebirth for the device.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "jdcom": {
+  "name": "JD.com",
+  "sector": "E-commerce",
+  "description": "Chinese e-commerce company; launched beta of JoyAI, a personal AI agent for shopping and bookings.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "pangramlabs": {
+  "name": "Pangram Labs",
+  "sector": "AI",
+  "description": "Maker of AI-generated text detector Pangram; released Pangram 4.2 to catch newest frontier models.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "panaceabiotec": {
+  "name": "Panacea Biotec",
+  "sector": "Pharma",
+  "description": "Indian vaccine maker; won a Rs 350 crore UNICEF order for its Easyfive-TT Pentavalent vaccine.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "bankofindia": {
+  "name": "Bank of India",
+  "sector": "Banking",
+  "description": "Indian public sector bank; detected a cyberattack on its digital banking platform.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "csbbank": {
+  "name": "CSB Bank",
+  "sector": "Banking",
+  "description": "Indian private sector bank; reported unauthorised transactions in some customer accounts.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "sbilife": {
+  "name": "SBI Life",
+  "sector": "Insurance",
+  "description": "Indian life insurer; blocked IP addresses after unusually high requests hit an internet-facing application.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "sundaramclayton": {
+  "name": "Sundaram-Clayton",
+  "sector": "Auto components",
+  "description": "Indian auto components maker; SEBI found prima facie governance violations and a director resigned.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "bondadaengineering": {
+  "name": "Bondada Engineering",
+  "sector": "Telecom infrastructure",
+  "description": "Indian engineering firm; won a Rs 5,601 crore BharatNet Phase-III order in Gujarat.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "coindcx": {
+  "name": "CoinDCX",
+  "sector": "Crypto",
+  "description": "Indian cryptocurrency exchange; appointed COO Mridul Gupta as its new CEO.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "ixigo": {
+  "name": "ixigo",
+  "sector": "Travel tech",
+  "description": "Gurugram-based travel technology company; agreed to acquire a controlling stake in Yatra Online.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "yatraonline": {
+  "name": "Yatra Online",
+  "sector": "Travel tech",
+  "description": "Listed online travel company; ixigo agreed to acquire up to 62.66% for up to Rs 1,081.49 crore.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "fsnecommerceventures": {
+  "name": "FSN E-Commerce Ventures",
+  "sector": "Beauty retail",
+  "description": "Parent company of beauty and fashion platform Nykaa; acquired a 55% stake in skincare brand 82°E.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "82e": {
+  "name": "82°E",
+  "sector": "Skincare",
+  "description": "Deepika Padukone's skincare brand; FSN E-Commerce Ventures acquired a 55% stake.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "kwalitywallsindia": {
+  "name": "Kwality Wall's (India)",
+  "sector": "Food",
+  "description": "Ice cream maker; agreed to acquire a 63.7% stake in SKKY Desserts.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "skkydesserts": {
+  "name": "SKKY Desserts",
+  "sector": "Food",
+  "description": "Parent company of wellness ice cream brand Go Zero; Kwality Wall's agreed to acquire a 63.7% stake.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "melento": {
+  "name": "Melento",
+  "sector": "Enterprise software",
+  "description": "Bengaluru-based enterprise workflow automation platform, formerly SignDesk; acquired OneCap.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "onecap": {
+  "name": "OneCap",
+  "sector": "AI",
+  "description": "AI startup focused on automating financial operations; acquired by Melento.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "truecaller": {
+  "name": "Truecaller",
+  "sector": "Software",
+  "description": "Caller ID and communication software company; agreed to acquire TaskGenie.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "taskgenie": {
+  "name": "TaskGenie",
+  "sector": "AI",
+  "description": "India-based AI startup that develops the AI-powered call assistant application hiRobin; being acquired by Truecaller.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "mettlecapital": {
+  "name": "Mettle Capital",
+  "sector": "Venture capital",
+  "description": "Venture capital firm launched by three former Peak XV Partners executives with a $335 million inaugural fund.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "growthcapventures": {
+  "name": "GrowthCap Ventures",
+  "sector": "Venture capital",
+  "description": "Mumbai-based early-stage venture capital firm; launched its second fund targeting Rs 1,000 crore.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "arthagroup": {
+  "name": "Artha Group",
+  "sector": "Venture capital",
+  "description": "Announced the final close of its second early-stage micro VC fund at Rs 619 crore.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "flash": {
+  "name": "Flash",
+  "sector": "E-commerce",
+  "description": "AI-powered personalised shopping startup founded by former Flipkart SVP Ranjith Boyanapalli; shut down.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "riversoft": {
+  "name": "RiverSoft",
+  "sector": "Consumer products",
+  "description": "Indian hard water solutions brand; targets 3x growth in quick-commerce sales after debuting on Swiggy Instamart and BigBasket.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "imeuswe": {
+  "name": "iMeUsWe",
+  "sector": "AstroTech",
+  "description": "AstroTech platform rooted in Vedic astrology; forayed into FaithTech with the MeriPuja platform.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "mozark": {
+  "name": "Mozark",
+  "sector": "Telecom software",
+  "description": "Global digital experience assurance company; launched IndoorMark app to test indoor mobile and Wi-Fi connectivity.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "prism": {
+  "name": "PRISM",
+  "sector": "Hospitality",
+  "description": "Parent company of OYO; shares listed at a 3.85% premium over its IPO price.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
  }
 }
