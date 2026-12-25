@@ -8075,7 +8075,7 @@
   "sector": "AI",
   "description": "Personal AI agent startup that raised $1 billion in a Series C at a $10 billion valuation.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-25"
  },
  "7x24exchangeinternational": {
   "name": "7x24 Exchange International",
@@ -14305,7 +14305,7 @@
   "sector": "AI",
   "description": "Chinese AI developer whose models are being adapted by Western startups.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-25"
  },
  "alibaba": {
   "name": "Alibaba",
@@ -30838,6 +30838,20 @@
   "name": "Odysseus",
   "sector": "AI",
   "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "glorang": {
+  "name": "Glorang",
+  "sector": "Edtech",
+  "description": "South Korean startup behind Podo, an AI assistant that handles school and childcare tasks for parents.",
+  "first_added": "2026-12-25",
+  "last_mentioned": "2026-12-25"
+ },
+ "fetchai": {
+  "name": "Fetch.ai",
+  "sector": "AI",
+  "description": "Blockchain platform using AI to create autonomous agents; launched ASI:One for personal AI interactions.",
   "first_added": "2026-12-25",
   "last_mentioned": "2026-12-25"
  }

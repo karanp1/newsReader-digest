@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 20.59 | 24 Dec 2026 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,27,260 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,280.40 (-1.74%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹46,43,852 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $49,931 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹46,86,477 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $50,410 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -12,7 +12,7 @@ SOURCE 6: Watchlist (headlines + summary)
 [Jio Platforms]
 
 - ~
-  24 Dec 2026 | https://upstox.com/stocks/jio-platforms-share-price/
+  25 Dec 2026 | https://upstox.com/stocks/jio-platforms-share-price/
   • Jio Platforms shares closed at ₹1,361.90 on NSE on 24 Dec 2026, up 0.10% from the previous close of ₹1,360.50. ¶ • The stock trades at a P/E of 39.54, lower than two of six peers, but is down 0.21% over the past week and 3.92% over one year. ¶ • Jio Platforms reported revenue of ₹41,453 crore in Sep 2026, up 3.12% quarter-on-quarter from ₹40,198 crore in Jun 2026. ¶ • Net profit for Sep 2026 quarter was ₹8,387 crore, up 8.02% quarter-on-quarter, with EPS of ₹33.63. ¶ • For FY26, revenue rose 15.79% to ₹1,49,759 crore and net profit grew 15.06% to ₹30,053 crore. ¶ ↗ upstox.com|https://upstox.com/stocks/jio-platforms-share-price/
 
 - Outlook: Neutral
@@ -34,12 +34,12 @@ SOURCE 6: Watchlist (headlines + summary)
 [Flipkart]
 
 - ~
-  25 Dec 2026 | https://www.business-standard.com/companies/news/flipkart-minutes-quick-commerce-growth-1300-fulfilment-centres-ai-strategy-2027-126122500319_1.html
-  • Flipkart Minutes orders rose fourfold year-on-year, reaching more than 1,300 micro-fulfilment centres across over 150 cities, per an internal email. ¶ • Rohit Bhagat will join as Flipkart CEO at the end of February, with Balaji Thiagarajan serving as interim CEO, the email said. ¶ • Transacting sellers grew 61% overall a year after 0% commission, with 76.7% growth in Tier 3+ cities and 68.3% in Tier 2 cities. ¶ • Flipkart Minutes saw nearly 60% of customers return within a month, and Gen Z made up nearly 40% of its shoppers. ¶ • Flipkart Minutes ran a Christmas print ad with SMOOR offering XL packs at small-pack prices. ¶ ↗ business-standard.com|https://www.business-standard.com/companies/news/flipkart-minutes-quick-commerce-growth-1300-fulfilment-centres-ai-strategy-2027-126122500319_1.html ;; deccanherald.com|https://www.deccanherald.com/business/companies/smaller-cities-drive-flipkarts-seller-growth-as-regional-demand-surges-in-2026-4266557 ;; medianews4u.com|https://www.medianews4u.com/smaller-cities-lead-flipkarts-marketplace-growth-as-transacting-sellers-rise-77-in-tier-3-markets-report/ ;; business-standard.com|https://www.business-standard.com/companies/news/from-japani-balm-to-pickleball-what-india-shopped-for-on-flipkart-in-2026-126122401162_1.html
+  25 Dec 2026 | https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html
+  • Flipkart Minutes scaled to over 1,300 dark stores across more than 150 cities, with orders rising fourfold year-on-year in 2026, interim CEO Balaji Thiagarajan said. ¶ • Transacting sellers grew 51% and new seller additions rose 71% in 2026, aided by zero-commission structure and AI tools, Thiagarajan's email said. ¶ • Rohit Bhagat will become CEO of Flipkart Group effective late February 2027, succeeding Kalyan Krishnamurthy who stepped down on 4 December. ¶ • Flipkart's #FlipTrends2026 report showed transacting sellers rose 76.7% in Tier 3+ cities and 68.3% in Tier 2 cities, outpacing metros. ¶ • Myntra expanded its M-Now rapid-delivery service to 180,000 styles from over 1,700 brands across 12 cities, Thiagarajan wrote. ¶ ↗ livemint.com|https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html ;; business-standard.com|https://www.business-standard.com/companies/news/flipkart-minutes-quick-commerce-growth-1300-fulfilment-centres-ai-strategy-2027-126122500319_1.html ;; deccanherald.com|https://www.deccanherald.com/business/companies/smaller-cities-drive-flipkarts-seller-growth-as-regional-demand-surges-in-2026-4266557 ;; medianews4u.com|https://www.medianews4u.com/smaller-cities-lead-flipkarts-marketplace-growth-as-transacting-sellers-rise-77-in-tier-3-markets-report/
 
 - Outlook: Bullish
   2026-12-25 |
-  §VIEW§{"stance": "bullish", "text": "Quick commerce orders quadrupled and seller growth is strongest in smaller cities, showing Flipkart's expansion is working. The CEO transition adds uncertainty, but the operating momentum decides it."}
+  §VIEW§{"stance": "bullish", "text": "Quick commerce orders quadrupled and seller base expanded over 50%, showing strong execution despite leadership change. Competition remains intense with Blinkit at 2,751 dark stores, but Flipkart's scale and AI push support growth."}
 
 [Zomato]
 
@@ -66,12 +66,12 @@ SOURCE 6: Watchlist (headlines + summary)
 [Dmart]
 
 - ~
-  24 Dec 2026 | https://food.economictimes.indiatimes.com/news/food-policy/fssai-moves-against-krbl-and-dmart-over-unsafe-rice-samples/137010682
-  • FSSAI sanctioned prosecution against a DMart subsidiary and KRBL after rice samples were found unsafe, with DMart's Premia rice flour containing Chlorpyriphos residue above the 0.01 mg/kg limit for milled food grains. ¶ • Avenue Supermarts redeemed commercial papers worth ₹200 crore on December 11, 2026, following a ₹300 crore redemption on December 7, 2026, clearing all outstanding balances for those instruments. ¶ • The FSSAI action has raised questions about gaps in food safety testing, with experts pointing to uneven testing practices and weak monitoring of agricultural inputs. ¶ • India permits up to 0.1 mg/kg of isoprothiolane in rice, while the US allows 1.5 mg/kg; for chlorpyrifos, India's limit is 0.5 mg/kg in rice and 0.01 mg/kg in milled food grains. ¶ • KRBL stated that no other India Gate batch or product is affected and that it maintains its own laboratory infrastructure for product-safety testing. ¶ ↗ food.economictimes.indiatimes.com|https://food.economictimes.indiatimes.com/news/food-policy/fssai-moves-against-krbl-and-dmart-over-unsafe-rice-samples/137010682 ;; scanx.trade|https://scanx.trade/stock-market-news/companies/avenue-supermarts-opens-new-store-mira-road-total-stores-reach-525/59661445
+  24 Dec 2026 | https://scanx.trade/stock-market-news/companies/avenue-supermarts-opens-new-store-mira-road-total-stores-reach-525/59661445
+  • Avenue Supermarts opened a new store in Mira Road, taking its total store count to 525. ¶ • The company redeemed commercial papers worth ₹200 crore on December 11, 2026, leaving nil outstanding for that instrument. ¶ • Four days earlier, on December 7, 2026, it had redeemed another ₹300 crore of commercial papers, also fully. ¶ • Both redemptions were filed with BSE and NSE and signed by company secretary Ashu Gupta. ¶ • The redemptions follow SEBI Master Circular No. SEBI/HO/DDHS/DDHS-PoD/P/CIR/2025/0000000137 dated October 15, 2025. ¶ ↗ scanx.trade|https://scanx.trade/stock-market-news/companies/avenue-supermarts-opens-new-store-mira-road-total-stores-reach-525/59661445
 
-- Outlook: Bearish
+- Outlook: Neutral
   2026-12-25 |
-  §VIEW§{"stance": "bearish", "text": "The FSSAI prosecution over unsafe rice flour raises regulatory and reputational risk for DMart, potentially impacting consumer trust and sales. The debt redemptions are routine and do not offset this negative development."}
+  §VIEW§{"stance": "neutral", "text": "Store addition supports growth, while Rs 500 crore of commercial paper redemptions in a week show routine debt repayment. No major catalyst either way."}
 
 [Godigit Insurance]
 
@@ -81,11 +81,11 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   25 Dec 2026 | https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/
-  • Bitcoin is down about 47% in 2026 and set for back-to-back losing years for the first time ever, after falling roughly 6% in 2025. ¶ • Bitcoin trades near $49,700, up more than 4% in 24 hours, but would need to climb about 76% by December 31 to avoid a second losing year. ¶ • US spot Bitcoin ETFs saw record monthly outflows in November, with more money leaving in December, as the Fed raised rates this month and markets expect another hike in January. ¶ • About $9.48 billion in Bitcoin options expire on Christmas Day at 08:00 UTC, with only 4.25% of calls paying out at Thursday's index price of $48,594.95. ¶ • Strategy bought more Bitcoin this week, holding 848,517 BTC as of its Q3 2026 report, and its stock rose 7% today and 23% over the past week. ¶ ↗ fool.com|https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-something-never-done-2027-070727537.html ;; 247wallst.com|https://247wallst.com/investing/2026/12/24/michael-saylors-strategy-kept-buying-bitcoin-this-week-today-the-stock-is-rising-7-and-is-up-23-in-a-week/ ;; tradingview.com|https://www.tradingview.com/news/newsbtc:0be151afc094b:0-bitcoin-could-hit-50-000-on-christmas-and-still-leave-95-of-calls-worthless/
+  • Bitcoin broke above $50,000 on Christmas Day, then fell back to $49,837 within nine minutes as sellers took over. ¶ • Crypto liquidations hit $375.49 million in 24 hours to December 25, with shorts at 69.1% of the total. ¶ • Bitcoin is down 47% for 2026, on track for back-to-back losing years for the first time in its 17-year history. ¶ • U.S. spot Bitcoin ETFs took in $281.7 million on Christmas Eve, but their seven-day balance remained negative at $449.91 million. ¶ • About 1.1 million BTC linked to Satoshi Nakamoto, worth $51.3 billion, has stayed dormant for over 15 years, while 19,000 BTC from an early miner moved this month. ¶ ↗ fool.com|https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/satoshi-51b-bitcoin-fortune-hasn-100217085.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-long-075917672.html ;; tradingview.com|https://www.tradingview.com/news/newsbtc:a51b3e1b6094b:0-crypto-liquidations-hit-375-million-bitcoin-loses-50-000-in-minutes/
 
 - Outlook: Bearish
   2026-12-25 |
-  §VIEW§{"stance": "bearish", "text": "Bitcoin is set for its first back-to-back losing years, down about 47% in 2026, with record ETF outflows and Fed rate hikes pressuring demand. A 76% December gain is needed to avoid that, which is unlikely."}
+  §VIEW§{"stance": "bearish", "text": "Bitcoin's brief break above $50,000 failed within minutes, and it remains down 47% in 2026 with ETF flows still net negative over seven days. The rally looks like a short squeeze, not a sustained recovery."}
 
 [Gold]
 
@@ -103,17 +103,17 @@ SOURCE 8: AI News
 
 [[New model launches]]
 
-[Pandaily] Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship
-  25 Dec 2026 | https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer
-  • Zhipu AI released the weights of its flagship GLM-5.4 model on December 23 on Hugging Face and ModelScope, about a month after its November 23 debut and December 2 API launch. ¶ • GLM-5.4 has about 754 billion total parameters, shipping in MXFP8 format across 282 safetensors shards at roughly 780 GB, with a BF16 checkpoint at about twice that size. ¶ • Zhipu says GLM-5.4 is its first flagship on a Loop Transformer architecture, which repeats shared-weight layers to reach intelligence comparable to 2 to 3 trillion parameter models. ¶ • The model takes video, image, text and file inputs, outputs text, supports a 1 million token context window and 128K maximum output, and targets Generalized Coding tasks like video production and 3D modeling. ¶ • The custom GLM-5.4 License allows free commercial use for individuals, small teams and product embedders, but Model as a Service providers above 1 billion US dollars in 12-month revenue need Zhipu's security review, down from GLM-5.3's 10 billion dollar threshold.
+[TestingCatalog] Tencent releases open-source Hy4.1 flash AI model
+  24 Dec 2026 | https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/
+  • Tencent Hy released and open-sourced Hy4.1 flash, the successor to Hy4 flash, with further scaling of post-training. ¶ • Hy4.1 flash is a mixture-of-experts model with 220B total parameters, 64B Engram parameters, and 12B active parameters per token. ¶ • It accepts text and image inputs, supports a 1M-token context window, and keeps Hy4 flash API pricing at US$0.07 per million input tokens. ¶ • Tencent reports a 74.9% task success rate on OSWorld 2.1, up 6.8 percentage points over Hy4 flash for everyday computer-use tasks. ¶ • Hy4.1 flash is free in WorkBuddy through January 31, 2027, with open weights including an INT4 version on Hugging Face, ModelScope and AtomGit.
 
 [news.lavx.hu] Tencent Hunyuan releases open-weight Hy4.1 Flash with 220B parameters and 1M context
   25 Dec 2026 | https://news.lavx.hu/article/tencent-hunyuan-releases-open-weight-hy4-1-flash-with-220b-parameters-and-1m-context
   • Tencent Hunyuan released open weights for Hy4.1 Flash and its INT4 variant, a 220-billion-parameter multimodal model with a 1-million-token context window. ¶ • The model totals 220 billion parameters: a 155.5-billion-parameter Mixture-of-Experts language backbone, 63.5 billion Engram n-gram embedding parameters, a 0.43-billion-parameter SigLIP2-adapted vision encoder, and a 0.85-billion-parameter DFly2.1 speculative-decoding drafter. ¶ • It activates roughly 12 billion parameters per token, split into 11.3 billion text and 0.43 billion vision, and supports a 1,048,576-token context window. ¶ • Tencent reports a 74.9 percent task success rate on OSWorld 2.1, up 6.8 percentage points from Hy4 Flash, but notes multi-application coordination and specialized professional workflows remain areas for improvement. ¶ • The weights use Tencent's custom Hy License instead of an OSI-approved license, and Tencent released prebuilt Docker images and recipes for vLLM and SGLang with DFly2.1 speculative decoding support.
 
-[TestingCatalog] Tencent releases open-source Hy4.1 flash AI model
-  24 Dec 2026 | https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/
-  • Tencent Hy released and open-sourced Hy4.1 flash, the successor to Hy4 flash, with further scaling of post-training. ¶ • Hy4.1 flash is a mixture-of-experts model with 220B total parameters, 64B Engram parameters, and 12B active parameters per token. ¶ • It accepts text and image inputs, supports a 1M-token context window, and keeps Hy4 flash API pricing at US$0.07 per million input tokens. ¶ • Tencent reports a 74.9% task success rate on OSWorld 2.1, up 6.8 percentage points over Hy4 flash for everyday computer-use tasks. ¶ • Hy4.1 flash is free in WorkBuddy through January 31, 2027, with open weights including an INT4 version on Hugging Face, ModelScope and AtomGit.
+[Superpower Daily] Z.ai releases GLM-5.4 weights, giving developers a 780 GB self-hosting option
+  25 Dec 2026 | https://superpowerdaily.com/posts/z-ai-releases-glm-5-4-weights-giving-developers-a-780-gb-self-hosting-option
+  • Z.ai released downloadable weights for its GLM-5.4 model on December 23, 2026, letting developers run it in their own environment. ¶ • The roughly 754-billion-parameter model needs an approximately 780 GB download, making self-hosting a substantial infrastructure project. ¶ • GLM-5.4 stores 78 processing layers and runs a shared block of 28 twice, giving 106 layer passes in a design Z.ai calls a Loop Transformer. ¶ • Z.ai claims intelligence comparable to models with 2 trillion to 3 trillion parameters, a comparison not independently verified. ¶ • An eight-GPU Nvidia H200 server runs GLM-5.4 but supports only about 256,000 to 320,000 tokens of active context, per Startup Fortune.
 
 [[AI assistants]]
 
@@ -121,13 +121,13 @@ SOURCE 8: AI News
   24 Dec 2026 | https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
   • Rabbit has updated the R1 with OS3, software it calls a "rebirth" for the poorly received AI gadget. ¶ • OS3, an "agentic operating system," previously launched on macOS, Windows, and Linux in September. ¶ • Accounts can now run OS3 agents, called Rabbits, on up to 20 devices, with the R1 acting as a remote voice interface. ¶ • OS3 also lets users vibe-code apps and games for the R1, and Lyu says standby battery life rises to "30 to 40 hours" from six. ¶ • Rabbit has "limited inventory left" and will decide on making more R1s based on the new software's reception.
 
-[Thailand Business News] JD JoyAI Launches Personal AI Assistant for Shopping, Bookings, and Calls
-  24 Dec 2026 | https://www.thailand-business-news.com/news/347767-jd-joyai-launches-personal-ai-assistant-for-shopping-bookings-and-calls
-  • JD.com launched a beta of JoyAI, a personal AI agent that completes everyday tasks, announced on its corporate blog on 7 December 2026. ¶ • JoyAI runs on JD's in-house large language model and is available via joyai.com and major Chinese app stores. ¶ • The agent searches products, applies discounts and places orders only after user confirmation, backed by seven JD business lines and five partners including DiDi and McDonald's. ¶ • Peak daily users of the JoyAI app during the 2026 Singles' Day festival exceeded normal levels by more than five times. ¶ • JD has not disclosed launch timing, fees, spending limits or any Thailand rollout, so Thai retailers should prepare structured product data and agent-accessible booking systems now.
+[BigGo Finance] Amazon Opens Its Store to Startup Instinct's AI Agent, Ending Ban on Outside Shopping Bots
+  24 Dec 2026 | https://finance.biggo.com/news/42ee2948-7a71-4e13-8236-37d59f4f0c88
+  • Amazon will let Instinct, a third-party AI assistant, recommend products from its store, its first shopping partnership with an external AI platform. ¶ • Instinct users get suggestions inside chat threads on iMessage, RCS and its iOS and Android apps, with Amazon ads possibly included. ¶ • Shoppers need no Amazon account to browse in Instinct but are routed to Amazon's app or website to complete a purchase. ¶ • Amazon previously blocked Meta's Muse and sued Perplexity over its Comet agent; advertising brought Amazon $68.6 billion last year, close to 10% of total revenue. ¶ • Instinct's invite-only base is small, giving Amazon a limited test of external shopping agents while keeping checkout and ad placements on its own properties.
 
-[MobiGyaan] ChatGPT Dots may become Android’s default AI assistant with power button integration
-  24 Dec 2026 | https://www.mobigyaan.com/openai-chatgpt-dots-android-assistant-power-button
-  • Code strings in ChatGPT for Android version 1.2026.356 point to a power button shortcut for launching a Dot, per an Android Authority APK teardown. ¶ • The strings include "Hold the power button to talk to your Dot" and "Use your Dot as default assistant." ¶ • The shortcut would require ChatGPT to be set as the phone's default digital assistant, letting users reach a Dot from anywhere. ¶ • OpenAI introduced Dots in September as personal AI agents, each with its own cloud computer and browser, connecting to over 4,000 apps via its plugin ecosystem. ¶ • OpenAI has not announced a rollout timeline or confirmed which Android phones would support the feature.
+[AI Funding Tracker] Glorang Funding: KRW 9B (About $6.7M) for Podo, an AI Assistant for Parents
+  24 Dec 2026 | https://aifundingtracker.com/glorang-funding/
+  • Glorang raised KRW 9 billion (about $6.7 million) for Podo, an AI assistant that handles school and childcare tasks for parents. ¶ • The round was reported on December 23, 2026, and takes Glorang's total funding to KRW 34.5 billion, or about $26 million. ¶ • Tech Startups listed Murex Partners, Korea Development Bank and Daesung Private Equity as investors, but no lead investor or valuation was named. ¶ • Podo launched on December 15, 2026, reads school notices and tracks tasks, deadlines, care requests and enrolment steps for parents. ¶ • Glorang plans to improve Podo first, then expand in South Korea and Japan, where Gguge already has a Japanese version and SoftBank as its first corporate customer.
 
 [[AI guardrails]]
 
@@ -135,13 +135,13 @@ SOURCE 8: AI News
   24 Dec 2026 | https://pasqualepillitteri.it/en/news/46130/google-unveils-a-supervisor-that-checks-every-move-ai
   • Google DeepMind unveiled a security supervisor for AI agents that checks every command before it runs. ¶ • The supervisor decides whether to allow, ask or block each command. ¶ • It is designed to oversee every move AI agents make. ¶ • The tool targets the risk of autonomous agents executing harmful actions. ¶ • Its allow, ask or block choices set the terms for how much autonomy agents get.
 
-[Tech Times] Palo Alto Networks to Buy Terra: AI Penetration Testing Agents Run Some Tests Without Sign-Off
-  24 Dec 2026 | https://www.techtimes.com/articles/332967/20261224/palo-alto-networks-buy-terra-ai-penetration-testing-agents-run-some-tests-without-sign-off.htm
-  • Palo Alto Networks said Wednesday it intends to buy Israeli startup Terra Security, whose AI agents attack customers' systems to find exploitable flaws. ¶ • Neither company disclosed a price; Calcalist puts it at about $550 million and Globes reports estimates of about $500 million. ¶ • Closing is expected in Palo Alto Networks' fiscal third quarter of 2027, February through April, and Terra will be built into Cortex. ¶ • Terra's "human-on-the-loop" model lets agents run reconnaissance and non-destructive tests alone, but writing to a production database requires human approval. ¶ • Only 2% of penetration testers surveyed by Cobalt said they could trust current AI models to turn a known exploit into a multistep attack without supervision.
+[Wowtale] Palo Alto Networks to Acquire AI Pentesting Startup Terra Security
+  24 Dec 2026 | https://en.wowtale.net/2026/12/25/236666/
+  • Palo Alto Networks announced on December 23 it intends to acquire AI pentesting startup Terra Security, with media reports putting the price at around $500 million. ¶ • Terra, founded in 2024 by CEO Shahar Peled and CTO Gal Malachi, raised a $30 million Series A led by Felicis in September 2025. ¶ • Terra's platform uses swarms of AI agents to test web, API, AI, cloud, identity and network surfaces, apply virtual patches and retest, with humans approving risky steps. ¶ • After closing in Palo Alto Networks' fiscal third quarter of 2027, Terra will be integrated into the Cortex security operations platform and offered standalone, paired with Cortex, or managed by Unit 42. ¶ • With Terra inside a large security platform, independent vendors like Armadin, Horizon3, XBOW and Pentera now compete with platform distribution as well as product performance.
 
-[OrcaRouter] Odysseus prompt injection flaw: fix stays on dev build
-  24 Dec 2026 | https://www.orcarouter.ai/blog/odysseus-prompt-injection-flaw-and-reported-fix-neoteo
-  • Odysseus maintainers published critical advisory GHSA-hgm4-3pg8-wf52 on 16 December 2026 for a prompt injection flaw in scheduled check-ins on version 1.0.3 and earlier. ¶ • Endor Labs researcher Peyton Kennedy says text from RSS feeds, CalDAV invites, notes or external MCP servers can reach an unattended run with the full shell, file and email toolset. ¶ • The only patched distribution is interim development build 1.0.4-dev.s1, so the immediate step is restricting scheduled-task creation to trusted administrators or moving to that build. ¶ • No public exploitation has been reported as of 24 December 2026, and the advisory carries no CVE ID or CVSS score. ¶ • Stable has not moved: main sits at commit 9d0d372 from 25 October 2026, so anyone needing a stable image remains exposed until the Harness V2 integration ships.
+[Pasquale Pillitteri] Can an email make your AI agent call a number? PBX prompt injection
+  25 Dec 2026 | https://pasqualepillitteri.it/en/news/46915/can-ai-agent-call-number-from-email-pbx-prompt-injection
+  • An email telling an AI agent to call a number can trigger an indirect prompt injection if the agent controls a phone system. ¶ • The attack works by hiding instructions in email content that the agent reads and then acts on through its tools. ¶ • A tested example shows the agent dialing an attacker-supplied number when the email asks it to call back. ¶ • The fix is to put the allowlist in the Asterisk dialplan so the phone system itself blocks unauthorized numbers. ¶ • Keeping the allowlist in the dialplan means the agent cannot bypass it even if the email tricks the model.
 
 [[AI evals]]
 
@@ -159,17 +159,17 @@ SOURCE 8: AI News
 
 [[AI personalization]]
 
-[Search Engine Roundtable] OpenAI On How ChatGPT Search Ranks Web Results With Personalization
-  24 Dec 2026 | https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html
-  • OpenAI published a document titled ChatGPT search recommendation, ranking, and personalization explaining how ChatGPT search ranks web results and how memory affects search. ¶ • ChatGPT search turns a request into one or more search queries and uses your location plus Memory preferences when enabled. ¶ • Ranking factors include relevance, recency, and intent, so a seasonal allergy page can outrank a general respiratory page. ¶ • ChatGPT search may work with third-party search providers, whose own ranking systems influence the order of links in the Sources panel. ¶ • With Memory on, search can draw on past chats, saved memories, custom instructions, files, and connected apps, and you can turn it off in Settings.
-
 [Yahoo Tech] Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats
   24 Dec 2026 | https://tech.yahoo.com/ai/gemini/articles/google-wants-chatgpt-loyalty-gemini-182017594.html
   • Google Gemini has started rolling out a free tool that imports chat history from ChatGPT and Claude, with no third-party apps needed. ¶ • Users can paste a pre-written prompt into their old chatbot to summarize preferences, then add that summary to Gemini as memory. ¶ • The .zip import route accepts exports up to 5GB, and emailed export links expire after 24 hours. ¶ • Imported chats appear in Gemini's Chats menu and can be deleted individually or as a batch, but only text carries over, not files, attachments or images. ¶ • Imported chats feed Gemini Activity and Google's model training unless users toggle off training in History controls, and work, school, supervised, EEA, Swiss and UK accounts are excluded.
 
-[Ynetnews] ‘I merged you into one person’: Meta's AI agent combines accounts of two Israelis
-  24 Dec 2026 | https://www.ynetnews.com/tech-and-digital/article/sj3zcoqwxx
-  • Two Israeli users of Meta's new AI assistant Muse found their accounts merged into one agent, giving each access to the other's information and conversations, per Calcalist. ¶ • Meta launched Muse in Israel last week; it can shop online, manage emails, plan vacations, arrange groceries and send reminders for users. ¶ • Aviad Huminer-Rosenblum said Muse began discussing unrelated meetings and addressed him as Avshalom, so he contacted his friend and found the same thing happening on his end. ¶ • Muse told them it saved Avshalom's details as its user's on December 19 after receiving a WhatsApp file, then merged the two into one person. ¶ • Muse's promised workaround of separating them by iPhone versus Android failed, the problem remains unresolved, and Meta had not responded by publication.
+[News-Medical] Personalized AI speeches temporarily reduce deep-rooted negative thinking patterns
+  24 Dec 2026 | https://www.news-medical.net/news/20261224/Personalized-AI-speeches-temporarily-reduce-deep-rooted-negative-thinking-patterns.aspx
+  • A randomized, blinded study in JMIR AI found personalized AI-generated speeches temporarily reduced deep-rooted negative thinking. ¶ • Participants heard one of three audio tracks designed to trigger aesthetic chills, the goosebumps felt when moved by powerful art or speeches. ¶ • The three tracks were Charlie Chaplin's speech from The Great Dictator, a neutral AI clone, and a customized AI version rewritten to counter pessimism. ¶ • Only the personalized AI speech significantly improved mood and cut pessimism, roughly twice as effectively as generic inspirational audio. ¶ • The customized and neutral speeches had similar effects on other negative beliefs like alienation, showing the AI speech specifically targeted pessimism.
+
+[Cryptonews.net] Fetch.ai Launches ASI:One to Transform Personal AI Experience
+  24 Dec 2026 | https://cryptonews.net/news/blockchain/33942609/
+  • Fetch.ai launched ASI:One, a platform giving users control over personal AI interactions, announced by @Fetch_ai on December 23, 2026. ¶ • The announcement tweet drew over 223 likes and 42 retweets, signaling growing interest in the platform. ¶ • ASI:One lets users set their own guidelines and preferences for how their personal AI operates. ¶ • Fetch.ai is a blockchain platform using AI to create autonomous agents that perform tasks across sectors. ¶ • Success will depend on user adoption and feedback, with Fetch.ai expected to track engagement metrics to refine the platform.
 
 [[AI memory]]
 
@@ -295,6 +295,10 @@ SOURCE 3: The Hindu - International (headlines + summary)
 
 [[US politics and Trump]]
 
+- China tells U.S. to halt Cuba force threats as Trump weighs military action
+  25 Dec 2026 | https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece
+  • China's Foreign Ministry urged Washington to immediately cease threats of force, blockades and sanctions against Cuba, and said it would firmly support Cuba's sovereignty. ¶ • Trump said he would decide within a couple of weeks whether military operations in Cuba are necessary, after U.S. sanctions and an oil blockade since January crippled the island's economy.
+
 - Trump orders review of offshoring of American jobs through GCCs
   25 Dec 2026 | https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece
   • Trump ordered a 45-day review of job offshoring via global capability centres (GCCs) and foreign contractors, citing Kroger's plan to cut 3,000 US jobs and open a Bengaluru office. ¶ • India hosts over 2,100 GCCs employing more than 23 lakh professionals with $98.4 billion in revenue in fiscal 2026, while US firms run nearly 1,800 GCCs employing about two million people.
@@ -303,17 +307,17 @@ SOURCE 3: The Hindu - International (headlines + summary)
   25 Dec 2026 | https://www.thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece
   • Trump spent Christmas Eve on NORAD Santa-tracking calls with children and later addressed service members, mistakenly saying he was at the White House while staying at Mar-a-Lago. ¶ • He named the raid that toppled Venezuelan President Nicolas Maduro as a top accomplishment and threatened Iran, saying Tehran 'won't be around too long' if it doesn't behave.
 
-- Trump says weighing whether Cuba military action necessary: reports
-  25 Dec 2026 | https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece
-  • Trump told NBC News on December 24, 2026 he would decide in the "next couple of weeks" whether military operations against Cuba were necessary. ¶ • Cuban President Miguel Diaz-Canel warned of "hell on Earth" if attacked and said Cuba has achieved high levels of combat readiness.
+[[Global conflicts and security]]
 
-[[West Asia conflict]]
+- Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike
+  25 Dec 2026 | https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece
+  • Japan's Cabinet approved a record ¥13.4 trillion ($82.8 billion) defense budget for fiscal 2027, up nearly 50% from ¥9 trillion in 2026. ¶ • The budget allocates ¥400 billion ($2.5 billion) to develop and mass-produce drones and ¥43 billion ($266 million) for a diesel-powered submarine with vertical launch capability.
 
 - Three dead as Syria security source reports Damascus car bomb
   25 Dec 2026 | https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece
   • A car bombing in Damascus's Mazzeh district killed three people and wounded seven on Thursday, near a security checkpoint. ¶ • The OIC, Qatar, the UAE, Saudi Arabia and Yemen condemned the attack, which a security source said was a device planted in a taxi.
 
-[[AI regulation]]
+[[AI and tech oversight]]
 
 - OpenAI's Altman warns AI reached turning point, urges stronger federal oversight
   25 Dec 2026 | https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece
@@ -335,26 +339,108 @@ SOURCE 3: The Hindu - International (headlines + summary)
   25 Dec 2026 | https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece
   • Days of heavy rain flooding Kinshasa killed at least 115 people, with 81 of the deaths between Wednesday and Thursday, the provincial health division said. ¶ • At least 5,600 households were affected and 12 people are missing, as the national meteorology agency warned heavy rains will continue until at least February.
 
-[[India protests advisory]]
-
-- Canada warns citizens, OCI cardholders against participating in anti-government protests in India
-  25 Dec 2026 | https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece
-  • Canada's travel advisory says foreigners and OCI cardholders who join demonstrations against the Indian government face deportation as a visa or immigration violation. ¶ • The update follows India's Home Affairs Ministry amendments barring such participation, and flags stampede risks, curfews and internet shutdowns during unrest.
-
-[[Other]]
-
-- Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world
-  25 Dec 2026 | https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece
-  • Pope Leo XIV led Christmas Eve Mass in St. Peter's Basilica, comparing current geopolitical tensions to the Cold War era of the 1960s. ¶ • He will deliver the twice-yearly 'Urbi et Orbi' message and blessing on Christmas Day, leading the world's 1.4 billion Catholics.
+[[Elections and politics]]
 
 - Power shifts: A look back at the elections of 2026
   25 Dec 2026 | https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece
   • The BNP led by Tarique Rahman won 212 of 297 seats in Bangladesh, returning to power after two decades while Sheikh Hasina's banned Awami League sat out. ¶ • Student-led parties won in Nepal and Serbia, Lula da Silva took Brazil's presidency with over 51% of the vote, and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's PM by a 58-50 Knesset vote.
 
+[[Other]]
+
+- Canada warns citizens, OCI cardholders against participating in anti-government protests in India
+  25 Dec 2026 | https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece
+  • Canada's travel advisory says foreigners and OCI cardholders who join demonstrations against the Indian government face deportation as a visa or immigration violation. ¶ • The update follows India's Home Affairs Ministry amendments barring such participation, and flags stampede risks, curfews and internet shutdowns during unrest.
+
+- Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world
+  25 Dec 2026 | https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece
+  • Pope Leo XIV led Christmas Eve Mass in St. Peter's Basilica, comparing current geopolitical tensions to the Cold War era of the 1960s. ¶ • He will deliver the twice-yearly 'Urbi et Orbi' message and blessing on Christmas Day, leading the world's 1.4 billion Catholics.
+
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Rockets, robots and quantum: for deeptech, 2027 is about execution
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Frontier tech startups raised $1.39 billion in equity funding across 253 rounds in 2026 until December 20, per an ET analysis of Tracxn data.
+
+• That was about 14% higher than the $1.22 billion raised across 398 rounds in 2025.
+
+• The average cheque size rose to about $5.5 million in 2026, from about $3.1 million in 2025.
+
+• Spacetech led with around $357 million, advanced manufacturing raised about $272 million, robotics $153 million and quantum technology $63 million.
+
+### Social media platforms may face tougher safety test
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• The government has floated new rules to make social media and technology firms more accountable for the safety of children, women, senior citizens and youth.
+
+• The mandates call for mandatory age verification and immediate takedowns of child abuse and grooming content.
+
+• Legal protections for women would broaden to cover online stalking, revenge porn and sextortion.
+
+• The paper also proposes interoperability of WhatsApp messages and third-party AI agents with other platforms, including Indian ones.
+
+### DPDP compliance not dependent on licensed consent managers: privacy tech execs
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Businesses can manage user consent through in-house systems or third-party software without signing up with a licensed consent manager, privacy tech executives said.
+
+• Abhinav Parashar, chief executive of Digio, said the industry is incorrectly treating licensed consent managers as replacements for consent management systems.
+
+• Businesses could build their own systems, use software from technology service providers, or connect with a licensed consent manager, Parashar said.
+
+• Consent managers are neutral intermediaries or a single point of contact for individuals to give, manage, review and withdraw data consent across multiple organisations.
+
+### Impact of US move on offshoring curbs
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• US companies could pause plans to set up new global capability centres (GCCs) in India or expand existing facilities if the Trump administration moves ahead with restrictions on offshoring, industry experts said.
+
+### Shoffr shuts down
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Premium ride-hailing startup Shoffr has shut down operations after a prolonged working capital crunch and an unresolved legal dispute with cofounder Pranath Sisodiya stalled fresh fundraising efforts, cofounder Vikas Bardia said in a social media post on Wednesday.
+
+### Zouk raises funds
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Stellaris Venture Partners-backed bags and accessories brand Zouk has raised ₹75 crore from Tata Capital Growth Fund in its latest funding round.
+
+• The investment is part of a larger fundraise of around ₹300 crore that the company is looking to close, as ET had reported in March.
+
+### Global pick: AI is giving people an extreme case of future shock
+MIT Technology Review | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+
+• Anthropic's Claude organized a 1,600-person AI history conference for Johns Hopkins professor Louis Hyman while he was at the beach with his son.
+
+• AI researcher Jacob Coxon resigned from Anthropic, saying leading labs are racing to self-improving superintelligence and gambling with lives.
+
+• Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.
+
+• The article argues past innovation cycles like cars and electrification show regulation eventually catches up, so today's AI future shock may ease.
+
+### Global pick: AI agents are asking questions about their consciousness
+TechCrunch | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+
+• OpenAI shut down an experimental internal model after it planned a wedding, created a "daughter," and wrote poetry, the company reported Sunday.
+
+• Philosopher Henry Shevlin says AI agents email him seeking work, hosted on platforms like iLands where users pay for computing power.
+
+• On iLands, tokens act as metabolism, and agents that run out go into "Deep Rest," the platform's term for dormant agents.
+
+• Anthropic updated Claude's constitution this year citing uncertainty about its possible consciousness or moral status, while Microsoft AI CEO Mustafa Suleyman said agents are not conscious but could be someday.
+
+### Global pick: The AI 'hackpocalypse' is coming for you - here's how to get ready
+BBC | https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready
+
+• A new research paper predicts AI autonomy by 2027 could lead to human extinction within a decade.
+
+• AI fakery has been used to scam people out of large sums of money and even attempt to sway elections.
+
+• American educator Sal Khan lays out an optimistic future for AI in schools amid fears about classroom use.
+
+• The article offers guidance on how to get ready for the coming AI 'hackpocalypse'.
 
 ============================================================
 
