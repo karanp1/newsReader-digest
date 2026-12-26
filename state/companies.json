@@ -4,7 +4,7 @@
   "sector": "Fintech",
   "description": "Online investment platform offering stock trading, mutual funds, bonds and wealth advisory services to retail investors in India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-26"
  },
  "fisdom": {
   "name": "Fisdom",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-26"
  },
  "starlink": {
   "name": "Starlink",
@@ -2832,7 +2832,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-25"
+  "last_mentioned": "2026-12-26"
  },
  "pwc": {
   "name": "PwC",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-25"
+  "last_mentioned": "2026-12-26"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3651,7 +3651,7 @@
   "sector": "Venture capital",
   "description": "IndiGo's investment arm; participated in Sarvam's funding extension.",
   "first_added": "2026-10-13",
-  "last_mentioned": "2026-10-13"
+  "last_mentioned": "2026-12-26"
  },
  "mesaschoolofbusiness": {
   "name": "Mesa School of Business",
@@ -3686,7 +3686,7 @@
   "sector": "Gaming",
   "description": "Indian gaming company; founder Nitish Mittersain stepped down as MD.",
   "first_added": "2026-10-13",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-26"
  },
  "insta360": {
   "name": "Insta360",
@@ -4008,7 +4008,7 @@
   "sector": "NBFC",
   "description": "Tata group financial services arm; named as a peer comparison for HDB Financial.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-27"
+  "last_mentioned": "2026-12-26"
  },
  "pnbhousingfinance": {
   "name": "PNB Housing Finance",
@@ -4155,7 +4155,7 @@
   "sector": "AI",
   "description": "Anthropic's AI assistant, adopted by GovTech Singapore and 15 federal agencies.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-26"
  },
  "claudecode": {
   "name": "Claude Code",
@@ -4631,7 +4631,7 @@
   "sector": "Media",
   "description": "News agency whose reporting is cited across today's international stories.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-26"
  },
  "associatedpress": {
   "name": "Associated Press",
@@ -5226,7 +5226,7 @@
   "sector": "Ice cream",
   "description": "Ahmedabad-based ice cream brand in talks to raise Rs 300-400 crore.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-10-15"
+  "last_mentioned": "2026-12-26"
  },
  "sauce": {
   "name": "Sauce",
@@ -5240,7 +5240,7 @@
   "sector": "Speciality chemicals",
   "description": "Bengaluru speciality chemicals maker that raised $25 million to expand in the US.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-10-20"
+  "last_mentioned": "2026-12-26"
  },
  "hitachiventures": {
   "name": "Hitachi Ventures",
@@ -7109,7 +7109,7 @@
   "sector": "AI",
   "description": "Google's AI model family; its transcription model was compared with Voxtral 3.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-26"
  },
  "scribe": {
   "name": "Scribe",
@@ -7130,7 +7130,7 @@
   "sector": "AI",
   "description": "OpenAI's AI assistant; its Work version is used by a restaurant franchisee.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-26"
  },
  "himadri": {
   "name": "Himadri",
@@ -9482,14 +9482,14 @@
   "sector": "Edtech",
   "description": "Education technology company whose founders are raising a Rs 700-crore AI and deeptech fund.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-11-12"
+  "last_mentioned": "2026-12-26"
  },
  "longshotcapital": {
   "name": "Longshot Capital",
   "sector": "Venture capital",
   "description": "New Rs 700-crore fund from Unacademy founders targeting AI, manufacturing, space, defence and robotics startups.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-26"
  },
  "eloelo": {
   "name": "Eloelo",
@@ -9993,7 +9993,7 @@
   "sector": "Automobiles",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-26"
  },
  "heromotocorp": {
   "name": "Hero MotoCorp",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-25"
+  "last_mentioned": "2026-12-26"
  },
  "tencent": {
   "name": "Tencent",
@@ -15887,7 +15887,7 @@
   "sector": "Broking",
   "description": "Indian brokerage that reached 7 million active investors as demat accounts surged.",
   "first_added": "2026-11-07",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-26"
  },
  "relianceconsumer": {
   "name": "Reliance Consumer",
@@ -16209,7 +16209,7 @@
   "sector": "Wealthtech",
   "description": "Bengaluru-based wealthtech startup; approved conversion into a public limited company ahead of a potential IPO.",
   "first_added": "2026-11-08",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-26"
  },
  "layertwolabs": {
   "name": "LayerTwo Labs",
@@ -17602,7 +17602,7 @@
   "sector": "Edtech",
   "description": "Indian edtech company that completed a 100% share-swap acquisition of Unacademy at a Rs 1,955 crore valuation.",
   "first_added": "2026-11-12",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2026-12-26"
  },
  "rentomojo": {
   "name": "Rentomojo",
@@ -19653,7 +19653,7 @@
   "sector": "Judiciary",
   "description": "Indian court that restrained Blinkit from using a cricket superfan's likeness.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-26"
  },
  "bennettcoleman": {
   "name": "Bennett, Coleman",
@@ -21403,7 +21403,7 @@
   "sector": "Investment",
   "description": "Investor that participated in Shree Anandhaas' Rs 110 crore round.",
   "first_added": "2026-11-20",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2026-12-26"
  },
  "bajajintegratedhealthsystem": {
   "name": "Bajaj Integrated Health System",
@@ -21732,7 +21732,7 @@
   "sector": "Industrial machinery",
   "description": "Indian pump maker; won part of a Rs 366 crore order from Dangote refinery in Nigeria.",
   "first_added": "2026-11-22",
-  "last_mentioned": "2026-11-22"
+  "last_mentioned": "2026-12-26"
  },
  "kirloskarebarapumps": {
   "name": "Kirloskar Ebara Pumps",
@@ -23489,7 +23489,7 @@
   "sector": "Consumer goods",
   "description": "Indian beauty and personal care firm behind Mamaearth, holding gross margins near 70%.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-26"
  },
  "shadowfaxtechnologies": {
   "name": "Shadowfax Technologies",
@@ -23510,7 +23510,7 @@
   "sector": "Consumer apps",
   "description": "Indian astrology consultation app; denied profiling users after data-collection claims.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-11-28"
+  "last_mentioned": "2026-12-26"
  },
  "icliniq": {
   "name": "iCliniq",
@@ -26464,7 +26464,7 @@
   "sector": "AI",
   "description": "Alibaba's AI model team; released the Qwen4-35B-A3B multimodal model.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-26"
  },
  "mythos": {
   "name": "Mythos",
@@ -26793,14 +26793,14 @@
   "sector": "AI",
   "description": "Open-source inference engine with day-0 support for Qwen4.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-26"
  },
  "sglang": {
   "name": "SGLang",
   "sector": "AI",
   "description": "Open-source inference framework with day-0 support for Qwen4.",
   "first_added": "2026-12-04",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-26"
  },
  "mlx": {
   "name": "MLX",
@@ -27479,7 +27479,7 @@
   "sector": "Venture capital",
   "description": "Existing investor that led Secret Alchemist's $6 million round.",
   "first_added": "2026-12-06",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-26"
  },
  "dsgconsumerpartners": {
   "name": "DSG Consumer Partners",
@@ -30307,7 +30307,7 @@
   "sector": "Cybersecurity",
   "description": "Israeli startup whose AI agents run penetration tests; being acquired by Palo Alto Networks.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-25"
+  "last_mentioned": "2026-12-26"
  },
  "thinkingmachineslab": {
   "name": "Thinking Machines Lab",
@@ -30321,7 +30321,7 @@
   "sector": "Pharmaceuticals",
   "description": "Indian vaccine maker; elevated Sai Prasad as CEO.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-26"
  },
  "castrolindia": {
   "name": "Castrol India",
@@ -30349,7 +30349,7 @@
   "sector": "Electric mobility",
   "description": "Electric two-wheeler company; raised $27 million led by Sofina to expand its scooter fleet.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-26"
  },
  "sofina": {
   "name": "Sofina",
@@ -30363,14 +30363,14 @@
   "sector": "Investment",
   "description": "Investor that participated in Bounce's $27 million funding round.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-26"
  },
  "bcapital": {
   "name": "B Capital",
   "sector": "Venture capital",
   "description": "VC firm; existing investor in Bounce.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-26"
  },
  "atomberginnovation": {
   "name": "Atomberg Innovation",
@@ -31216,6 +31216,321 @@
   "name": "flipit",
   "sector": "Media",
   "description": "Financial news website; reported on top IPOs of 2026.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "traya": {
+  "name": "Traya",
+  "sector": "Healthtech",
+  "description": "Mumbai-based healthtech startup; raised $54 million in a Series C led by Verlinest.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "bergnerindia": {
+  "name": "Bergner India",
+  "sector": "Consumer goods",
+  "description": "Kitchenware brand; raised $27 million in a Series B led by A91 Partners.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "metafin": {
+  "name": "Metafin",
+  "sector": "Cleantech finance",
+  "description": "Rural-focused cleantech financing startup; raised $15 million in a Series B led by Lightrock.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "lymphlabs": {
+  "name": "Lymph Labs",
+  "sector": "Healthtech",
+  "description": "Delhi-NCR healthtech startup; raised $3.9 million in a seed round led by upGrad.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "atomgrid": {
+  "name": "Atomgrid",
+  "sector": "Specialty chemicals",
+  "description": "Bengaluru-based specialty chemicals startup; raised $2.1 million from Aavishkaar Capital.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "kharesiyabrands": {
+  "name": "Kharesiya Brands",
+  "sector": "Consumer products",
+  "description": "Consumer products company; raised $2 million in a seed round.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "fivelasercut": {
+  "name": "Five Lasercut",
+  "sector": "Precision engineering",
+  "description": "Precision engineering manufacturer; raised $2 million in a seed round led by Negen.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "mainrose": {
+  "name": "Mainrose",
+  "sector": "Personal care",
+  "description": "Fragrance-first body care brand; raised $1.6 million in a seed round led by Unilever Ventures.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "plutosai": {
+  "name": "Plutos.ai",
+  "sector": "Climate tech",
+  "description": "Hyderabad-based climate risk intelligence startup; raised $1.35 million from Next Bharat Ventures.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "nuplayai": {
+  "name": "NuPlay AI",
+  "sector": "AI",
+  "description": "Bengaluru-based enterprise AI startup; raised an undisclosed round led by IndiGo Ventures.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "consciouschemist": {
+  "name": "Conscious Chemist",
+  "sector": "Personal care",
+  "description": "Personal care brand; appointed Harleen Bhatti as CEO.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "tritoninvestmentadvisors": {
+  "name": "Triton Investment Advisors",
+  "sector": "Venture capital",
+  "description": "Investment advisor that closed Triton Fund II at Rs 275 crore for B2B tech startups.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "bluegreenventures": {
+  "name": "BlueGreen Ventures",
+  "sector": "Venture capital",
+  "description": "Venture capital firm whose maiden BGV Fund I first invested in Battery Smart.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "batterysmart": {
+  "name": "Battery Smart",
+  "sector": "Electric mobility",
+  "description": "Battery swapping network for electric two- and three-wheelers; backed by BlueGreen Ventures.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "wondrbridge": {
+  "name": "WondrBridge",
+  "sector": "Data engineering",
+  "description": "Part of Wondrlab Group; will resell Prophecy's AI data preparation platform.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "acko": {
+  "name": "Acko",
+  "sector": "Insurance",
+  "description": "Indian general insurer; filed DRHP with SEBI for an IPO of about Rs 2,700-3,000 crore.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "lokal": {
+  "name": "Lokal",
+  "sector": "Media",
+  "description": "Regional language platform; parent Behtar Technology got interim relief in a trademark dispute.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "verlinest": {
+  "name": "Verlinest",
+  "sector": "Venture capital",
+  "description": "Investor that led Traya's $54 million Series C round.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "lightrock": {
+  "name": "Lightrock",
+  "sector": "Investment",
+  "description": "Investment firm; led Metafin's $15 million Series B round.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "aavishkaarcapital": {
+  "name": "Aavishkaar Capital",
+  "sector": "Investment",
+  "description": "Impact investment firm; invested $2.1 million in Atomgrid.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "negenundiscoveredvaluefund": {
+  "name": "Negen Undiscovered Value Fund",
+  "sector": "Investment",
+  "description": "Fund that led Five Lasercut's $2 million seed round.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "nextbharatventures": {
+  "name": "Next Bharat Ventures",
+  "sector": "Venture capital",
+  "description": "Venture fund; invested $1.35 million in Plutos.ai.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "oriosventurepartners": {
+  "name": "Orios Venture Partners",
+  "sector": "Venture capital",
+  "description": "Indian venture firm that first backed Battery Smart in 2020.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "nabard": {
+  "name": "NABARD",
+  "sector": "Government",
+  "description": "Indian development bank; partnered with IIT Guwahati on a Catalytic Capital Fund.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "prophecy": {
+  "name": "Prophecy",
+  "sector": "AI",
+  "description": "Provider of an AI-powered data preparation platform; partnered with WondrBridge.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "wondrlab": {
+  "name": "Wondrlab",
+  "sector": "Marketing",
+  "description": "Indian marketing and technology group; parent of WondrBridge.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "cymetrix": {
+  "name": "Cymetrix",
+  "sector": "Data engineering",
+  "description": "Data engineering firm under Wondrlab; part of the Prophecy reseller partnership.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "bigsteptechnologies": {
+  "name": "BigStep Technologies",
+  "sector": "Data engineering",
+  "description": "Data engineering firm under Wondrlab; part of the Prophecy reseller partnership.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "lightspeedventurepartners": {
+  "name": "Lightspeed Venture Partners",
+  "sector": "Venture capital",
+  "description": "Global venture firm; an OFS seller in Acko's IPO.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "intactventures": {
+  "name": "Intact Ventures",
+  "sector": "Venture capital",
+  "description": "Venture arm of Intact Financial; an OFS seller in Acko's IPO.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "munichreventures": {
+  "name": "Munich Re Ventures",
+  "sector": "Venture capital",
+  "description": "Venture arm of Munich Re; an OFS seller in Acko's IPO.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "matrimonycom": {
+  "name": "Matrimony.com",
+  "sector": "Consumer services",
+  "description": "Indian matchmaking company in a trademark dispute with Lokal's parent Behtar Technology.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "behtartechnology": {
+  "name": "Behtar Technology",
+  "sector": "Consumer services",
+  "description": "Parent of Lokal; got interim relief in a trademark dispute with Matrimony.com.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "memoraxai": {
+  "name": "MemoraX AI",
+  "sector": "AI",
+  "description": "Developer of a dedicated 9B memory writer model for AI memory systems.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "evermemos": {
+  "name": "EverMemOS",
+  "sector": "AI",
+  "description": "AI memory system benchmarked against MemoraX on MemBench.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "supermemory": {
+  "name": "Supermemory",
+  "sector": "AI",
+  "description": "AI memory product benchmarked against MemoraX on MemBench.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "mem0": {
+  "name": "Mem0",
+  "sector": "AI",
+  "description": "AI memory layer for applications; benchmarked on MemoraX-MemBench.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "mlcommons": {
+  "name": "MLCommons",
+  "sector": "AI",
+  "description": "Consortium that provided a hidden test set for Google DeepMind's MultiVerse benchmark.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "openhands": {
+  "name": "OpenHands",
+  "sector": "AI",
+  "description": "Agent harness used to run models on the MultiVerse benchmark.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "calcalist": {
+  "name": "Calcalist",
+  "sector": "News",
+  "description": "Israeli business outlet that reported the Terra Security deal price.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "globes": {
+  "name": "Globes",
+  "sector": "News",
+  "description": "Israeli business newspaper that reported the Terra Security deal price.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "newsnation": {
+  "name": "NewsNation",
+  "sector": "News",
+  "description": "US news outlet where Kevin O'Leary warned Bitcoin could fall to $25,000.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "msvolendam": {
+  "name": "MS Volendam",
+  "sector": "Travel",
+  "description": "Cruise ship whose passengers spotted a US warship off Cuba.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "iitguwahati": {
+  "name": "IIT Guwahati",
+  "sector": "Education",
+  "description": "Indian Institute of Technology; partnered with NABARD on a Catalytic Capital Fund.",
+  "first_added": "2026-12-26",
+  "last_mentioned": "2026-12-26"
+ },
+ "indiapost": {
+  "name": "India Post",
+  "sector": "Postal services",
+  "description": "Indian postal service; released a Special Cover with Kirloskar Brothers.",
   "first_added": "2026-12-26",
   "last_mentioned": "2026-12-26"
  }
