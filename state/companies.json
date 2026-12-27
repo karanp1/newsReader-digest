@@ -893,7 +893,7 @@
   "sector": "Cloud computing",
   "description": "Amazon's cloud arm; its ventures chief expects AI to fuel a new startup wave.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "dailyobjects": {
   "name": "DailyObjects",
@@ -3539,7 +3539,7 @@
   "sector": "AI",
   "description": "Elon Musk's AI company; launched The X Subscription bundling Grok, Grok Bot, Cursor and X Premium.",
   "first_added": "2026-10-13",
-  "last_mentioned": "2026-10-15"
+  "last_mentioned": "2026-12-27"
  },
  "aol": {
   "name": "AOL",
@@ -5128,7 +5128,7 @@
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5317,7 +5317,7 @@
   "sector": "AI",
   "description": "French AI company that released Timestral, a family of time-series foundation models running on standard CPUs.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-27"
  },
  "mckinsey": {
   "name": "McKinsey",
@@ -10987,7 +10987,7 @@
   "sector": "Telecom",
   "description": "South Korean telecom operator; published first AI governance report treating AI agents as labor.",
   "first_added": "2026-10-28",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-27"
  },
  "comcast": {
   "name": "Comcast",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "tencent": {
   "name": "Tencent",
@@ -16888,7 +16888,7 @@
   "sector": "Defence electronics",
   "description": "Indian maker of defence electronics for space, air, land and sea platforms, including LCA-Tejas and BrahMos parts.",
   "first_added": "2026-11-09",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "bel": {
   "name": "BEL",
@@ -17273,7 +17273,7 @@
   "sector": "Heavy engineering",
   "description": "Indian state-owned maker of mining, rail and defence equipment.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "hudco": {
   "name": "HUDCO",
@@ -18575,7 +18575,7 @@
   "sector": "Telecom",
   "description": "Korean telecom; uses AIO-Net agentic AI platform to diagnose network faults in about five minutes.",
   "first_added": "2026-11-14",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-27"
  },
  "unitedairlines": {
   "name": "United Airlines",
@@ -21445,7 +21445,7 @@
   "sector": "Consumer electronics",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-11-20",
-  "last_mentioned": "2026-11-20"
+  "last_mentioned": "2026-12-27"
  },
  "crompton": {
   "name": "Crompton",
@@ -27675,7 +27675,7 @@
   "sector": "Internet",
   "description": "Korean messaging and internet company; testing Kanana Space AI agent inside KakaoTalk.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "industrialbankofkorea": {
   "name": "Industrial Bank of Korea",
@@ -30860,7 +30860,7 @@
   "sector": "Fintech",
   "description": "Chinese fintech group affiliated with Alibaba; develops AI models including Ling and Agent-Venus.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "micron": {
   "name": "Micron",
@@ -31490,7 +31490,7 @@
   "sector": "AI",
   "description": "Agent harness used to run models on the MultiVerse benchmark.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "calcalist": {
   "name": "Calcalist",
@@ -32042,6 +32042,34 @@
   "name": "MEXC",
   "sector": "Crypto exchange",
   "description": "Crypto exchange that accounted for most of the drop in Bitcoin futures open interest.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "micro1": {
+  "name": "micro1",
+  "sector": "AI data",
+  "description": "Supplies expert training data and evaluations to AI labs; agreed to acquire open-source coding agent OpenHands.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "lmstudio": {
+  "name": "LM Studio",
+  "sector": "AI software",
+  "description": "Tool for running local AI models; shows a compatibility label estimating whether a PC can run a model.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "simrikair": {
+  "name": "Simrik Air",
+  "sector": "Aviation",
+  "description": "Nepali helicopter operator; one of its helicopters crashed in Dolakha, killing all four aboard.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "prvaiskra": {
+  "name": "Prva Iskra",
+  "sector": "Chemicals",
+  "description": "Serbian TNT factory in Baric where December 12 explosions killed 20 people and injured over 1,700.",
   "first_added": "2026-12-27",
   "last_mentioned": "2026-12-27"
  }
