@@ -193,7 +193,7 @@
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "myntra": {
   "name": "Myntra",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "adobe": {
   "name": "Adobe",
@@ -5121,7 +5121,7 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "gold": {
   "name": "Gold",
@@ -9244,7 +9244,7 @@
   "sector": "Crypto exchange",
   "description": "Global cryptocurrency exchange; transferred BTC to Fidelity's ETF wallet.",
   "first_added": "2026-10-24",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-27"
  },
  "kilitchdrugs": {
   "name": "Kilitch Drugs",
@@ -11645,7 +11645,7 @@
   "sector": "AI",
   "description": "Startup whose AI agents pitch story ideas to journalists and need tokens to stay active.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "foreversecurity": {
   "name": "Forever Security",
@@ -30804,7 +30804,7 @@
   "sector": "Fintech",
   "description": "Indian digital documentation and consent platform; its CEO commented on DPDP consent managers.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "shoffr": {
   "name": "Shoffr",
@@ -32028,6 +32028,20 @@
   "name": "Tencent Hy License",
   "sector": "AI",
   "description": "License under which Tencent's Hy4.1 Flash weights are published on Hugging Face.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "rollsroyce": {
+  "name": "Rolls-Royce",
+  "sector": "Defence aerospace",
+  "description": "British engine maker; with Reliance seeking land in Andhra Pradesh for a fighter jet engine hub.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "mexc": {
+  "name": "MEXC",
+  "sector": "Crypto exchange",
+  "description": "Crypto exchange that accounted for most of the drop in Bitcoin futures open interest.",
   "first_added": "2026-12-27",
   "last_mentioned": "2026-12-27"
  }
