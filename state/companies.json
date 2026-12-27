@@ -7074,7 +7074,7 @@
   "sector": "Cloud computing",
   "description": "Amazon's cloud unit; launched the open-source TorchNeuron tool for its Trainium chips.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-27"
  },
  "trainium": {
   "name": "Trainium",
@@ -22236,7 +22236,7 @@
   "sector": "Internet",
   "description": "South Korean internet portal and search company.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "vodafone": {
   "name": "Vodafone",
@@ -27696,7 +27696,7 @@
   "sector": "AI detection",
   "description": "AI detector whose CEO warns users trust it more than they should; mixed-text accuracy is limited.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-27"
  },
  "availalearn": {
   "name": "Availa Learn",
@@ -29817,7 +29817,7 @@
   "sector": "AI",
   "description": "South Korean AI assistant company competing with Meta's Muse.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-27"
  },
  "aikidosecurity": {
   "name": "Aikido Security",
@@ -32070,6 +32070,20 @@
   "name": "Prva Iskra",
   "sector": "Chemicals",
   "description": "Serbian TNT factory in Baric where December 12 explosions killed 20 people and injured over 1,700.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "suno": {
+  "name": "Suno",
+  "sector": "AI music",
+  "description": "AI music company that added a self-voice singing feature requiring voice ownership verification.",
+  "first_added": "2026-12-27",
+  "last_mentioned": "2026-12-27"
+ },
+ "youtube": {
+  "name": "YouTube",
+  "sector": "Video streaming",
+  "description": "Launching a tool to scan for AI copies of participating artists' voices and allow takedowns.",
   "first_added": "2026-12-27",
   "last_mentioned": "2026-12-27"
  }
