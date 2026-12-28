@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-28"
  },
  "walmart": {
   "name": "Walmart",
@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-28"
  },
  "naukri": {
   "name": "Naukri",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-28"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-28"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3273,7 +3273,7 @@
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-28"
  },
  "gartner": {
   "name": "Gartner",
@@ -16440,7 +16440,7 @@
   "sector": "Semiconductors",
   "description": "Chip buyer whose employee Alice Huang was reportedly involved in an intelligence effort around Nvidia's CEO.",
   "first_added": "2026-11-09",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-28"
  },
  "jiohotstar": {
   "name": "JioHotstar",
@@ -30300,7 +30300,7 @@
   "sector": "AI",
   "description": "AI lab that released Neutrino-2, a 26.4-billion-parameter reasoning model compressed into 4.8GB.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-28"
  },
  "terrasecurity": {
   "name": "Terra Security",
@@ -32182,6 +32182,20 @@
   "name": "DSC Investment",
   "sector": "Venture capital",
   "description": "Investment firm; among the investors in Pickle's $73 million Series A.",
+  "first_added": "2026-12-28",
+  "last_mentioned": "2026-12-28"
+ },
+ "anaconda": {
+  "name": "Anaconda",
+  "sector": "AI security",
+  "description": "Python and data science platform company that studies AI agent supply chain risks.",
+  "first_added": "2026-12-28",
+  "last_mentioned": "2026-12-28"
+ },
+ "saraswatbank": {
+  "name": "Saraswat Bank",
+  "sector": "Banking",
+  "description": "Indian urban cooperative bank whose digital banking services were hit by a cyber incident.",
   "first_added": "2026-12-28",
   "last_mentioned": "2026-12-28"
  }

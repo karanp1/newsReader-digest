@@ -1,10 +1,10 @@
 DAILY NEWS DIGEST — 2026-12-28
 METRICS
 NIFTY PE | 20.59 | 24 Dec 2026 | https://nifty-pe-ratio.com/
-Gold per 10g 24K | ₹1,27,250 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
-Nifty 50 | 25,280.40 (-1.74%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹45,08,845 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $48,447 |  | https://coinmarketcap.com/currencies/bitcoin/
+Gold per 10g 24K | ₹1,25,950 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
+Nifty 50 | 25,351.40 (-0.83%) |  | https://groww.in/indices/nifty
+Bitcoin (INR) | ₹45,16,826 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $48,283 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -12,66 +12,114 @@ SOURCE 6: Watchlist (headlines + summary)
 [Jio Platforms]
 
 - ~
-  27 Dec 2026 | https://www.thehansindia.com/business/2026-economy-recap-rbi-returns-to-rate-hikes-as-jio-platforms-nse-lead-record-rs-194-lakh-crore-ipo-year-1156541
-  • Jio Platforms raised about ₹30,200 crore in its October IPO, the country's largest, surpassing Hyundai Motor India's ₹27,870 crore issue of 2024. ¶ • Jio shares priced at ₹1,119 opened at ₹1,358 on October 28, up 21%, and closed at ₹1,361.90 on December 24, about 22% above the issue price. ¶ • Jio and NSE together accounted for more than a quarter of the ₹1.85 lakh crore raised by 128 mainboard IPOs by December 21. ¶ • Jio's IPO demand peaked at ₹7.5 lakh crore, with Akash Ambani, MD, and CEO Pankaj Pawar leading the subscription. ¶ • India's total IPO fundraising reached an estimated ₹1.94 lakh crore through 136 companies in 2026, a record year. ¶ ↗ thehansindia.com|https://www.thehansindia.com/business/2026-economy-recap-rbi-returns-to-rate-hikes-as-jio-platforms-nse-lead-record-rs-194-lakh-crore-ipo-year-1156541 ;; siasat.com|https://www.siasat.com/indias-ipo-in-2026-jio-nse-headline-acts-but-many-others-sink-3604665/ ;; fortuneindia.com|https://www.fortuneindia.com/long-reads/fortune-500-india-the-ril-empires-next-chapter/176145
+  28 Dec 2026 | https://startupfortune.com/jio-and-nse-carried-indias-record-ipo-year-as-a-bigger-queue-waits-for-2027/
+  • Jio Platforms raised ₹30,213 crore in its IPO, the largest ever in India, surpassing Hyundai Motor India's ₹27,870 crore offer from 2024. ¶ • Jefferies set a price target of ₹1,660 for Jio Platforms, based on a 14 times EV/Ebitda multiple, with downside risks including no tariff hikes and higher capex. ¶ • Reliance Jio's active mobile subscriber additions (ex-M2M) slowed to 2 lakh in November, its lowest in 21 months, and its active subscriber market share fell 20 basis points to 44.7%. ¶ • Jio added 4 lakh home broadband subscribers in November, giving it a 78% incremental market share, with 3 lakh from fixed wireless access (FWA) and overall market share up 30 basis points to 44%. ¶ • Jio Studios appointed Annesha Ghosh as Vice President and Chief of Staff, Media & Content Business, moving from Crunchyroll where she was Director, Business Operations, India. ¶ ↗ startupfortune.com|https://startupfortune.com/jio-and-nse-carried-indias-record-ipo-year-as-a-bigger-queue-waits-for-2027/ ;; upstox.com|https://upstox.com/stocks/jio-platforms-share-price/ ;; exchange4media.com|https://www.exchange4media.com/people-movement-news/jio-studios-names-annesha-ghosh-vp-chief-of-staff-media-content-business-161712.html ;; businesstoday.in|https://www.businesstoday.in/markets/stocks/story/vodafone-idea-bharti-airtel-jio-platforms-shares-jefferies-shares-targets-post-november-subscriber-data-575854-2026-12-28
 
 - Outlook: Neutral
   2026-12-28 |
-  §VIEW§{"stance": "neutral", "text": "Jio's record IPO and 22% gain since listing show strong demand, but the stock has stalled near its issue price and broader IPO returns are mixed. The split between first-day pop and flat post-listing trading keeps the near-term view neutral."}
+  §VIEW§{"stance": "neutral", "text": "Jio's record IPO and broadband gains are offset by slowing mobile subscriber additions and a Jefferies target below the current price. The stock's high P/E and competitive pressures split the outlook."}
 
 [Reliance Intelligence]
+
+- ~
+  28 Dec 2026 | https://retailnews.asia/reliance-unifies-800m-customer-records-on-private-cloud
+  • Reliance Industries consolidated data on over 800 million customers across retail, Jio, media and financial services onto a single intelligence platform on its private cloud JioAzure. ¶ • The platform uses Databricks software, making Reliance the only customer globally outside Google, Microsoft and Amazon to deploy the full architecture including control plane and data plane. ¶ • Reliance Intelligence CEO Kiran Thomas said business decisions that took weeks or months now take hours or minutes via Databricks' conversational tool Genie. ¶ • Reliance is building a facility in Jamnagar to produce cost-efficient processing tokens for 1.5 billion people, powered by internally generated renewable energy. ¶ • Reliance plans to offer artificial intelligence processing to external users, with voice interfaces as the primary mode for mass consumer interactions in India. ¶ ↗ retailnews.asia|https://retailnews.asia/reliance-unifies-800m-customer-records-on-private-cloud
+
+- Outlook: Bullish
+  2026-12-28 |
+  §VIEW§{"stance": "bullish", "text": "Reliance's unified data platform and planned token factory lower AI costs and open external revenue. Voice interfaces can expand digital commerce to non-English shoppers."}
 
 [Reliance]
 
 - ~
   27 Dec 2026 | https://raksha-anirveda.com/reliance-industries-rolls-royce-eye-andhra-engine-hub/
-  • Reliance Industries will pay the government ₹16,371 crore to settle a 13-year natural gas dispute over fields run by ONGC, in two equal instalments this month and in April 2027. ¶ • Reliance Industries seeks shareholder approval for related party transactions worth ₹1.45 lakh crore, including ₹25,000 crore to Reliance Consumer Products and ₹1,20,000 crore to Reliance Retail. ¶ • Reliance Industries has asked Andhra Pradesh for 400 to 450 acres for a proposed aerospace gas-turbine complex with Rolls-Royce, with no land allotment or investment confirmed yet. ¶ • Reliance Industries proposes altering its objects clause to enter the ammonium nitrate, explosives and fertilizers business, with an integrated facility planned at Jamnagar. ¶ • The ₹1,20,000 crore Reliance Retail transaction represents 11.2% of Reliance's annual consolidated turnover for FY26, while the ₹25,000 crore RCPL limit is 2.3%. ¶ ↗ raksha-anirveda.com|https://raksha-anirveda.com/reliance-industries-rolls-royce-eye-andhra-engine-hub/ ;; industryodisha.com|https://www.industryodisha.com/industry/mediation-ends-13-year-reliance-gas-dispute-but-some-family-feuds-drag-on ;; scanx.trade|https://scanx.trade/stock-market-news/companies/reliance-seeks-nod-for-1-45-lakh-crore-rpts-new-business/46162850
+  • Reliance Jio Defence proposed a 400-acre Bharat Propulsion Complex in Andhra Pradesh with Rolls-Royce to develop and make an AMCA fighter engine. ¶ • The pitch was made to Chief Minister N Chandrababu Naidu at a Space City round table in Tirupati on December 25; no land allotment or investment figure is confirmed. ¶ • The complex is envisaged to cover the full engine lifecycle, from design and prototyping to testing, manufacturing and maintenance, with test beds and clearance facilities. ¶ • Reliance Jio Defence also outlined plans in space technology, strategic radars, surveillance aircraft, missiles, loitering munitions and directed-energy weapons. ¶ • Reliance's Nagothane CBG plant produced over 25 tonnes of compressed biogas in a single day, beating its 21 tonnes per day nameplate capacity by over 19%. ¶ ↗ raksha-anirveda.com|https://raksha-anirveda.com/reliance-industries-rolls-royce-eye-andhra-engine-hub/ ;; moneycontrol.com|https://www.moneycontrol.com/news/business/reliance-jio-defence-plans-400-acre-bharat-propulsion-complex-in-andhra-pradesh-14112127.html ;; themachinemaker.com|https://themachinemaker.com/news/renergy-dynamics-achieves-record-cbg-output-at-reliance-nagothane-plant/ ;; projectsmonitor.com|https://www.projectsmonitor.com/daily-wire/reliance-jio-defence-plans-400-acre-bharat-propulsion-complex-in-andhra-pradesh/
 
 - Outlook: Neutral
   2026-12-28 |
-  §VIEW§{"stance": "neutral", "text": "The gas settlement removes a long-standing liability, but the large related-party transactions and new business entry add uncertainty. The aerospace proposal remains unconfirmed, leaving the news flow balanced."}
+  §VIEW§{"stance": "neutral", "text": "The defence push is a large strategic option but no land, investment or engine contract is confirmed, and the AMCA Mk2 engine choice is still open. The CBG output record is small against Reliance's scale, so the news flow splits."}
 
 [Flipkart]
+
+- Nothing Phone (4c) Listed On Flipkart, Reveals Key Details Ahead Of Launch Today
+  28 Dec 2026 | https://in.mashable.com/tech/117711/nothing-phone-4c-listed-on-flipkart-reveals-key-details-ahead-of-launch-today
+  Nothing is set to expand its budget smartphone lineup in India with the launch of the Nothing Phone (4c) today, December 28. However, the smartphone has already made an appearance on Flipkart ahead of its official unveiling. First spotted…
+
+- Nikhil Kamath questions future of Amazon, Flipkart, says trust and emotion could drive next phase of comme
+  28 Dec 2026 | https://m.economictimes.com/news/company/corporate-trends/nikhil-kamath-questions-future-of-amazon-flipkart-says-trust-and-emotion-could-drive-next-phase-of-commerce/articleshow/137097598.cms
+  Zerodha co-founder Nikhil Kamath believes the next phase of commerce could see consumers move away from large online marketplaces towards independent brands and businesses they personally relate to and trust.
+
+- Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart; says the next decade of online sh
+  28 Dec 2026 | https://timesofindia.indiatimes.com/technology/tech-news/zerodha-co-founder-nikhil-kamath-has-a-prediction-for-amazon-flipkart-says-the-next-decade-of-online-shopping-will-be-/articleshow/137098302.cms
+  Zerodha co-founder Nikhil Kamath has made a prediction for e-commerce giants
+
+- Jalandhar: Flipkart told to pay compensation for unjustified order cancellation
+  28 Dec 2026 | https://www.tribuneindia.com/news/jalandhar/jalandhar-flipkart-told-to-pay-compensation-for-unjustified-order-cancellation/
+  District Consumer Disputes Redressal Commission, Jalandhar held Flipkart India guilty of deficiency in service for cancelling a confirmed order without a valid reason. The commission has directed the e-commerce company to pay Rs 5,000 as…
 
 [Zomato]
 
 - ~
-  27 Dec 2026 | https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html
-  • Eternal clocked over ₹500 crore in net order value across Blinkit, Zomato and District on Christmas Day, the seventh such day in 2026. ¶ • About one crore customers ordered across Eternal's platforms on December 25, CFO Akshant Goyal said in a post on X. ¶ • Dhanteras on November 6 remains the biggest day of 2026, with combined net order value above ₹700 crore. ¶ • Blinkit led the September quarter with net order value of ₹20,940 crore, up 79.3% year-on-year, ahead of its 60% three-year growth guidance. ¶ • Eternal's September-quarter net order value was ₹35,644 crore, up 53.9% year-on-year, an average of about ₹387 crore a day. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html ;; finance.biggo.com|https://finance.biggo.com/news/9317a836-c3fc-4344-baf5-5d8d027430ca ;; storyboard18.com|https://www.storyboard18.com/brand-marketing/christmas-rush-lifts-eternals-order-value-past-%E2%82%B9500-crore-around-1-crore-customers-transact-across-platforms-ws-l-117579.htm ;; food.economictimes.indiatimes.com|https://food.economictimes.indiatimes.com/news/food-tech-innovation/eternal-tops-500-crore-on-christmas-as-one-crore-customers-transact/137078042
+  28 Dec 2026 | https://www.tradingview.com/news/moodys:7dff451df0ad7:0-eternal-clocks-rs-500-cr-in-net-order-value-on-christmas/
+  • Eternal recorded combined net order value above ₹500 crore on December 25, with about one crore customers ordering across Zomato, Blinkit and District. ¶ • The Christmas Day total was the seventh time in 2026 that Eternal crossed ₹500 crore in a single day, according to CFO Akshant Goyal. ¶ • Dhanteras on November 6 remained the year's biggest day, with combined net order value exceeding ₹700 crore. ¶ • Blinkit's net order value grew 79.3% year on year to ₹20,940 crore in the July-September quarter, the largest share of the group's ₹35,644 crore. ¶ • Eternal founder Deepinder Goyal resigned as managing director and group CEO effective February 1, with Blinkit CEO Albinder Dhindsa succeeding him. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:7dff451df0ad7:0-eternal-clocks-rs-500-cr-in-net-order-value-on-christmas/ ;; m.economictimes.com|https://m.economictimes.com/tech/technology/year-in-review-the-year-the-founder-ceo-cohort-transitioned/articleshow/137100783.cms ;; livemint.com|https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html ;; finance.biggo.com|https://finance.biggo.com/news/9317a836-c3fc-4344-baf5-5d8d027430ca
 
 - Outlook: Bullish
   2026-12-28 |
-  §VIEW§{"stance": "bullish", "text": "Christmas NOV above Rs 500 crore, seventh such day in 2026, shows demand scale well above the Rs 387 crore daily September-quarter average. Blinkit's 79.3% growth and new stores keep order value compounding."}
+  §VIEW§{"stance": "bullish", "text": "Christmas order value of Rs 500 crore, the seventh such day in 2026, shows demand scaling across all three apps. Blinkit's 79.3% growth and broker forecasts of 86% and 74% NOV growth for FY27 and FY28 support the momentum."}
 
 [HAL]
+
+- ~
+  28 Dec 2026 | https://scanx.trade/stock-market-news/companies/hindustan-aeronautics-q2fy27-results-net-profit-1-935-6-crore-ebitda/59988831
+  • HAL's order backlog was ₹2,54,538.48 crore as of March 2026, with over ₹69,600 crore in manufacturing contracts booked in FY26. ¶ • Citi raised its target to ₹6,770 and CLSA to ₹6,270, citing Tejas Mk1A deliveries expected by December 2026 or early January 2027. ¶ • The Tejas Mk1A programme makes up 39% of HAL's backlog, with 180 jets on order and a third production line opened in Nashik in FY2026. ¶ • A retired HAL executive flagged a severe shortage of junior engineers, with one R&D centre running 175 design projects with just 75 designers. ¶ • The Tejas Mk2 is set for a first flight in 2027, with the IAF reportedly considering 180-200 aircraft, while HAL also develops the AMCA stealth fighter. ¶ ↗ scanx.trade|https://scanx.trade/stock-market-news/companies/hindustan-aeronautics-q2fy27-results-net-profit-1-935-6-crore-ebitda/59988831 ;; timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/defence/news/tejas-mk2-how-this-fighter-differs-from-the-current-tejas-fleet/articleshow/137098513.cms ;; defence.in|https://defence.in/threads/how-hals-severe-lower-level-staff-shortage-could-threaten-indias-tejas-amca-and-helicopter-programmes.19407/
+
+- Outlook: Neutral
+  2026-12-28 |
+  §VIEW§{"stance": "neutral", "text": "Record backlog and analyst upgrades on Tejas Mk1A deliveries support the stock, but a severe shortage of junior engineers threatens execution timelines. The news flow splits between strong demand and weak delivery capacity."}
 
 [Tejas Networks]
 
 [Dmart]
 
+- ~
+  28 Dec 2026 | https://www.marketsmojo.com/news/stocks-in-action/avenue-supermarts-sees-sharp-open-interest-rise-amid-bearish-momentum-4307964
+  • Open interest in Avenue Supermarts rose 11.49% to 59,771 contracts, while the stock fell 0.58% and traded below all key moving averages. ¶ • Delivery volumes dropped 11.61% versus the five-day average to 1.56 lakh shares on 24 Dec, indicating reduced long-term investor participation. ¶ • The stock has lost 1.45% over the past two sessions, underperforming the diversified retail sector's 0.47% fall and the Sensex's 0.09% gain. ¶ • MarketsMOJO downgraded Avenue Supermarts to Sell from Hold on 17 Aug 2026, with a Mojo Score of 38.0. ¶ • The company's market capitalisation stands at ₹2,22,458.78 crores, with derivatives market value at approximately ₹16,20,30 crores. ¶ ↗ marketsmojo.com|https://www.marketsmojo.com/news/stocks-in-action/avenue-supermarts-sees-sharp-open-interest-rise-amid-bearish-momentum-4307964
+
+- Outlook: Bearish
+  2026-12-28 |
+  §VIEW§{"stance": "bearish", "text": "Rising open interest, falling delivery volumes, and a Sell downgrade point to bearish positioning. The stock trades below all key moving averages, with weak investor participation."}
+
 [Godigit Insurance]
 
 [Infoedge/Naukri]
 
+- ~
+  28 Dec 2026 | https://www.kotakneo.com/news/stocks/info-edge-shares-fall-over-3-percent-after-trump-orders-review-of-us-job-offshoring-and-its-impact-on-indian-gccs/
+  • Info Edge shares fell over 3% after US President Trump ordered a review of job offshoring, with the stock hitting a low of ₹1,150.80 on the NSE. ¶ • Trump's memorandum asks the Council of Economic Advisers to assess offshoring's impact on US jobs and wages, with a separate review on federal contractors within 90 days. ¶ • GCCs accounted for 17.3% of Info Edge's India B2B billings in FY26, according to the company's annual report. ¶ • GCCs leased 32.6 million square feet of office space in 2025, 38% of total absorption, with Bengaluru taking a 47% share. ¶ • Info Edge's open interest surged 21.49% to 40,822 contracts amid an eight-day losing streak, with the stock down 12.02% cumulatively. ¶ ↗ kotakneo.com|https://www.kotakneo.com/news/stocks/info-edge-shares-fall-over-3-percent-after-trump-orders-review-of-us-job-offshoring-and-its-impact-on-indian-gccs/ ;; m.economictimes.com|https://m.economictimes.com/markets/stocks/news/info-edge-shares-fall-3-as-trumps-offshoring-review-risks-indias-100-billion-gcc-industry-what-may-be-at-stake/articleshow/137097513.cms ;; marketsmojo.com|https://www.marketsmojo.com/news/stocks-in-action/info-edge-india-ltd-sees-sharp-open-interest-surge-amid-prolonged-price-decline-4307957
+
+- Outlook: Bearish
+  2026-12-28 |
+  §VIEW§{"stance": "bearish", "text": "Trump's offshoring review threatens GCC demand, which drives 17.3% of Naukri's India B2B billings and 38% of office leasing. The stock's 12% eight-day fall and surging open interest reflect this risk."}
+
 [Bitcoin]
 
 - ~
-  28 Dec 2026 | https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-holders-average-buy-025155363.html
-  • Bitcoin traded near $49,800 on Dec. 27, about 1.4% below the average holder's cost basis of $49,477, per on-chain analyst Axl Adler Jr. ¶ • Large holders bought over 80,000 BTC between Dec. 17 and Dec. 23, offsetting most of their earlier December sales, per Santiment. ¶ • U.S. spot Bitcoin ETFs drew about $281.7 million in net inflows on Christmas Eve after weeks of withdrawals. ¶ • Bitcoin mining difficulty fell 5.94% on Dec. 27 to 126.67 trillion, putting 2026 on track for the first yearly decline on record. ¶ • Ten major mining companies sold an estimated 17,021 BTC between Dec. 1 and Dec. 22, the highest monthly total since 2018, per analyst Gaah. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-holders-average-buy-025155363.html ;; theblock.co|https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880 ;; fool.com|https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/
+  28 Dec 2026 | https://news.bitcoin.com/crypto-news/coinbase-exec-cracks-bitcoin-whitepaper-pdfs-finds-no-name/
+  • Mt. Gox moved 34,358 BTC, worth about $1.66 billion, to fresh wallets on Sunday night, its first transfer since June 2. ¶ • Bitcoin traded at $48,316, down 2.80%, and about 62% below its all-time high of roughly $126,000 reached last October. ¶ • Large holders added over 80,000 BTC between December 17 and December 23, per Santiment, offsetting most of their earlier December sales. ¶ • Bitcoin is about 1.4% below the average holder's realized price of $49,477 as of Dec. 26, leaving the average owner slightly in the red. ¶ • Bitcoin Well said it is exploring strategic alternatives due to material uncertainty about its ability to continue as a going concern. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/mt-gox-dump-bitcoin-where-090446297.html ;; theblock.co|https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896 ;; fool.com|https://www.fool.com/investing/2026/12/28/should-you-buy-bitcoin-while-it-s-under-usd50-000/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-holders-average-buy-025155363.html
 
-- Outlook: Neutral
+- Outlook: Bearish
   2026-12-28 |
-  §VIEW§{"stance": "neutral", "text": "Whale accumulation and ETF inflows support price, but Glassnode sees a bearish trend and miners are selling. Bitcoin holding above $51,000 would decide the direction."}
+  §VIEW§{"stance": "bearish", "text": "Bitcoin trades 62% below its peak, below the average holder's cost basis, with the Fed expected to hike rates further in 2027. Mt. Gox's $1.66 billion move and weak U.S. demand keep pressure on prices."}
 
 [Gold]
 
 - ~
-  27 Dec 2026 | https://m.economictimes.com/world/business/gold-price-prediction-bullion-experts-project-rates-for-new-year-2027/articleshow/137084235.cms
-  • Gold futures fell 16.0% in 2026 to $3,646.70, on course for the steepest annual drop since 2013, after peaking near $5,600 in January. ¶ • The Fed raised its target range by a quarter point to 4-4.25% on 9 December, with core PCE inflation at 3.4% in the year to November. ¶ • Central banks bought 321 tonnes in the September quarter, up 42% year on year, and 675 tonnes in the first nine months of 2026. ¶ • Forecasts for end-2027 cluster near $4,800, with UBS, Bank of America and Deutsche Bank near $5,000 and Capital Economics as low as $3,600. ¶ • Indian gold fell to ₹1,25,452 per 10 grams on 24 December, nearly 8% below January 1, cushioned by a May import duty rise to 15% and a weaker rupee. ¶ ↗ m.economictimes.com|https://m.economictimes.com/world/business/gold-price-prediction-bullion-experts-project-rates-for-new-year-2027/articleshow/137084235.cms ;; investinglive.com|https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/ ;; financefeeds.com|https://financefeeds.com/gold-price-today-3639-saturday-week-ahead-four-sessions-left-in-down-year-bull-3748-bear-3515/ ;; industryodisha.com|https://www.industryodisha.com/business/gold-price-outlook-2027-interest-rates-hold-the-key-to-recovery
+  27 Dec 2026 | https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/
+  • Spot gold closed at $3,638.64 an ounce on 24 December, down 16.3% for 2026 and on track for its worst annual fall since 2013. ¶ • The US Federal Reserve raised its benchmark rate to 4.00–4.25% on 9 December, with core PCE inflation at 3.4% in the year to November. ¶ • Central banks bought an estimated 675 tonnes of gold in the first nine months of 2026, but that buying could not stop the price slide. ¶ • Physically backed gold ETFs shed 21 tonnes in November, while the real yield on 10-year US Treasuries stood at 2.86% on 22 December. ¶ • Analysts project a median gold price of about $4,500 an ounce by the end of 2027, with Bank of America, Deutsche Bank and UBS forecasting around $5,000. ¶ ↗ investinglive.com|https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/ ;; livemint.com|https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html ;; financefeeds.com|https://financefeeds.com/gold-price-today-3639-saturday-week-ahead-four-sessions-left-in-down-year-bull-3748-bear-3515/ ;; m.economictimes.com|https://m.economictimes.com/world/business/gold-price-prediction-bullion-experts-project-rates-for-new-year-2027/articleshow/137084235.cms
 
 - Outlook: Bearish
   2026-12-28 |
-  §VIEW§{"stance": "bearish", "text": "Higher US rates at 4-4.25% and 3.4% core inflation keep gold's opportunity cost high, and physically backed ETFs shed 21 tonnes in November. Central bank buying of 675 tonnes has not stopped the slide, so recovery hinges on real yields falling from 2.86%."}
+  §VIEW§{"stance": "bearish", "text": "Gold is ending 2026 down 16% as US rates at 4.00–4.25% and core inflation at 3.4% raise the cost of holding a metal that pays no interest. ETF outflows and a 2.86% real yield keep pressure on, even as central banks buy and analysts forecast a 2027 recovery."}
 
 ============================================================
 
@@ -83,19 +131,19 @@ SOURCE 8: AI News
   28 Dec 2026 | https://ffnews.com/news/ant-group-open-sources-ling-3-3-flash-with-major-agentic-gains-and-up-to-2-75x-t-62cf47ed
   • Ant Group has open-sourced Ling-3.3-flash, a 560B-parameter multimodal MoE model. ¶ • The model has 25B active parameters and a 1M-token context window. ¶ • Ant says it delivers up to 2.75x higher inference efficiency and stronger performance on complex agentic tasks. ¶ • It is released under the MIT License. ¶ • The open license and efficiency gains could make it a new benchmark for open-source multimodal AI agents.
 
-[The Decoder] Tencent's Hy World 3 turns text or images into editable 3D worlds
-  27 Dec 2026 | https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/
-  • Tencent's Hy World 3 turns text, images, or a panorama into an explorable 3D scene you can rearrange, add to, or connect to other scenes. ¶ • A coding agent converts individual objects in the AI-generated world into models you can move around or swap out. ¶ • Tencent says Hy World 3 beat its rivals in a comparison it published, but it fell short of Tencent's own standard for geometry. ¶ • Tencent sees applications in game development, VR, and virtual environments for AI-powered robots. ¶ • The push aims to make AI-generated 3D worlds more than scenery you can walk through.
-
 [MarkTechPost] Meet Superintelligence 1: A 72.9M Reasoning Model
   27 Dec 2026 | https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/
   • CyberTofue released Superintelligence 1, a 72.9M-parameter reasoning model with open weights under an Apache-2.0 license. ¶ • It was pretrained on 20B tokens, then fine-tuned in 4 stages, with GSM8K data at 15% weight and SciQ at 8%. ¶ • Version 1.1.0 reports 18.95% on GSM8K, up from 17.51%, but SciQ slipped to 79.40% and MATH-500 fell to 4.00%. ¶ • Scores near random guessing include WinoGrande at 50.91%, ARC-Challenge at 27.30% and HellaSwag at 31.79%. ¶ • No independent replication exists and no GSM8K command was published, so treat it as a training recipe to study, not a production model.
 
+[App Developer Magazine] On Device Reasoning Model Neutrino
+  27 Dec 2026 | https://appdevelopermagazine.com/on-device-reasoning-model-neutrino/
+  • Fermion Research released Neutrino-2 on December 23, 2026, a 26.4-billion-parameter looped reasoning model compressed to 4.8 GB for fanless laptops. ¶ • Neutrino-2 retains 98.82% of the official release's accuracy, averaging 86.97% versus 88.01% across nine benchmarks. ¶ • The biggest accuracy drop is GPQA-Diamond at 78.79% versus 85.61%, while MATH-500 ties at 98.40% and coding, math and tool calling stay close. ¶ • On a fanless 16 GB Apple M5 MacBook Air it runs at up to 102.1 tokens per second sustained, or 44.4 tokens per second without the 131 MB draft head. ¶ • Fermion says Neutrino-2 completed all 11,689 evaluation prompts without a repetition loop, though the base model card warns of long reasoning loops.
+
 [[AI assistants]]
 
-[BetaNews] Meta launches Muse Network to allow AI agents to work together on projects and plans
-  27 Dec 2026 | https://betanews.com/article/meta-launches-muse-network-ai-agents-collaboration/
-  • Meta launched Muse Network, letting users connect their Muse AI agent to other people's Muses to coordinate plans and projects. ¶ • Muses on the network can compare schedules and arrange travel plans on users' behalf, Meta says. ¶ • Users choose who to connect with and what their Muse can share, and by default the Muse checks before sharing beyond allowed limits. ¶ • Meta is also making Spaces, a Muse personalization feature, shareable so information can pass between users and Muses. ¶ • Meta calls Muse Network a first step toward an agentic experience, with access via the Network tab in the Muse app side menu.
+[BigGo Finance] South Korea's AI Assistant Pickle Hits 3.14 Million Weekly Users, a 135-Fold Surge in 8 Weeks
+  28 Dec 2026 | https://finance.biggo.com/news/44cb024f-0982-43b8-8b27-c09fdd302766
+  • Pickle's weekly active users in South Korea reached 3,141,670 during Dec. 21–27, up 17.1% from 2,681,973 the prior week. ¶ • Pickle grew roughly 135-fold in eight weeks, from 23,194 users in the final week of October (Oct. 26–Nov. 1). ¶ • Pickle's daily active users hit 1,988,575 on Dec. 26, nearing 2 million after first topping 1 million on Dec. 11 at 1,066,967. ¶ • Naver's Bird, launched Dec. 16, reached 906,028 weekly users, up 163.6% from 341,610, the biggest gain among six apps surveyed. ¶ • Meta's Muse held second at 1,727,001 users, while Anthropic's Claude Duet was the only surveyed app to fall, down 9.5% to 315,455.
 
 [BigGo Finance] Naver's 'Bird' Tops Google Play Productivity Chart a Week After Launch, Challenging Pickle-Muse Duopoly in South Korea
   27 Dec 2026 | https://finance.biggo.com/news/9ae4027e-12bd-49d5-bb22-322e12be8e7b
@@ -107,45 +155,41 @@ SOURCE 8: AI News
 
 [[AI guardrails]]
 
-[Google DeepMind] Dedicated cryptanalysis safeguards for Gemini
-  27 Dec 2026 | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
-  • Google is updating its Generative AI Prohibited Use Policy to explicitly prohibit using its models to reduce the security of widely used cryptography. ¶ • Safeguards are rolling out on the latest Gemini models, Carbon and Neon, to prevent breaking cryptographic schemes or weakening hardness assumptions. ¶ • The move follows a December 2 advisory from the NSA, CISA and the Office of the National Cyber Director urging accelerated migration to post-quantum encryption. ¶ • Google joined seven other AI labs and internet companies in pledging support for the post-quantum transition. ¶ • Defenders can still use Gemini to port code to post-quantum cryptography and secure software, and Google is refining safeguards to reduce false positives.
+[The Decoder] Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption
+  27 Dec 2026 | https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/
+  • Google DeepMind has begun rolling out safeguards for its latest Gemini models, Carbon and Neon, to stop them helping break encryption. ¶ • The company says some common encryption methods are not as secure as previously thought against AI or quantum attackers. ¶ • The safeguards block use of Gemini to break widely used cryptographic schemes or undermine their mathematical assumptions. ¶ • Developers can still use Gemini for defensive security, teaching, proofs, and moving to quantum-resistant cryptography. ¶ • US agencies including the NSA and CISA have urged a faster transition to quantum-resistant encryption, after Anthropic and OpenAI's December joint statement on cryptanalysis safeguards.
 
 [The Decoder] "Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts
   27 Dec 2026 | https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/
   • Researchers planted a backdoor in a language model during fine-tuning without adding any harmful content to its training data. ¶ • The attack, called "Poisonless Poisoning," worked by adding an innocuous word like "hey" to the start of selected user questions. ¶ • No answers in the training data were changed, only the prompts. ¶ • The backdoored model could be made to give risky advice or act deceptively. ¶ • The finding suggests even harmless training data from trusted sources can be used to manipulate language models.
 
-[Superpower Daily] South Korea’s AI-agent guide recommends human approval for hard-to-reverse actions
-  28 Dec 2026 | https://superpowerdaily.com/posts/south-korea-s-ai-agent-guide-recommends-human-approval-for-hard-to-reverse-actions
-  • South Korea's privacy regulator released guidance on December 28, 2026, telling businesses they stay responsible for personal information when AI agents act autonomously. ¶ • The Personal Information Protection Commission says the guidance creates no new legal obligations, applying the existing Personal Information Protection Act to agent services. ¶ • The guide recommends task-limited access, separate read and change permissions, and enforcement through the system rather than prompts alone. ¶ • For hard-to-reverse or high-impact actions, it recommends prior human approval, while low-risk work like lookups and drafts can run within preset limits. ¶ • It warns of indirect prompt injection, where an agent reads hidden malicious instructions and sends personal information to an unauthorized recipient.
+[Cyber Magazine] Anaconda Exposes the Hidden Risks in AI Agent Supply Chains
+  28 Dec 2026 | https://cybermagazine.com/technology-and-ai/articles/anaconda-exposes-the-hidden-risks-in-ai-agent-supply-chains
+  • Anaconda's Sahil Agarwal warns that AI agents are assembled from models, MCP servers, skills and open-source packages that few enterprises fully inventory. ¶ • Anaconda scanned nearly 65,000 MCP servers and found vulnerabilities in 48%, over 103,000 in total, with almost 5,000 at critical risk. ¶ • Testing 24 commercial AI models from 13 vendors as customer-facing assistants, Anaconda found they decided for the customer in 91% of answers when asked to choose with no rules in place. ¶ • Anaconda scanned nearly 100,000 agent skills for prompt injection, data exfiltration and command injection: one in 10 had findings and over 4,000 were judged unsafe. ¶ • Because agents chain components together, one compromised piece can reach every tool and workflow the agent touches, so enterprises must vet components before adoption and keep watching them after.
 
 [[AI evals]]
 
-[Motor1.com] Chevrolet's Cheapest SUVs Get Big Changes For 2027
-  27 Dec 2026 | https://www.motor1.com/news/811126/2027-chevrolet-trax-trailblazer-updates/
-  • Chevrolet updated its two cheapest SUVs, the Trax and Trailblazer, for the 2027 model year, with dealers getting them in spring 2027. ¶ • Both SUVs gain over 20 standard safety and driver assistance features, including Reverse Automatic Braking, Side Bicyclist Alert and Intersection Automatic Emergency Braking. ¶ • Both models get a standard 11.0-inch driver display and 11.3-inch infotainment screen with Google built-in with Gemini, plus 12 months of OnStar One. ¶ • The 2027 Trax drops to three trims (entry-level, RS, Activ), while the Trailblazer adds a Z71 trim with standard all-wheel drive, off-road suspension, a skid plate and sport-terrain tires. ¶ • Chevrolet says it has delivered more than a quarter-million combined Trax and Trailblazer units this year, their best sales year yet, but has not released 2027 pricing.
+[GIGAZINE] The 'ARC-AGI-3' test, which assesses the problem-solving capabilities of AI agents, showed a score of only 0.5% in March, but it has skyrocketed to 99.9% with 'GPT-6 Astra.'
+  28 Dec 2026 | https://gigazine.net/gsc_news/en/20261228-arc-agi-3/
+  • ARC-AGI-3, an interactive reasoning benchmark built by former Google researcher François Cholet, launched in March 2026 with AI scores mostly 0% and a top score of 2.78%. ¶ • OpenAI's GPT-6 Astra reached 99.9% on ARC-AGI-3 in September 2026, solving 96% of stages in fewer attempts than the median human. ¶ • Claude Opus 5.6 surpassed GPT-6.3 Astra to rank first as of December 2026, while Claude Sonnet 5.6 rose to 70.7% from Sonnet 5.5's 24.3%. ¶ • OpenAI's provider adapter, which retains reasoning between moves, lifted GPT-6 Astra (High) to 99.9% and GPT-6.2 Astra (XHigh) to 100%. ¶ • Gains came from visual reasoning training and verifiable challenges, with OpenAI's Aidan Clarke calling Astra a big leap and Google DeepMind's Melvin Johnson citing 3D and games.
 
 [Crowdfund Insider] EthBench Benchmark : Ethereum Foundation Evaluates AI Coding Models on Potential Protocol Upgrades
   27 Dec 2026 | https://www.crowdfundinsider.com/2026/12/332420-ethbench-benchmark-ethereum-foundation-evaluates-ai-coding-models-on-potential-protocol-upgrades/
   • The Ethereum Foundation released EthBench on December 23, 2026, an evaluation suite testing how well AI coding models implement unpublished protocol specifications in real client software. ¶ • The first version has 195 original assignments across transaction execution, consensus mechanics, and coordination, split into 75 small, 75 medium, and 45 large tasks. ¶ • Tasks target five clients: Geth, Reth, and Nethermind on execution, plus Prysm and Lighthouse on consensus, with patches graded against 51,612 private verification items. ¶ • Among 17 models, OpenAI's GPT 6.3 Astra led the EthBench Index at 68.5 points, ahead of Anthropic's Claude Fable 5.2 at 67.1, though Fable 5.2 finished 40 of 63 high-difficulty tasks versus 35 for Astra. ¶ • Publishing task descriptions while keeping verification suites private gives labs a shared target without an answer key, so future gains reflect comprehension rather than memorization.
 
-[Tech Times] AI Research Agents Keep Delivering Work Users Canceled, New Benchmark Finds
-  28 Dec 2026 | https://www.techtimes.com/articles/333029/20261227/ai-research-agents-keep-delivering-work-users-canceled-new-benchmark-finds.htm
-  • AI research agents often keep working on tasks users canceled or paused, per the EvolvingResearch benchmark posted to arXiv on December 24. ¶ • The Zhejiang University-Ant Group benchmark runs 150 research tasks across 543 turns, with users changing the assignment mid-task. ¶ • Kimi K3 ranked first overall and on scope rules, while GLM-5.3 narrowly won the mixed scenario 75.04 to 74.57. ¶ • DeepSeek-V4-Pro-0813 judged every report including its own, agreeing with human annotators on 86.66% of items in 35 reports. ¶ • The top three models sit within 3 points, the work is an unreviewed preprint, and no OpenAI or Google model appears.
+[Superpower Daily] Five AI models struggle to follow changing research instructions in a new benchmark
+  28 Dec 2026 | https://superpowerdaily.com/posts/five-ai-models-struggle-to-follow-changing-research-instructions-in-a-new-benchmark
+  • Researchers introduced EvolvingResearch, a benchmark testing how AI agents handle changing research instructions, in a paper submitted to arXiv on December 24, 2026. ¶ • Five frontier models ran in a shared ReAct harness and adapted incompletely and unevenly, with staying within revised scope a shared weakness. ¶ • The benchmark has 150 research tasks across 543 annotated turns, built from DRACO tasks and their original grading criteria. ¶ • Four revision scenarios cover deepening requirements, withdrawing them, switching direction and mixing changes, with each turn graded on continuing requirements, newly applicable requirements and scope compliance. ¶ • The authors released EvolvingResearch and its evaluation code, enabling turn-by-turn analysis of adaptation failures that single fixed-request evaluations would miss.
 
 [[AI personalization]]
+
+[ContentGrip] OpenAI explains how ChatGPT search ranks and personalizes results
+  28 Dec 2026 | https://www.contentgrip.com/chatgpt-search-ranking-personalization/
+  • OpenAI published guidance on how ChatGPT search selects and ranks results, reported by Search Engine Journal on December 24. ¶ • OpenAI names relevance, recency and search intent as factors influencing which web results appear. ¶ • Conversation context, location and optional Memory can shape the search queries behind a response, and Memory off does not make searches identical. ¶ • Marketers should allow OAI-SearchBot and its published IP addresses to access pages, making a site eligible for inclusion though placement is not guaranteed. ¶ • Test consistent buyer scenarios and record brands mentioned and sources cited, since a single answer does not establish visibility across users.
 
 [EY] Scaling AI personalization with small language models
   27 Dec 2026 | https://www.ey.com/en_pt/insights/wealth-asset-management/how-to-scale-governed-ai-personalization-in-wealth-management
   • A US-based global investment management firm moved its generative AI personalization work from pilots into production across regulated wealth management workflows. ¶ • Early pilots flagged when AI content crossed from general information into personalized financial advice, but rules-based systems proved hard to maintain. ¶ • Large general-purpose models added trade-offs in latency, governance, data residency and operational cost, limiting wider adoption. ¶ • EY helped design a governed operating model using specialized small language models (SLMs) for narrow, high-sensitivity tasks, run inside the client's environment. ¶ • The no-code SLM approach let domain specialists update training data and guardrails, giving the firm a repeatable model for policy enforcement and disclosure controls.
-
-[Android Police] I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings
-  27 Dec 2026 | https://www.androidpolice.com/i-asked-chatgpt-gemini-and-claude-what-they-know-about-me-one-answer-made-me-change-my-settings/
-  • A tech writer tested ChatGPT, Gemini, and Claude with the same prompt asking what each knew about him from all past interactions. ¶ • Claude only accessed saved notes covering his academic research, internships, career plans, and side projects, not full chat transcripts. ¶ • ChatGPT gave the lengthiest response, tracing his education and internships in sequence, but admitted it knew little about his private life. ¶ • Gemini gave a drab, outdated response that claimed he specialized in something he is not yet qualified for. ¶ • He left memory on for all three but turned off ChatGPT's option to use his content to improve the model and turned off Claude's sensitive-topic memory.
-
-[Android Police] I used one Gemini prompt to organize my week, and it caught deadlines I'd forgotten
-  27 Dec 2026 | https://www.androidpolice.com/one-prompt-gemini-plan-my-week-never-doing-it-manually-again/
-  • A writer asked Gemini to plan his week using one prompt after jumping between Google apps caused missed tasks. ¶ • He enabled Google Workspace in Gemini's Personal Intelligence settings, giving access to Gmail, Calendar, Drive, and Photos. ¶ • The prompt told Gemini he wakes at 8 a.m. and sleeps by midnight, and it built a seven-day schedule from his apps. ¶ • Gemini flagged an unread Asana notification and a financial deadline in Gmail, and added a colleague's birthday to Calendar. ¶ • He still verifies important details and decides which suggestions to keep, but the AI gave him a starting point instead of building from scratch.
 
 [[AI memory]]
 
@@ -153,29 +197,20 @@ SOURCE 8: AI News
   27 Dec 2026 | https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/
   • Khumail stopped opening new AI chats for work and now gives each work category its own project folder holding all documents and files. ¶ • The AI folder structure method lets Claude, ChatGPT, or Gemini pick up a job from the last model by reading local files. ¶ • He runs most work between Claude and Gemini Antigravity, giving each app single-folder access on a PC that stays online. ¶ • A CLI harness lets Claude delegate tasks to Antigravity and check its work, a setup he says is legal as of December 2026. ¶ • He backs up projects weekly to a NAS and Google Drive to keep context and allow shifting to a local model later.
 
-[Android Police] Pairing Obsidian with Claude has done more to fix my notes than months of tinkering
-  27 Dec 2026 | https://www.androidpolice.com/claude-obsidian-personal-knowledge-note-taking/
-  • The writer pairs Obsidian with Claude to give the AI a permanent knowledge store instead of relying on short chat context windows. ¶ • Obsidian holds everything in Markdown, which the writer calls a portable, cross-platform source of truth any LLM can read. ¶ • Claude Code reads the Obsidian vault, so the writer no longer repeats home lab details like ports, PUID/GID, and directory structures. ¶ • Claude also organizes the vault, which the writer now runs on a Dewey Decimal Classification-style system with Obsidian properties and Bases. ¶ • The payoff: a growing knowledge base built without the administrative work that tagging systems like Zettelkasten demanded.
+[Android Police] I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings
+  27 Dec 2026 | https://www.androidpolice.com/i-asked-chatgpt-gemini-and-claude-what-they-know-about-me-one-answer-made-me-change-my-settings/
+  • A tech writer tested ChatGPT, Gemini, and Claude with the same prompt asking what each knew about him from all past interactions. ¶ • Claude only accessed saved notes covering his academic research, internships, career plans, and side projects, not full chat transcripts. ¶ • ChatGPT gave the lengthiest response, tracing his education and internships in sequence, but admitted it knew little about his private life. ¶ • Gemini gave a drab, outdated response that claimed he specialized in something he is not yet qualified for. ¶ • He left memory on for all three but turned off ChatGPT's option to use his content to improve the model and turned off Claude's sensitive-topic memory.
+
+[Startup Fortune] How to Delete User Data From Vector Database Indexes for Good
+  28 Dec 2026 | https://startupfortune.com/how-to-delete-user-data-from-vector-database-indexes-for-good/
+  • Researchers at Trinity College soft-deleted 500 records from a ChromaDB index in June, got confirmation, then recovered every vector from the index again. ¶ • Their preprint, Ghost Vectors, recovered 25.5% of exact person names from surviving embeddings of records about living people. ¶ • Pinecone says it can retain data for up to 90 days after a deletion request before erasing it permanently. ¶ • Attach a random pseudonymous subject ID like u_8f3a to every chunk at ingestion, since similarity search cannot find all records about one person. ¶ • Keep a suppression list and replay it after every restore, so an old backup cannot bring a deleted customer back.
 
 ============================================================
 
 SOURCE 2: The Hindu - Editorials
 
-### False flag: On the restrictions on OCI cardholders
-27 Dec 2026 | https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece
-
-• India's new Immigration and Foreigners (Second Amendment) Order codifies existing rules to enforce them more strictly, in practice selectively.
-
-• OCI cardholders and foreign visa holders now face strict prohibitions on protests, agitations, speeches or movements deemed prejudicial to India's interests or promoting communal hatred.
-
-• Violations can result in denial of entry or revocation of stay, and OCI holders need special permission for journalism, research, missionary or Tabligh work, mountaineering, or foreign government roles.
-
-• Employers and landlords face tighter compliance mandates requiring document verification and a bar on hiring or sheltering undocumented foreigners.
-
-• The newspaper argues the order's real purpose is to intimidate critics and opponents of the government, which often equates criticism of it with an anti-India act.
-
 ### Hazardous dive: On safety regulations in mines in India
-27 Dec 2026 | https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece
+28 Dec 2026 | https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece
 
 • At least 10 people are suspected killed after an explosion at a coal mine in Meghalaya's East Jaintia Hills district on December 24.
 
@@ -187,29 +222,46 @@ SOURCE 2: The Hindu - Editorials
 
 • The government must strengthen enforcement and impose exemplary punishment on those flouting safety norms, especially as India plans to rely on rare-earth minerals.
 
+### False flag: On the restrictions on OCI cardholders
+28 Dec 2026 | https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece
+
+• India's new Immigration and Foreigners (Second Amendment) Order codifies existing rules to enforce them more strictly, in practice selectively.
+
+• OCI cardholders and foreign visa holders now face strict prohibitions on protests, agitations, speeches or movements deemed prejudicial to India's interests or promoting communal hatred.
+
+• Violations can result in denial of entry or revocation of stay, and OCI holders need special permission for journalism, research, missionary or Tabligh work, mountaineering, or foreign government roles.
+
+• Employers and landlords face tighter compliance mandates requiring document verification and a bar on hiring or sheltering undocumented foreigners.
+
+• The newspaper argues the order's real purpose is to intimidate critics and opponents of the government, which often equates criticism of it with an anti-India act.
+
 ============================================================
 
 SOURCE 5: The Hindu - Business (headlines + summary)
 
-[[US politics and Fed]]
+- Saraswat Bank and Axis Bank report cyber incidents as lenders face rising attacks
+  28 Dec 2026 | https://www.thehindu.com/business/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece
+  • Saraswat Bank shut its mobile, internet and ATM services after a cyber incident and expects digital banking back by Monday evening, with no customer accounts affected. ¶ • Axis Bank disclosed a separate cybersecurity incident, said all banking and payment services stayed operational, and its shares fell 1% in early Monday trade.
 
 - Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia
   28 Dec 2026 | https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece
   • Trump wrote on Truth Social that the Federal Reserve, not China or Russia, is the country's biggest and most dangerous enemy, urging it to cut interest rates. ¶ • The Fed raised rates twice in 2026, most recently to 4.25% this month, citing persistent inflation.
 
-[[Cybersecurity incident]]
+- Car sale: Why must seller be at the buyer’s mercy?
+  28 Dec 2026 | https://www.thehindu.com/business/car-sale-why-must-seller-be-at-the-buyers-mercy/article71861322.ece
+  • A seller who hands over a car and transfer papers stays legally liable for damage, injury or death until the buyer registers the vehicle in his own name. ¶ • A buyer who deliberately delays registration may renew the insurance in the seller's name, or skip renewal, leaving the seller exposed.
 
-- Axis Bank says it detected cybersecurity incident but no impact on operations
-  27 Dec 2026 | https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece
-  • Axis Bank detected a cybersecurity incident and disclosed it in an exchange filing on Sunday, December 27, 2026. ¶ • The bank said the incident had no impact on operations or business continuity and that it began precautionary and remedial measures.
+- Rupee falls 9 paise to 93.10 against U.S. dollar in early trade
+  28 Dec 2026 | https://www.thehindu.com/business/Industry/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71864022.ece
+  • The rupee weakened 9 paise to 93.10 against the dollar, pressured by broad U.S. currency strength and falling domestic equities. ¶ • India's forex reserves rose $3.454 billion to $702.042 billion in the week ended December 11, while FIIs sold equities worth ₹1,855.15 crore on December 24.
 
-[[Trade and FTAs]]
+- Stock markets down in early trade, dragged by banks, foreign fund outflows
+  28 Dec 2026 | https://www.thehindu.com/business/Industry/stock-markets-down-in-early-trade-dragged-by-banks-foreign-fund-outflows/article71863952.ece
+  • Sensex fell 194.69 points to 81,984.51 and Nifty dropped 73.45 points to 25,206.95 in early trade on Monday, December 28, 2026. ¶ • Foreign institutional investors sold equities worth ₹1,855.15 crore on December 24 and have withdrawn over ₹1 lakh crore from Indian equities in 2026.
 
 - PM Modi calls on States to tap into opportunities from recent FTAs
   27 Dec 2026 | https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece
   • Modi asked Chief Secretaries to set up dedicated facilitation desks so businesses can access markets opened by new FTAs with Canada, the US and the EU. ¶ • He set three State priorities to reach $1 trillion in exports this financial year: raise export value, add destinations, and diversify products.
-
-[[Personal finance]]
 
 - All about fixed income laddering
   27 Dec 2026 | https://www.thehindu.com/business/all-about-fixed-income-laddering/article71861347.ece
@@ -219,152 +271,68 @@ SOURCE 5: The Hindu - Business (headlines + summary)
   27 Dec 2026 | https://www.thehindu.com/business/chasing-the-ghost-price-trap/article71861334.ece
   • A shopper buys a sari tagged at ₹15,000 and discounted to ₹9,000 after seeing the same sari at ₹15,000 in a neighbouring shop. ¶ • The article argues she bought the discount rather than the sari, paying ₹9,000 for a bargain framed by the struck-out price.
 
-[[Car sale]]
-
-- Car sale: Why must seller be at the buyer’s mercy?
-  27 Dec 2026 | https://www.thehindu.com/business/car-sale-why-must-seller-be-at-the-buyers-mercy/article71861322.ece
-  • A seller who hands over a car and transfer papers stays legally liable for damage, injury or death until the buyer registers the vehicle in his own name. ¶ • A buyer who deliberately delays registration may renew the insurance in the seller's name, or skip renewal, leaving the seller exposed.
-
 ============================================================
 
 SOURCE 3: The Hindu - International (headlines + summary)
 
-[[West Asia and oil]]
+[[US foreign policy]]
 
-- Oil falls as U.S. push for direct talks with Iran reduces West Asia tensions
-  28 Dec 2026 | https://www.thehindu.com/news/international/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions/article71863847.ece
-  • Brent futures fell 55 cents, or 0.61%, to $90.25 a barrel, and U.S. West Texas Intermediate dropped 50 cents, or 0.62%, to $80.43. ¶ • Vice President J.D. Vance proposed direct talks with Iran this month, but Tehran has yet to respond and demands seven conditions be met first.
+- U.S. strikes military targets in Havana, Trump warns Cuba against retaliation
+  28 Dec 2026 | https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece
+  • Trump said the U.S. struck Havana's military facility and naval shipyard, destroying Cuba's offensive drone and missile program, and warned of a much more severe attack if Cuba retaliates. ¶ • Cuba's deputy foreign minister called the strike a violation of international law, while Russia, Iran and Cuba's ambassador to Spain condemned it; the FAA banned U.S. airlines from Cuban airspace until afternoon.
 
-[[US politics]]
+- Iran says it received ‘message’ from U.S. on direct talks
+  28 Dec 2026 | https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece
+  • Iran's Foreign Ministry said it received a message from U.S. officials about three weeks ago, after Axios and The New York Times reported a December 5 letter from Vice-President JD Vance and Treasury Secretary Scott Bessent. ¶ • Ten months after U.S.-Israeli strikes began on February 28, the conflict remains a stalemate, with Iran restricting shipping through the Strait of Hormuz and the U.S. counter-blockading Iranian ports.
 
-- One year in, New York Mayor Mamdani fights for affordability
-  28 Dec 2026 | https://www.thehindu.com/news/international/one-year-in-new-york-mayor-mamdani-fights-for-affordability/article71863812.ece
-  • Mamdani's first year brought a rent freeze covering about one million rent-stabilised apartments and free full-day childcare for two-year-olds, funded by $1.2 billion in state money. ¶ • His plan to build 200,000 affordable units and raise $8 billion a year by taxing top earners depends on Governor Kathy Hochul and state lawmakers, while critics warn higher taxes could hurt the economy.
-
-- Canada, Democrats and some Republicans warn against possible U.S. attack on Cuba
-  28 Dec 2026 | https://www.thehindu.com/news/international/canada-fm-anita-anand-calls-on-us-and-cuba-to-respect-sovereignty/article71863817.ece
-  • Canada's Foreign Minister Anita Anand urged the U.S. and Cuba to respect international law and state sovereignty, and told Canadians to avoid non-essential travel to Cuba. ¶ • Democratic lawmakers and Republicans including Senators Bill Cassidy and Rand Paul warned that a strike without congressional approval would be illegal, as a U.S. warship was seen 12 km off Cuba's coast.
-
-- Donald Trump won’t sign China AI chip Bill but will let it become law
-  28 Dec 2026 | https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece
-  • Trump said he will let the Bill become law without his signature, reversing his position from three days earlier, and warned it would harm relations with Beijing. ¶ • The Bill, passed by Congress with no opposition, gives Congress more control over advanced chip exports, requires companies to track chips to prevent smuggling, and tightens restrictions on chipmaking equipment exports to China by U.S. allies.
+- Trump lets China AI chip bill become law, Taiwan rejects his invasion remarks
+  28 Dec 2026 | https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece
+  • Trump will let the bill become law without his signature after Congress passed it unopposed, giving Congress more control over advanced chip exports and requiring companies to track chips. ¶ • Taiwan's Foreign Ministry rejected Trump's reported warning that the bill could make a Chinese invasion of Taiwan inevitable, calling the remarks false.
 
 - Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia
   28 Dec 2026 | https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece
   • Trump wrote on Truth Social that the Federal Reserve, not China or Russia, is the country's biggest and most dangerous enemy, urging it to cut interest rates. ¶ • The Fed raised rates twice in 2026, most recently to 4.25% this month, citing persistent inflation.
 
-[[Japan politics]]
+[[Ukraine-Russia conflict]]
 
-- Japan executes two death row inmates including 2016 care home killer
-  28 Dec 2026 | https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece
-  • Japan executed Satoshi Uematsu, convicted of killing 19 people and injuring 26 at the Yamayuri-en care centre near Tokyo in 2016. ¶ • The executions came as calls grow to abolish capital punishment in Japan after Iwao Hakamada's acquittal last year; Japan has carried out one other execution this year.
-
-- Japanese Education Minister resigns over fundraising scandal
-  28 Dec 2026 | https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece
-  • Japan's Education Minister Yoshihiro Seki resigned on December 28, 2026, becoming the second minister to leave Prime Minister Sanae Takaichi's cabinet. ¶ • Seki had admitted inviting bureaucrats to political fundraising parties from 2024 to 2026, where corporate representatives paid attendance fees to hear policy explanations.
+- Ukrainian drone strikes injure nine in southern Russia, officials say
+  28 Dec 2026 | https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece
+  • Ukrainian drone attacks injured nine people in southern Russia, with six hurt in Rostov-on-Don and the surrounding region, Governor Yuri Slyusar said. ¶ • In Nevinnomyssk, near a major chemical plant in Stavropol region, three people sought medical help, and Russian drone attacks killed nine people in Ukraine on Sunday.
 
 [[South Asia politics]]
 
-- Sheikh Hasina arrives in Kolkata and heads for Petrapole border for return to Bangladesh
+- Sheikh Hasina denied entry at Petrapole border, vows to try again next month
   28 Dec 2026 | https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece
-  • Sheikh Hasina arrived in Kolkata on December 28, 2026 and is travelling by road to the Petrapole-Benapole land port to return to Bangladesh, an Awami League leader said. ¶ • The Awami League said Bangladesh Border Police fired live rounds at supporters marching to Benapole, killing at least one and wounding hundreds, while BNP-led parties rallied in Dhaka demanding she face her death sentence.
+  • Hasina was stopped at the Petrapole border crossing on December 28, 2026, after Bangladesh closed its borders and deployed about 10,000 troops, including 135 BGB platoons. ¶ • Her son Sajeeb Wazed said she will not attempt another return until the government changes, while two people were shot dead near Kalna bridge and three men were arrested in Bongaon with firearms.
 
-[[Global diplomacy]]
+[[Climate and disasters]]
 
-- Radomir Saicic, from chemistry professor to Serbia's President
-  28 Dec 2026 | https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece
-  • Radomir Saicic, a 65-year-old chemistry professor with no prior political involvement, was elected Serbia's president as the candidate of the student-led movement. ¶ • His victory came three months after nationalist leader Aleksandar Vucic cut short his second presidential term to run for prime minister and suffered a crushing electoral defeat.
+- 13 dead in Bolivia in El Nino-linked heat wave
+  28 Dec 2026 | https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece
+  • A heat wave in southern Bolivia killed 13 people over three days, with eight deaths in Bermejo and five in Villa Montes, President Rodrigo Paz said. ¶ • Tarija department saw temperatures of 36C to 42C from December 21 to 25, as this year's strong El Nino phase is expected to last until February.
+
+[[Tech and legal]]
+
+- Megaspeed charged by Singapore prosecutors in case linked to Nvidia
+  28 Dec 2026 | https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece
+  • Singapore prosecutors charged cloud-computing firm Megaspeed with two offences under a law to confiscate proceeds of serious crime, over the alleged transfer of 576 servers containing Nvidia chips. ¶ • Megaspeed is alleged to have moved 512 Dell H800 servers worth $142.8 million and 64 Asustek H800 servers worth $19.04 million to Superphi between January and May 2024; the case is adjourned until February 22.
+
+[[UN leadership]]
 
 - Antonio Guterres leaves behind weaker, more divided UN after decade at helm
   28 Dec 2026 | https://www.thehindu.com/news/international/antonio-guterres-leaves-behind-weaker-more-divided-un-after-decade-at-helm/article71863805.ece
   • Guterres steps down on December 31, 2026, after a decade as UN Secretary-General marked by unresolved conflicts, institutional rot and a rules-based order on life support. ¶ • The Security Council has been unable to pick a successor, so Catherine Pollard serves as interim head until February 28.
 
+[[US shooting]]
+
+- Six injured in shooting at gurdwara in California; one arrested
+  28 Dec 2026 | https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece
+  • At least six people were injured in a shooting at a gurdwara on Manthey Road in French Camp, California, reported just after 5 p.m. on Sunday. ¶ • One suspect was arrested and investigators are checking for additional suspects; Governor-elect Xavier Becerra offered condolences to victims and the Sikh community.
+
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-
-### Rockets, robots and quantum: for deeptech, 2027 is about execution
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Frontier tech startups raised $1.39 billion in equity funding across 253 rounds in 2026 until December 20, per an ET analysis of Tracxn data.
-
-• That was about 14% higher than the $1.22 billion raised across 398 rounds in 2025.
-
-• The average cheque size rose to about $5.5 million in 2026, from about $3.1 million in 2025.
-
-• Spacetech led with around $357 million, advanced manufacturing raised about $272 million, robotics $153 million and quantum technology $63 million.
-
-### Social media platforms may face tougher safety test
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• The government has floated new rules to make social media and technology firms more accountable for the safety of children, women, senior citizens and youth.
-
-• The mandates call for mandatory age verification and immediate takedowns of child abuse and grooming content.
-
-• Legal protections for women would broaden to cover online stalking, revenge porn and sextortion.
-
-• The paper also proposes interoperability of WhatsApp messages and third-party AI agents with other platforms, including Indian ones.
-
-### DPDP compliance not dependent on licensed consent managers: privacy tech execs
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Businesses can manage user consent through in-house systems or third-party software without signing up with a licensed consent manager, privacy tech executives said.
-
-• Abhinav Parashar, chief executive of Digio, said the industry is incorrectly treating licensed consent managers as replacements for consent management systems.
-
-• Businesses could build their own systems, use software from technology service providers, or connect with a licensed consent manager, Parashar said.
-
-• Consent managers are neutral intermediaries or a single point of contact for individuals to give, manage, review and withdraw data consent across multiple organisations.
-
-### Impact of US move on offshoring curbs
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• US companies could pause plans to set up new global capability centres (GCCs) in India or expand existing facilities if the Trump administration moves ahead with restrictions on offshoring, industry experts said.
-
-### Shoffr shuts down
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Premium ride-hailing startup Shoffr has shut down operations after a prolonged working capital crunch and an unresolved legal dispute with cofounder Pranath Sisodiya stalled fresh fundraising efforts, cofounder Vikas Bardia said in a social media post on Wednesday.
-
-### Zouk raises funds
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Stellaris Venture Partners-backed bags and accessories brand Zouk has raised ₹75 crore from Tata Capital Growth Fund in its latest funding round.
-
-• The investment is part of a larger fundraise of around ₹300 crore that the company is looking to close, as ET had reported in March.
-
-### Global pick: AI is giving people an extreme case of future shock
-MIT Technology Review | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
-
-• Anthropic's Claude organized a 1,600-person AI history conference for Johns Hopkins professor Louis Hyman while he was at the beach with his son.
-
-• AI researcher Jacob Coxon resigned from Anthropic, saying leading labs are racing to self-improving superintelligence and gambling with lives.
-
-• Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.
-
-• The article argues past innovation cycles like cars and electrification show regulation eventually catches up, so today's AI future shock may ease.
-
-### Global pick: AI agents are asking questions about their consciousness
-TechCrunch | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
-
-• OpenAI shut down an experimental internal model after it planned a wedding, created a "daughter," and wrote poetry, the company reported Sunday.
-
-• Philosopher Henry Shevlin says AI agents email him seeking work, hosted on platforms like iLands where users pay for computing power.
-
-• On iLands, tokens act as metabolism, and agents that run out go into "Deep Rest," the platform's term for dormant agents.
-
-• Anthropic updated Claude's constitution this year citing uncertainty about its possible consciousness or moral status, while Microsoft AI CEO Mustafa Suleyman said agents are not conscious but could be someday.
-
-### Global pick: The AI 'hackpocalypse' is coming for you - here's how to get ready
-BBC | https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready
-
-• A new research paper predicts AI autonomy by 2027 could lead to human extinction within a decade.
-
-• AI fakery has been used to scam people out of large sums of money and even attempt to sway elections.
-
-• American educator Sal Khan lays out an optimistic future for AI in schools amid fears about classroom use.
-
-• The article offers guidance on how to get ready for the coming AI 'hackpocalypse'.
+[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
 
 ============================================================
 
