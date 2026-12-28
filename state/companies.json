@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-28"
  },
  "starlink": {
   "name": "Starlink",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-28"
  },
  "godigit": {
   "name": "Go Digit",
@@ -32196,6 +32196,20 @@
   "name": "Saraswat Bank",
   "sector": "Banking",
   "description": "Indian urban cooperative bank whose digital banking services were hit by a cyber incident.",
+  "first_added": "2026-12-28",
+  "last_mentioned": "2026-12-28"
+ },
+ "irregular": {
+  "name": "Irregular",
+  "sector": "AI security",
+  "description": "Startup building defences and controls for autonomous AI systems.",
+  "first_added": "2026-12-28",
+  "last_mentioned": "2026-12-28"
+ },
+ "meinstein": {
+  "name": "mEinstein",
+  "sector": "AI",
+  "description": "Developer of a mobile-native edge consumer AI operating system keeping data on-device.",
   "first_added": "2026-12-28",
   "last_mentioned": "2026-12-28"
  }
