@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "starlink": {
   "name": "Starlink",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "walmart": {
   "name": "Walmart",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -501,7 +501,7 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "naukri": {
   "name": "Naukri",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "godigit": {
   "name": "Go Digit",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-29"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -2062,7 +2062,7 @@
   "sector": "E-commerce",
   "description": "Parent company of quick-commerce platform Blinkit.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "bernstein": {
   "name": "Bernstein",
@@ -2321,7 +2321,7 @@
   "sector": "Ports",
   "description": "Runs Kandla port; pitching it as a hub for green fuels and shipbuilding.",
   "first_added": "2026-10-11",
-  "last_mentioned": "2026-10-22"
+  "last_mentioned": "2026-12-29"
  },
  "sebi": {
   "name": "SEBI",
@@ -2636,7 +2636,7 @@
   "sector": "Banking",
   "description": "Global bank; its Asia Pacific insurance arm holds 26% of Canara HSBC Life Insurance.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-29"
  },
  "ubs": {
   "name": "UBS",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "accenture": {
   "name": "Accenture",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3154,7 +3154,7 @@
   "sector": "Banking",
   "description": "Private sector bank; among the Sensex laggards on Monday.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "karnatakaplantersassociation": {
   "name": "Karnataka Planters' Association",
@@ -3273,7 +3273,7 @@
   "sector": "AI",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "gartner": {
   "name": "Gartner",
@@ -3462,14 +3462,14 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "swiggy": {
   "name": "Swiggy",
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-29"
  },
  "cdot": {
   "name": "C-DoT",
@@ -3728,7 +3728,7 @@
   "sector": "AI research",
   "description": "Google's AI research unit; builds the Gemma and Gemini model families and on-device scam detection tools.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "palantir": {
   "name": "Palantir",
@@ -4155,7 +4155,7 @@
   "sector": "AI",
   "description": "Anthropic's AI assistant, adopted by GovTech Singapore and 15 federal agencies.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "claudecode": {
   "name": "Claude Code",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5317,7 +5317,7 @@
   "sector": "AI",
   "description": "French AI company that released Timestral, a family of time-series foundation models running on standard CPUs.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-29"
  },
  "mckinsey": {
   "name": "McKinsey",
@@ -10287,7 +10287,7 @@
   "sector": "Central bank",
   "description": "US central bank whose meeting and rate expectations moved markets.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-29"
  },
  "fomc": {
   "name": "FOMC",
@@ -10378,7 +10378,7 @@
   "sector": "Consumer internet",
   "description": "Zomato's going-out and dining business; faces medium-to-high risk from AI shopping agents.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "deepindergoyal": {
   "name": "Deepinder Goyal",
@@ -11029,7 +11029,7 @@
   "sector": "Engineering",
   "description": "Indian engineering and construction major; Q2 profit rose 33% to Rs 5,202 crore.",
   "first_added": "2026-10-28",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-29"
  },
  "maruti": {
   "name": "Maruti",
@@ -11715,7 +11715,7 @@
   "sector": "Data centres",
   "description": "L&T's digital infrastructure business building a 52 MW data centre in Chennai.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2026-12-29"
  },
  "ltm": {
   "name": "LTM",
@@ -18302,7 +18302,7 @@
   "sector": "Airlines",
   "description": "Indian airline whose board will consider a fundraising proposal on November 18 amid weak market share.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-29"
  },
  "nammayatri": {
   "name": "Namma Yatri",
@@ -21732,7 +21732,7 @@
   "sector": "Industrial machinery",
   "description": "Indian pump maker; won part of a Rs 366 crore order from Dangote refinery in Nigeria.",
   "first_added": "2026-11-22",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-29"
  },
  "kirloskarebarapumps": {
   "name": "Kirloskar Ebara Pumps",
@@ -22236,7 +22236,7 @@
   "sector": "Internet",
   "description": "South Korean internet portal and search company.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "vodafone": {
   "name": "Vodafone",
@@ -23678,7 +23678,7 @@
   "sector": "Banking",
   "description": "US bank that more than doubled its iShares Bitcoin Trust stake to about $2.4 billion.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-29"
  },
  "agnicai": {
   "name": "Agnic.AI",
@@ -24434,7 +24434,7 @@
   "sector": "Venture capital",
   "description": "US startup accelerator; among Groww's early investors selling stakes after its debut.",
   "first_added": "2026-11-27",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "activate": {
   "name": "Activate",
@@ -25358,7 +25358,7 @@
   "sector": "AI",
   "description": "Perplexity's AI shopping agent; subject of an Amazon lawsuit.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-29"
  },
  "facebookmarketplace": {
   "name": "Facebook Marketplace",
@@ -27766,7 +27766,7 @@
   "sector": "Cloud computing",
   "description": "Cloud platform for frontend and web developers.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2026-12-29"
  },
  "linear": {
   "name": "Linear",
@@ -29712,7 +29712,7 @@
   "sector": "AI",
   "description": "Open-source LLM observability platform founded in 2023; acquired by ClickHouse this year.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-29"
  },
  "evidentlyai": {
   "name": "Evidently AI",
@@ -29754,7 +29754,7 @@
   "sector": "AI",
   "description": "AI company releasing open-weight speech recognition models Transcribe 2.0 and a 450M Nano version.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-29"
  },
  "xagesecurity": {
   "name": "Xage Security",
@@ -29817,7 +29817,7 @@
   "sector": "AI",
   "description": "South Korean AI assistant company competing with Meta's Muse.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "aikidosecurity": {
   "name": "Aikido Security",
@@ -32036,7 +32036,7 @@
   "sector": "Defence aerospace",
   "description": "British engine maker; with Reliance seeking land in Andhra Pradesh for a fighter jet engine hub.",
   "first_added": "2026-12-27",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "mexc": {
   "name": "MEXC",
@@ -32197,7 +32197,7 @@
   "sector": "Banking",
   "description": "Indian urban cooperative bank whose digital banking services were hit by a cyber incident.",
   "first_added": "2026-12-28",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-29"
  },
  "irregular": {
   "name": "Irregular",
@@ -32212,5 +32212,96 @@
   "description": "Developer of a mobile-native edge consumer AI operating system keeping data on-device.",
   "first_added": "2026-12-28",
   "last_mentioned": "2026-12-28"
+ },
+ "renergydynamics": {
+  "name": "REnergy Dynamics",
+  "sector": "Bioenergy",
+  "description": "Firm expanding Napier grass cultivation for Reliance to support compressed biogas production at the Nagothane plant.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "prataptechnocrats": {
+  "name": "Pratap Technocrats",
+  "sector": "Telecom infrastructure",
+  "description": "Indian telecom infrastructure firm partnering Tejas Networks to deploy routers across BharatNet Phase III packages.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "zwayamdigital": {
+  "name": "Zwayam Digital",
+  "sector": "HR tech",
+  "description": "Info Edge subsidiary providing recruitment software; suffered unauthorised access to systems and platform data.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "mtgox": {
+  "name": "Mt. Gox",
+  "sector": "Crypto exchange",
+  "description": "Defunct Japanese bitcoin exchange moving 34,358 BTC to fresh wallets as part of creditor repayments.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "freebuff": {
+  "name": "Freebuff",
+  "sector": "AI",
+  "description": "Y Combinator-backed startup offering a free ad-supported AI assistant and coding agent; raised $15 million total.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "n8n": {
+  "name": "n8n",
+  "sector": "Software automation",
+  "description": "Workflow automation company whose n8n Labs built Nod, an open source personal AI agent without workflows.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "bbva": {
+  "name": "BBVA",
+  "sector": "Banking",
+  "description": "Spanish bank barring customers from giving AI agents their bank passwords under contract changes from February 2027.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "jpmorganchase": {
+  "name": "JPMorgan Chase",
+  "sector": "Banking",
+  "description": "US bank that added clauses holding customers liable for losses caused by authorised AI agents.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "reinsecurity": {
+  "name": "Rein Security",
+  "sector": "Cybersecurity",
+  "description": "Security firm that reported Amazon's Health AI obeyed planted memories as if they were operator instructions.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "futureagi": {
+  "name": "Future AGI",
+  "sector": "AI tooling",
+  "description": "Open source platform that traces, evaluates and simulates AI agents to improve them, self-hosted under Apache licence.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "essar": {
+  "name": "Essar",
+  "sector": "Ports and infrastructure",
+  "description": "Essar Multicargo Terminal Kandla signed a 30-year concession for a Rs 2,276 crore cargo terminal at Tuna Tekra.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "epigral": {
+  "name": "Epigral",
+  "sector": "Specialty chemicals",
+  "description": "Indian chemical maker planning a Rs 1,500 crore project on about 100 acres, targeting commissioning around FY30.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
+ },
+ "kirloskarindustries": {
+  "name": "Kirloskar Industries",
+  "sector": "Engineering",
+  "description": "Holds 23.91% of Kirloskar Brothers and opposes reappointing Sanjay Kirloskar as managing director.",
+  "first_added": "2026-12-29",
+  "last_mentioned": "2026-12-29"
  }
 }
