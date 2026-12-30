@@ -144,7 +144,7 @@
   "sector": "Space aerospace",
   "description": "Rocket launch and satellite company; parent of Starlink broadband service.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-30"
  },
  "reliancejio": {
   "name": "Reliance Jio",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "walmart": {
   "name": "Walmart",
@@ -200,7 +200,7 @@
   "sector": "E-commerce",
   "description": "Online fashion retailer owned by Flipkart; former CEO Mukesh Bansal among ESOP petitioners.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-30"
  },
  "accel": {
   "name": "Accel",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -501,21 +501,21 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "naukri": {
   "name": "Naukri",
   "sector": "Job portal",
   "description": "India's largest job listing platform publishing monthly hiring data through its JobSpeak report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-23"
+  "last_mentioned": "2026-12-30"
  },
  "tejasnetworks": {
   "name": "Tejas Networks",
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "godigit": {
   "name": "Go Digit",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -683,7 +683,7 @@
   "sector": "Quick commerce",
   "description": "Ranked fourth in product availability at 82.5%, per Bernstein.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-30"
  },
  "criteo": {
   "name": "Criteo",
@@ -781,7 +781,7 @@
   "sector": "Matchmaking",
   "description": "Info Edge's matrimony platform; Q2 billings rose 18.4% to Rs 39.7 crore.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-30"
  },
  "99acres": {
   "name": "99acres",
@@ -830,7 +830,7 @@
   "sector": "Consumer electronics",
   "description": "Smartphone maker offering the T5x at Rs 24,999 during Flipkart's sale.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-30"
  },
  "meesho": {
   "name": "Meesho",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1012,7 +1012,7 @@
   "sector": "Aviation",
   "description": "India's largest airline; raised domestic fuel surcharges 37-50%.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-30"
  },
  "paytmpaymentsbank": {
   "name": "Paytm Payments Bank",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1201,7 +1201,7 @@
   "sector": "Stock exchange",
   "description": "National Stock Exchange; listed on 24 September at Rs 1,785 per share.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-30"
  },
  "ntpcgreenenergy": {
   "name": "NTPC Green Energy",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-30"
  },
  "adobe": {
   "name": "Adobe",
@@ -2062,7 +2062,7 @@
   "sector": "E-commerce",
   "description": "Parent company of quick-commerce platform Blinkit.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "bernstein": {
   "name": "Bernstein",
@@ -2601,7 +2601,7 @@
   "sector": "Manufacturing",
   "description": "Metal injection moulding firm; cited as a peer for Aditya Infotech.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-12"
+  "last_mentioned": "2026-12-30"
  },
  "prudent": {
   "name": "Prudent Corp",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "accenture": {
   "name": "Accenture",
@@ -2804,7 +2804,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-30"
  },
  "dragos": {
   "name": "Dragos",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -2972,7 +2972,7 @@
   "sector": "Banking",
   "description": "State Bank of India; bought ITC shares in the block deal where GQG sold its stake.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-30"
  },
  "aramco": {
   "name": "Aramco",
@@ -2986,7 +2986,7 @@
   "sector": "Aerospace",
   "description": "French aerospace firm; its Ardiden 1H1 engine is produced under licence by HAL as the Shakti.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-10-12"
+  "last_mentioned": "2026-12-30"
  },
  "welspun": {
   "name": "Welspun Corp",
@@ -3245,7 +3245,7 @@
   "sector": "Holding company",
   "description": "Holding company controlling the Tata group; reportedly in early talks with banks about a potential listing.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-30"
  },
  "birlasoft": {
   "name": "Birlasoft",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -3770,7 +3770,7 @@
   "sector": "Automotive",
   "description": "Korean automaker group investing $15.5 billion in India through 2032 for manufacturing and R&D.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-14"
+  "last_mentioned": "2026-12-30"
  },
  "tatapower": {
   "name": "Tata Power",
@@ -4673,7 +4673,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm using OpenAI models to reverse engineer malware in hours instead of weeks.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-30"
  },
  "oxylabs": {
   "name": "Oxylabs",
@@ -5590,7 +5590,7 @@
   "sector": "AI",
   "description": "Chinese AI lab that released the DeepSeek-V4.1-Flash-1017 model and search APIs.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-30"
  },
  "amazonconnect": {
   "name": "Amazon Connect",
@@ -6346,7 +6346,7 @@
   "sector": "Social media",
   "description": "Platform where Trump wrote that France must close its borders fast.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2026-12-30"
  },
  "usmidterms": {
   "name": "US midterms",
@@ -7074,7 +7074,7 @@
   "sector": "Cloud computing",
   "description": "Amazon's cloud unit; launched the open-source TorchNeuron tool for its Trainium chips.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-30"
  },
  "trainium": {
   "name": "Trainium",
@@ -10378,7 +10378,7 @@
   "sector": "Consumer internet",
   "description": "Zomato's going-out and dining business; faces medium-to-high risk from AI shopping agents.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "deepindergoyal": {
   "name": "Deepinder Goyal",
@@ -18302,7 +18302,7 @@
   "sector": "Airlines",
   "description": "Indian airline whose board will consider a fundraising proposal on November 18 amid weak market share.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "nammayatri": {
   "name": "Namma Yatri",
@@ -18505,7 +18505,7 @@
   "sector": "Financial services",
   "description": "Reliance group financial services arm; holds margin trading facility exposure alongside RIL and Jio Platforms.",
   "first_added": "2026-11-14",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2026-12-30"
  },
  "generalelectric": {
   "name": "General Electric",
@@ -22285,7 +22285,7 @@
   "sector": "Electronics",
   "description": "Japanese maker of PlayStation consoles and consumer electronics.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-30"
  },
  "cftc": {
   "name": "CFTC",
@@ -22915,7 +22915,7 @@
   "sector": "Gaming",
   "description": "Sony console platform accounting for about 75% of GTA 6 pre-orders.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-30"
  },
  "eparijewellery": {
   "name": "Epari Jewellery",
@@ -25687,7 +25687,7 @@
   "sector": "Cybersecurity",
   "description": "Launched Netskope One SSE for AWS and AI Guardrails integration with Amazon Bedrock AgentCore.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2026-12-30"
  },
  "finalyticsai": {
   "name": "Finalytics.ai",
@@ -25876,7 +25876,7 @@
   "sector": "Messaging",
   "description": "Messaging platform; launched Dictator AI agent in beta for macOS.",
   "first_added": "2026-12-03",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-30"
  },
  "spinny": {
   "name": "Spinny",
@@ -29698,7 +29698,7 @@
   "sector": "Cybersecurity",
   "description": "US cloud security firm; launched AI detection and response, Agent Time Machine and unified AI data protection controls.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-30"
  },
  "granola": {
   "name": "Granola",
@@ -29782,7 +29782,7 @@
   "sector": "Research",
   "description": "Turkish research institute launching the open source BILGE AI model family on December 11.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-30"
  },
  "cybermagazine": {
   "name": "Cyber Magazine",
@@ -30272,7 +30272,7 @@
   "sector": "Electric vehicles",
   "description": "US electric vehicle maker rolling out its in-house Rivian Assistant voice assistant via over-the-air updates.",
   "first_added": "2026-12-12",
-  "last_mentioned": "2026-12-12"
+  "last_mentioned": "2026-12-30"
  },
  "gitlab": {
   "name": "GitLab",
@@ -32036,7 +32036,7 @@
   "sector": "Defence aerospace",
   "description": "British engine maker; with Reliance seeking land in Andhra Pradesh for a fighter jet engine hub.",
   "first_added": "2026-12-27",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "mexc": {
   "name": "MEXC",
@@ -32225,14 +32225,14 @@
   "sector": "Telecom infrastructure",
   "description": "Indian telecom infrastructure firm partnering Tejas Networks to deploy routers across BharatNet Phase III packages.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "zwayamdigital": {
   "name": "Zwayam Digital",
   "sector": "HR tech",
   "description": "Info Edge subsidiary providing recruitment software; suffered unauthorised access to systems and platform data.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "mtgox": {
   "name": "Mt. Gox",
@@ -32260,7 +32260,7 @@
   "sector": "Banking",
   "description": "Spanish bank barring customers from giving AI agents their bank passwords under contract changes from February 2027.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "jpmorganchase": {
   "name": "JPMorgan Chase",
@@ -32303,5 +32303,271 @@
   "description": "Holds 23.91% of Kirloskar Brothers and opposes reappointing Sanjay Kirloskar as managing director.",
   "first_added": "2026-12-29",
   "last_mentioned": "2026-12-29"
+ },
+ "tempsens": {
+  "name": "Tempsens",
+  "sector": "Industrial sensors",
+  "description": "Not enough detail in today's digest.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "bikewogreentech": {
+  "name": "Bikewo Green Tech",
+  "sector": "Electric mobility",
+  "description": "Provides electric tractor hiring and operational manpower services under contracts with Reliance's Bio Energy Division.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "tractrixoptodynamics": {
+  "name": "Tractrix Opto Dynamics",
+  "sector": "Defence technology",
+  "description": "Works on laser weapons and defence AI applications; former employer of Reliance's new strategy lead.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "plcapital": {
+  "name": "PL Capital",
+  "sector": "Financial services",
+  "description": "Brokerage that initiated coverage on Eternal with an Accumulate rating.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "brasilbitcoin": {
+  "name": "Brasil Bitcoin",
+  "sector": "Crypto exchange",
+  "description": "Brazilian crypto platform that suspended operations after a wallet security incident.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "jpmorganwealthmanagement": {
+  "name": "J.P. Morgan Wealth Management",
+  "sector": "Financial services",
+  "description": "Forecasts gold at about $4,600 an ounce by end-2027.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "sandai": {
+  "name": "Sand AI",
+  "sector": "AI",
+  "description": "Open-sourced MAGI-2, a 482-billion-parameter audio and video diffusion model.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "genon": {
+  "name": "Genon",
+  "sector": "AI",
+  "description": "Korean company launching a personal AI agent beta tied to its GenA platform.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "checkpoint": {
+  "name": "Check Point",
+  "sector": "Cybersecurity",
+  "description": "Security vendor offering AI Guardrails in Amazon Bedrock AgentCore and research on cyberattacks.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "rubrik": {
+  "name": "Rubrik",
+  "sector": "Cybersecurity",
+  "description": "Offers Agent Cloud guardrails through Amazon Bedrock AgentCore.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "entrust": {
+  "name": "Entrust",
+  "sector": "Cybersecurity",
+  "description": "Acquired PlainID to enforce runtime permissions for people, machines and AI agents.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "plainid": {
+  "name": "PlainID",
+  "sector": "Cybersecurity",
+  "description": "Runtime-authorization company using policy-based access control; acquired by Entrust.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "lyrieai": {
+  "name": "Lyrie.ai",
+  "sector": "Cybersecurity",
+  "description": "Dubai startup securing autonomous AI agents; raised $2 million pre-seed and launched Agent Trust Protocol.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "ottcybersecurity": {
+  "name": "OTT Cybersecurity",
+  "sector": "Cybersecurity",
+  "description": "Developer of Lyrie.ai; accepted into Anthropic's Cyber Verification Programme.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "surgeai": {
+  "name": "Surge AI",
+  "sector": "AI",
+  "description": "Ran evaluations comparing Amazon Ergo 1.0 with Claude Opus 5.5 across benchmarks.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "thoughtfullab": {
+  "name": "Thoughtful Lab",
+  "sector": "AI",
+  "description": "Runs CyberWarBench, an AI attack and defense benchmark.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "pebblous": {
+  "name": "Pebblous",
+  "sector": "AI data",
+  "description": "Korean AI data quality startup; raised about $2.2 million in a bridge round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "bluepointpartners": {
+  "name": "Bluepoint Partners",
+  "sector": "Venture capital",
+  "description": "Deep-tech accelerator that led Pebblous's bridge round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "zer01ne": {
+  "name": "ZER01NE",
+  "sector": "Venture capital",
+  "description": "Hyundai Motor Group's open innovation platform; joined Pebblous's round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "koreaventureinvestment": {
+  "name": "Korea Venture Investment",
+  "sector": "Venture capital",
+  "description": "Korean investor participating in Pebblous's bridge round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "koreacreditguaranteefund": {
+  "name": "Korea Credit Guarantee Fund",
+  "sector": "Financial services",
+  "description": "Korean credit guarantee institution; participated in Pebblous's round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "rowepartners": {
+  "name": "ROWE Partners",
+  "sector": "Venture capital",
+  "description": "Investor backing Pebblous for a third time.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "plasticlabs": {
+  "name": "Plastic Labs",
+  "sector": "AI",
+  "description": "Raised $10M seed for Honcho, a memory and continual-learning layer for AI agents.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "fourrivers": {
+  "name": "Four Rivers",
+  "sector": "Venture capital",
+  "description": "Co-led Plastic Labs' seed round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "longjourney": {
+  "name": "Long Journey",
+  "sector": "Venture capital",
+  "description": "Co-led Plastic Labs' seed round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "variant": {
+  "name": "Variant",
+  "sector": "Venture capital",
+  "description": "Participated in Plastic Labs' seed round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "mozillaventures": {
+  "name": "Mozilla Ventures",
+  "sector": "Venture capital",
+  "description": "Participated in Plastic Labs' seed round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "seedclub": {
+  "name": "Seed Club",
+  "sector": "Venture capital",
+  "description": "Participated in Plastic Labs' seed round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "coinbaseventures": {
+  "name": "Coinbase Ventures",
+  "sector": "Venture capital",
+  "description": "Participated in Plastic Labs' seed round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "betaworks": {
+  "name": "Betaworks",
+  "sector": "Venture capital",
+  "description": "Participated in Plastic Labs' seed round.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "jioallianzgeneralinsurance": {
+  "name": "Jio Allianz General Insurance",
+  "sector": "Insurance",
+  "description": "50:50 JV of Jio Financial Services and Allianz Europe; got IRDAI registration to sell general insurance.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "allianzeurope": {
+  "name": "Allianz Europe",
+  "sector": "Insurance",
+  "description": "Holds a 50% stake in Jio Allianz General Insurance.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "sirratantatatrust": {
+  "name": "Sir Ratan Tata Trust",
+  "sector": "Philanthropy",
+  "description": "Tata trust told by the Maharashtra Charity Commissioner to settle disputes by January 15.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "sirdorabjitatatrust": {
+  "name": "Sir Dorabji Tata Trust",
+  "sector": "Philanthropy",
+  "description": "Tata trust told by the Maharashtra Charity Commissioner to settle disputes by January 15.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "ojanvuquantumlabs": {
+  "name": "Ojanvu Quantum Labs",
+  "sector": "Quantum computing",
+  "description": "Hyderabad startup that launched Planck 2, a room-temperature photonic quantum computer, and is raising $2 million.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "airindiagroup": {
+  "name": "Air India Group",
+  "sector": "Aviation",
+  "description": "Indian airline group holding about 90.7% of domestic traffic with IndiGo.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "theintercept": {
+  "name": "The Intercept",
+  "sector": "Media",
+  "description": "Plaintiff in the suit over early Wall Street access to Trump's Truth Social posts.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "freedomofthepressfoundation": {
+  "name": "Freedom of the Press Foundation",
+  "sector": "Media",
+  "description": "Plaintiff in the suit over early Wall Street access to Trump's Truth Social posts.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
  }
 }
