@@ -60,7 +60,7 @@
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-30"
  },
  "starlink": {
   "name": "Starlink",
@@ -893,7 +893,7 @@
   "sector": "Cloud computing",
   "description": "Amazon's cloud arm; its ventures chief expects AI to fuel a new startup wave.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-30"
  },
  "dailyobjects": {
   "name": "DailyObjects",
@@ -1432,7 +1432,7 @@
   "sector": "Banking",
   "description": "Investment bank; has an overweight rating on Info Edge with Rs 1,500 target.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2026-12-30"
  },
  "citi": {
   "name": "Citi",
@@ -1460,7 +1460,7 @@
   "sector": "Brokerage",
   "description": "Brokerage; its analyst Dilip Parmar gave rupee resistance and support levels.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2026-12-30"
  },
  "equinomicsresearch": {
   "name": "Equinomics Research",
@@ -3266,7 +3266,7 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-30"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
@@ -3497,7 +3497,7 @@
   "sector": "Broking",
   "description": "Discount stockbroking firm; past ET Startup Award winner.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-12"
+  "last_mentioned": "2026-12-30"
  },
  "delhivery": {
   "name": "Delhivery",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-30"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -6920,7 +6920,7 @@
   "sector": "Aerospace",
   "description": "US industrial and aerospace company supplying TPE331 engines for India's HTT-40 trainers.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-11-01"
+  "last_mentioned": "2026-12-30"
  },
  "blocktowercapital": {
   "name": "BlockTower Capital",
@@ -14228,7 +14228,7 @@
   "sector": "Semiconductors",
   "description": "Chipmaker whose Instinct MI355X GPUs power Vultr's Chennai AI supercluster.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-30"
  },
  "gilead": {
   "name": "Gilead",
@@ -14312,14 +14312,14 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-30"
  },
  "tencent": {
   "name": "Tencent",
   "sector": "Technology",
   "description": "Chinese internet and gaming group that develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-30"
  },
  "baluforge": {
   "name": "Balu Forge",
@@ -15089,7 +15089,7 @@
   "sector": "Semiconductors",
   "description": "US chipmaker; its Core Series 3 AI laptops are featured in Flipkart's Big Bang Diwali Sale.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2026-12-30"
  },
  "sonablw": {
   "name": "Sona BLW",
@@ -15845,7 +15845,7 @@
   "sector": "Collaboration software",
   "description": "ByteDance's workplace collaboration platform; covered by new AI tool restrictions.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-11-06"
+  "last_mentioned": "2026-12-30"
  },
  "windsurf": {
   "name": "Windsurf",
@@ -18561,7 +18561,7 @@
   "sector": "Payments",
   "description": "Payments company working with OpenAI on agent commerce.",
   "first_added": "2026-11-14",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2026-12-30"
  },
  "shield": {
   "name": "Shield",
@@ -18939,7 +18939,7 @@
   "sector": "Oil and gas",
   "description": "Saudi state oil company whose Riyadh buildings were damaged in Houthi attacks.",
   "first_added": "2026-11-15",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-30"
  },
  "catl": {
   "name": "CATL",
@@ -19464,7 +19464,7 @@
   "sector": "Semiconductors",
   "description": "Chinese chipmaker whose chips train Chinese AI models like Z.ai's.",
   "first_added": "2026-11-17",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2026-12-30"
  },
  "agnikulcosmos": {
   "name": "Agnikul Cosmos",
@@ -21543,7 +21543,7 @@
   "sector": "Semiconductors",
   "description": "Taiwanese chipmaker; suspended some chip shipments to Chinese customers.",
   "first_added": "2026-11-20",
-  "last_mentioned": "2026-11-22"
+  "last_mentioned": "2026-12-30"
  },
  "blockstream": {
   "name": "Blockstream",
@@ -29894,7 +29894,7 @@
   "sector": "Food delivery",
   "description": "Chinese delivery and local services giant, cited as a market cap comparison for Eternal.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2026-12-30"
  },
  "psgequity": {
   "name": "PSG Equity",
@@ -30587,7 +30587,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce company; launched beta of JoyAI, a personal AI agent for shopping and bookings.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-30"
  },
  "pangramlabs": {
   "name": "Pangram Labs",
@@ -32567,6 +32567,118 @@
   "name": "Freedom of the Press Foundation",
   "sector": "Media",
   "description": "Plaintiff in the suit over early Wall Street access to Trump's Truth Social posts.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "bitmain": {
+  "name": "Bitmain",
+  "sector": "Crypto hardware",
+  "description": "Chinese Bitcoin mining hardware maker; hit by China's proposed ban on mining hardware production and sales.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "canaan": {
+  "name": "Canaan",
+  "sector": "Crypto hardware",
+  "description": "Bitcoin mining hardware manufacturer; affected by China's proposed ban on mining equipment.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "microbt": {
+  "name": "MicroBT",
+  "sector": "Crypto hardware",
+  "description": "Chinese Bitcoin mining rig maker; affected by China's proposed ban on mining hardware.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "thead": {
+  "name": "T-Head",
+  "sector": "Semiconductors",
+  "description": "Alibaba subsidiary making Zhenwu AI chips used to post-train the Qwen-Audio-4 models.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "channel": {
+  "name": "Channel Corporation",
+  "sector": "AI",
+  "description": "South Korean operator of Channel Talk; unveiled personal AI assistant MOMO and enterprise agent ALF.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "cafe24": {
+  "name": "Cafe24",
+  "sector": "E-commerce",
+  "description": "South Korean e-commerce platform; pursuing integration with Channel Corporation's MOMO assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "dingtalk": {
+  "name": "DingTalk",
+  "sector": "Software",
+  "description": "Alibaba's enterprise collaboration app; integrated with Tencent's Xiaoyuan assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "douyin": {
+  "name": "Douyin",
+  "sector": "Social media",
+  "description": "ByteDance's Chinese short-video app; integrated with Tencent's Xiaoyuan assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "qqmusic": {
+  "name": "QQ Music",
+  "sector": "Music streaming",
+  "description": "Tencent's Chinese music streaming service; integrated with the Xiaoyuan assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "tencentmeeting": {
+  "name": "Tencent Meeting",
+  "sector": "Software",
+  "description": "Tencent's video conferencing product; integrated with the Xiaoyuan personal AI assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "wecom": {
+  "name": "WeCom",
+  "sector": "Software",
+  "description": "Tencent's enterprise communication platform; integrated with the Xiaoyuan assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "tencentdocs": {
+  "name": "Tencent Docs",
+  "sector": "Software",
+  "description": "Tencent's online document suite; integrated with the Xiaoyuan personal AI assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "apartmentary": {
+  "name": "Apartmentary",
+  "sector": "Interior design",
+  "description": "South Korean interior platform; among nine firms pursuing integration with Channel's MOMO assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "eduwill": {
+  "name": "Eduwill",
+  "sector": "Edtech",
+  "description": "South Korean education company; among firms pursuing integration with Channel's MOMO assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "modusign": {
+  "name": "Modusign",
+  "sector": "Software",
+  "description": "South Korean e-signature firm; among firms pursuing integration with Channel's MOMO assistant.",
+  "first_added": "2026-12-30",
+  "last_mentioned": "2026-12-30"
+ },
+ "openbsd": {
+  "name": "OpenBSD",
+  "sector": "Software",
+  "description": "Open-source operating system project; an old commit of its was flagged by Anthropic's Mythos model.",
   "first_added": "2026-12-30",
   "last_mentioned": "2026-12-30"
  }
