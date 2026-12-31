@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "starlink": {
   "name": "Starlink",
@@ -144,7 +144,7 @@
   "sector": "Space aerospace",
   "description": "Rocket launch and satellite company; parent of Starlink broadband service.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "reliancejio": {
   "name": "Reliance Jio",
@@ -193,7 +193,7 @@
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-31"
  },
  "myntra": {
   "name": "Myntra",
@@ -683,7 +683,7 @@
   "sector": "Quick commerce",
   "description": "Ranked fourth in product availability at 82.5%, per Bernstein.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "criteo": {
   "name": "Criteo",
@@ -1439,7 +1439,7 @@
   "sector": "Banking",
   "description": "Investment bank; maintains Buy on Info Edge with up to 27% upside.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-31"
  },
  "nuvama": {
   "name": "Nuvama",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-31"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -2657,7 +2657,7 @@
   "sector": "Industry body",
   "description": "Gold industry body; reported a record $31 billion into gold ETFs in Q3.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-11-08"
+  "last_mentioned": "2026-12-31"
  },
  "abra": {
   "name": "Abra",
@@ -2937,7 +2937,7 @@
   "sector": "Financial services",
   "description": "Research firm; downgraded Tech Mahindra to Sell and cut Usha Martin's grade to Hold.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2026-12-31"
  },
  "alphawaveventures": {
   "name": "Alpha Wave Ventures",
@@ -14585,7 +14585,7 @@
   "sector": "Banking",
   "description": "German bank selling its India retail, private banking and wealth management business to Kotak.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-11-18"
+  "last_mentioned": "2026-12-31"
  },
  "essarrenewables": {
   "name": "Essar Renewables",
@@ -17133,7 +17133,7 @@
   "sector": "Media tech",
   "description": "Cloud broadcast and streaming technology firm; Q2 revenue rose 27% to Rs 476 crore and profit jumped nearly 30-fold.",
   "first_added": "2026-11-10",
-  "last_mentioned": "2026-11-30"
+  "last_mentioned": "2026-12-31"
  },
  "moneyview": {
   "name": "Moneyview",
@@ -17273,7 +17273,7 @@
   "sector": "Heavy engineering",
   "description": "Indian state-owned maker of mining, rail and defence equipment.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-31"
  },
  "hudco": {
   "name": "HUDCO",
@@ -31028,7 +31028,7 @@
   "sector": "Asset management",
   "description": "Indian asset management company; down 12.54% post-listing among 2026 IPOs.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-31"
  },
  "modelscope": {
   "name": "ModelScope",
@@ -31490,7 +31490,7 @@
   "sector": "AI",
   "description": "Agent harness used to run models on the MultiVerse benchmark.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-31"
  },
  "calcalist": {
   "name": "Calcalist",
@@ -32050,7 +32050,7 @@
   "sector": "AI data",
   "description": "Supplies expert training data and evaluations to AI labs; agreed to acquire open-source coding agent OpenHands.",
   "first_added": "2026-12-27",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-31"
  },
  "lmstudio": {
   "name": "LM Studio",
@@ -32533,14 +32533,14 @@
   "sector": "Philanthropy",
   "description": "Tata trust told by the Maharashtra Charity Commissioner to settle disputes by January 15.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "sirdorabjitatatrust": {
   "name": "Sir Dorabji Tata Trust",
   "sector": "Philanthropy",
   "description": "Tata trust told by the Maharashtra Charity Commissioner to settle disputes by January 15.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "ojanvuquantumlabs": {
   "name": "Ojanvu Quantum Labs",
@@ -32763,6 +32763,76 @@
   "name": "Odebrecht",
   "sector": "Construction",
   "description": "Brazilian construction company that admitted paying $59 million in bribes in Panama.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "adanidefence": {
+  "name": "Adani Defence",
+  "sector": "Defence manufacturing",
+  "description": "Adani Group defence arm; signed an agreement with HAL for Prachand fuselage structures.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "bilibili": {
+  "name": "Bilibili",
+  "sector": "Media",
+  "description": "Chinese video platform; its AI Infinite Arena model evaluation project topped 300 million views.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "sonos": {
+  "name": "Sonos",
+  "sector": "Consumer electronics",
+  "description": "US audio equipment maker; launched 27voice, an AI-powered personal assistant in Early Access.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "zoho": {
+  "name": "Zoho",
+  "sector": "Software",
+  "description": "Indian software company; reported a data breach after two employee accounts were compromised.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "nejmai": {
+  "name": "NEJM AI",
+  "sector": "Publishing",
+  "description": "Medical journal focused on clinical AI; making AI checks standard in peer review from 2027.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "madronaventuregroup": {
+  "name": "Madrona Venture Group",
+  "sector": "Venture capital",
+  "description": "US venture firm; led OpenHands' $18.8 million Series A round.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "01a": {
+  "name": "01A",
+  "sector": "Venture capital",
+  "description": "Investor that led micro1's $35 million Series A round.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "shenzhennanshanstrategicemergingindustryinvestmentfund": {
+  "name": "Shenzhen Nanshan Strategic Emerging Industry Investment Fund",
+  "sector": "Investment",
+  "description": "Chinese state fund; invested in BambooCloud's Series D round.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "hunanenergygroupxiangtouequityfundmanagement": {
+  "name": "Hunan Energy Group Xiangtou Private Equity Fund Management",
+  "sector": "Investment",
+  "description": "Chinese state-linked fund; invested in BambooCloud's Series D round.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "changshaeconomicandtechnologicaldevelopmentzoneadvancedmanufacturingindustryfund": {
+  "name": "Changsha Economic and Technological Development Zone Advanced Manufacturing Industry Fund",
+  "sector": "Investment",
+  "description": "Chinese state-linked fund; invested in BambooCloud's Series D round.",
   "first_added": "2026-12-31",
   "last_mentioned": "2026-12-31"
  }
