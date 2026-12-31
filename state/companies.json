@@ -3266,7 +3266,7 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
@@ -5590,7 +5590,7 @@
   "sector": "AI",
   "description": "Chinese AI lab that released the DeepSeek-V4.1-Flash-1017 model and search APIs.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "amazonconnect": {
   "name": "Amazon Connect",
@@ -9244,7 +9244,7 @@
   "sector": "Crypto exchange",
   "description": "Global cryptocurrency exchange; transferred BTC to Fidelity's ETF wallet.",
   "first_added": "2026-10-24",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-31"
  },
  "kilitchdrugs": {
   "name": "Kilitch Drugs",
@@ -11645,7 +11645,7 @@
   "sector": "AI",
   "description": "Startup whose AI agents pitch story ideas to journalists and need tokens to stay active.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-31"
  },
  "foreversecurity": {
   "name": "Forever Security",
@@ -18939,7 +18939,7 @@
   "sector": "Oil and gas",
   "description": "Saudi state oil company whose Riyadh buildings were damaged in Houthi attacks.",
   "first_added": "2026-11-15",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "catl": {
   "name": "CATL",
@@ -30804,28 +30804,28 @@
   "sector": "Fintech",
   "description": "Indian digital documentation and consent platform; its CEO commented on DPDP consent managers.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-31"
  },
  "shoffr": {
   "name": "Shoffr",
   "sector": "Ride hailing",
   "description": "Premium ride-hailing startup that shut down after a working capital crunch and legal dispute.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-31"
  },
  "zouk": {
   "name": "Zouk",
   "sector": "Consumer brands",
   "description": "Indian bags and accessories brand; raised Rs 75 crore from Tata Capital Growth Fund.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-31"
  },
  "tatacapitalgrowthfund": {
   "name": "Tata Capital Growth Fund",
   "sector": "Private equity",
   "description": "Investment arm of Tata Capital; led a Rs 75 crore round in bags brand Zouk.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2026-12-31"
  },
  "zhipuai": {
   "name": "Zhipu AI",
@@ -32379,14 +32379,14 @@
   "sector": "Cybersecurity",
   "description": "Acquired PlainID to enforce runtime permissions for people, machines and AI agents.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "plainid": {
   "name": "PlainID",
   "sector": "Cybersecurity",
   "description": "Runtime-authorization company using policy-based access control; acquired by Entrust.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "lyrieai": {
   "name": "Lyrie.ai",
@@ -32414,7 +32414,7 @@
   "sector": "AI",
   "description": "Runs CyberWarBench, an AI attack and defense benchmark.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "pebblous": {
   "name": "Pebblous",
@@ -32638,7 +32638,7 @@
   "sector": "Software",
   "description": "Tencent's video conferencing product; integrated with the Xiaoyuan personal AI assistant.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "wecom": {
   "name": "WeCom",
@@ -32652,7 +32652,7 @@
   "sector": "Software",
   "description": "Tencent's online document suite; integrated with the Xiaoyuan personal AI assistant.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "apartmentary": {
   "name": "Apartmentary",
@@ -32756,6 +32756,13 @@
   "name": "SMBC",
   "sector": "Banking",
   "description": "Japanese bank investing up to Rs 53,180 crore in Yes Bank to become its promoter.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "odebrecht": {
+  "name": "Odebrecht",
+  "sector": "Construction",
+  "description": "Brazilian construction company that admitted paying $59 million in bribes in Panama.",
   "first_added": "2026-12-31",
   "last_mentioned": "2026-12-31"
  }
