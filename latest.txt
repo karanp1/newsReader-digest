@@ -1,10 +1,10 @@
-DAILY NEWS DIGEST — 2026-12-30
+DAILY NEWS DIGEST — 2026-12-31
 METRICS
-NIFTY PE | 20.59 | 29 Dec 2026 | https://nifty-pe-ratio.com/
-Gold per 10g 24K | ₹1,25,290 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
+NIFTY PE | 20.43 | 30 Dec 2026 | https://nifty-pe-ratio.com/
+Gold per 10g 24K | ₹1,25,280 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,078.65 (-1.75%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹45,49,465 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $48,500 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹47,57,194 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $50,736 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -12,12 +12,12 @@ SOURCE 6: Watchlist (headlines + summary)
 [Jio Platforms]
 
 - ~
-  30 Dec 2026 | https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html
-  • HDFC Securities rates Jio Platforms a Buy, with a base target of ₹1,505 and a bull-case target of ₹1,615 over the next four quarters. ¶ • The brokerage expects revenue, EBITDA (operating profit) and profit after tax to grow 15%, 17% and 27% CAGR over FY26-29E. ¶ • It sees capex at ₹30,000 crore a year for the next 3-4 years as spending shifts from network build-out to capacity and maintenance. ¶ • Jio Platforms reported a 13.7% rise in September-quarter net profit to ₹8,389 crore on revenue of ₹40,475 crore, up 11.4%. ¶ • The stock closed at ₹1,358.10 on 30 December, down 1.01% on the day and 3.22% over one year, after listing at ₹1,358 in October. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html ;; businesstoday.in|https://www.businesstoday.in/markets/stocks/story/jio-platforms-shares-add-on-dips-says-hdfc-securities-as-it-sets-2027-bull-case-target-576309-2026-12-30 ;; m.economictimes.com|https://m.economictimes.com/markets/stocks/news/jio-platforms-shares-fall-3-in-one-month-hdfc-securities-sees-up-to-18-upside-in-bull-case-check-buying-strategy/articleshow/137160454.cms ;; upstox.com|https://upstox.com/stocks/jio-platforms-share-price/
+  30 Dec 2026 | https://www.tradingview.com/news/moodys:3497a0820138e:0-broker-s-call-jio-platforms-buy/
+  • HDFC Securities rated Jio Platforms Buy with a base target of ₹1,505 and bull case ₹1,615, implying up to 18% upside over the next four quarters. ¶ • The government granted satellite communication licences to Jio Satellite Communications, Starlink and OneWeb, though commercial launch still needs spectrum assignment. ¶ • Jio Platforms reported Q2 FY27 net profit of ₹8,389 crore, up 13.7%, on revenue of ₹40,475 crore, up 11.4%. ¶ • The stock closed at ₹1,371.90 on Tuesday and has declined 3% over the past month, but remains 22.6% above its IPO price of ₹1,119. ¶ • HDFC Securities expects revenue, EBITDA and PAT to grow 15%, 17% and 27% CAGR over FY26-29E, with capex of about ₹30,000 crore annually for 3-4 years. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:3497a0820138e:0-broker-s-call-jio-platforms-buy/ ;; livemint.com|https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html ;; thehindubusinessline.com|https://www.thehindubusinessline.com/markets/brokers-call-jio-platforms-buy/article71872875.ece ;; m.economictimes.com|https://m.economictimes.com/markets/stocks/news/jio-platforms-shares-fall-3-in-one-month-hdfc-securities-sees-up-to-18-upside-in-bull-case-check-buying-strategy/articleshow/137160454.cms
 
 - Outlook: Bullish
-  2026-12-30 |
-  §VIEW§{"stance": "bullish", "text": "HDFC Securities sees 15-27% profit growth and capex normalisation lifting free cash flow, with September-quarter profit up 13.7%. The stock's 3% one-month slide against those forecasts is the main drag."}
+  2026-12-31 |
+  §VIEW§{"stance": "bullish", "text": "HDFC Securities sees up to 18% upside on 15-27% earnings CAGR and capex normalisation, while Q2 profit rose 13.7% and satellite licences open a new growth path. The recent 3% monthly decline offers an entry band."}
 
 [Reliance Intelligence]
 
@@ -25,96 +25,93 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   30 Dec 2026 | https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html
-  • Jio Platforms trades at ₹1,360, up 22.6% from its ₹1,119 IPO price but down 3.26% in one month. ¶ • HDFC Securities rates Jio Platforms Buy, with a base-case fair value of ₹1,505 and bull case of ₹1,615. ¶ • HDFC expects Jio Platforms revenue, EBITDA and PAT to grow about 15%, 17% and 27% CAGR over FY26-29E. ¶ • Reliance's Bio Energy Division raised its Bikewo Green Tech contracts from ₹66.46 crore to ₹88.50 crore, adding ₹22.03 crore. ¶ • Reliance hired former Army Colonel Ashutosh Sharma as Vice President, Lead Go-To-Market Strategy, effective December 14, 2026. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html ;; livemint.com|https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html ;; insights.dsij.in|https://insights.dsij.in/dsijarticledetail/bikewo-green-techs-reliance-industries-contracts-rise-to-rs-8850-crore-61267
+  • Jio Platforms shares trade at ₹1,360, up 22.6% from the ₹1,119 IPO price but down 3.26% over the past month. ¶ • HDFC Securities rates Jio Platforms a Buy with a bull-case target of ₹1,615 and base-case target of ₹1,505. ¶ • HDFC expects Jio Platforms revenue, EBITDA and PAT to grow about 15%, 17% and 27% CAGR over FY26-29E. ¶ • LCC Projects won a ₹469.7 million order from Reliance Industries for civil foundation work, to be completed in 180 days. ¶ • Reliance Industries accounted for 998 of 1,677 internships completed in the third round of the PM Internship Scheme, nearly 60%. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html ;; constructionworld.in|https://www.constructionworld.in/policy-updates-and-economic-news/lcc-projects-secures-rs.-469.7-mn-order-from-reliance-industries/102592 ;; rediff.com|https://www.rediff.com/news/commentary/2026/dec/30/reliance-ongc-oil-india-account-for-86.6-of-pm-internships/35bbc4c933828170a837c7a1edd75fab
 
 - Outlook: Bullish
-  2026-12-30 |
-  §VIEW§{"stance": "bullish", "text": "HDFC sees Jio Platforms revenue, EBITDA and PAT growing about 15%, 17% and 27% CAGR through FY29E, with the stock still 22.6% above its IPO price. Reliance's Bio Energy arm also expanded its Bikewo contracts by Rs 22.03 crore."}
+  2026-12-31 |
+  §VIEW§{"stance": "bullish", "text": "Jio Platforms trades 22.6% above its IPO price with HDFC Securities projecting 15-27% profit growth and an 18% bull-case upside. The stock's recent 3.26% monthly decline offers a cheaper entry into that expected earnings expansion."}
 
 [Flipkart]
 
 - ~
-  29 Dec 2026 | https://flipit.money/flips/flipkart-focuses-on-ai-quick-commerce-and-growth-in-its-2027-strategy
-  • Flipkart Minutes ended 2026 with over 1,300 micro-fulfilment centres across 150-plus cities, with orders growing fourfold year-on-year. ¶ • Interim CEO Balaji Thiagarajan set four 2027 priorities: customer experience, AI at the core, strengthening existing businesses and new growth. ¶ • Transacting sellers grew 51% and new seller additions rose 71% in 2026, as Flipkart pushes AI tools like Seller Lens. ¶ • Myntra's M-Now quick commerce covered 1.8 lakh styles from more than 1,700 brands across 12 cities by end-2026. ¶ • Rohit Bhagat takes over as CEO in February, succeeding Kalyan Krishnamurthy, who led Flipkart for 13 years. ¶ ↗ flipit.money|https://flipit.money/flips/flipkart-focuses-on-ai-quick-commerce-and-growth-in-its-2027-strategy ;; moneycontrol.com|https://www.moneycontrol.com/news/business/flipkart-puts-ai-quick-commerce-and-core-business-growth-at-the-centre-of-its-2027-plans-14113217.html
+  30 Dec 2026 | https://www.storyboard18.com/digital/flipkart-prioritizes-ai-quick-commerce-and-core-ops-for-2027-ws-l-117741.htm
+  • Flipkart's quick commerce vertical, Flipkart Minutes, recorded a fourfold year-on-year increase in orders in 2026. ¶ • Interim CEO Balaji Thiagarajan set four 2027 priorities: customer experience, AI, existing businesses, and new growth. ¶ • Flipkart ended 2026 with more than 1,300 micro-fulfilment centres across over 150 cities. ¶ • Transacting sellers rose 51% and new seller additions rose 71% in 2026. ¶ • Myntra's M-Now expanded to 1.8 lakh styles across more than 1,700 brands in 12 cities by end-2026. ¶ ↗ storyboard18.com|https://www.storyboard18.com/digital/flipkart-prioritizes-ai-quick-commerce-and-core-ops-for-2027-ws-l-117741.htm
 
 - Outlook: Neutral
-  2026-12-30 |
-  §VIEW§{"stance": "neutral", "text": "Quick commerce orders grew fourfold and sellers expanded, but no 2027 investment targets were given and the segment needs heavy dark store and delivery spending. Leadership transition adds uncertainty."}
+  2026-12-31 |
+  §VIEW§{"stance": "neutral", "text": "Order growth and seller expansion are strong, but no 2027 investment targets or unit economics were disclosed. Leadership transition adds uncertainty, leaving the flow balanced."}
 
 [Zomato]
 
 - ~
   30 Dec 2026 | https://www.moneycontrol.com/news/trends/luxury-on-whole-new-level-us-man-praises-blinkits-6-minute-delivery-reignites-debate-over-gig-cconomy-14113737.html
-  • Eternal Limited, formerly Zomato, received a GST order confirming a ₹15.44 crore demand and an equal penalty for April 2022 to March 2023, and will appeal. ¶ • Amazon Now released two new ads mocking late-night and surge fees charged by Blinkit and Zepto, its third such campaign in seven months. ¶ • A viral video of an American praising Blinkit's six-minute delivery for four Coca-Cola cans at two dollars sparked debate over gig worker safety and exploitation. ¶ • India's quick-commerce market is projected to grow from $13 billion in FY26 to $70-90 billion by FY31, with monthly users rising from 40-44 million to 100-110 million. ¶ • A Blinkit delivery partner in Manali used his delivery box to take an injured dog to an animal rescue centre, drawing praise on social media. ¶ ↗ moneycontrol.com|https://www.moneycontrol.com/news/trends/luxury-on-whole-new-level-us-man-praises-blinkits-6-minute-delivery-reignites-debate-over-gig-cconomy-14113737.html ;; indiatoday.in|https://www.indiatoday.in/trending-news/story/us-man-praise-for-blinkit-6-minute-delivery-reignites-gig-worker-safety-debate-3071392-2026-12-30 ;; afaqs.com|https://www.afaqs.com/news/advertising/amazon-now-takes-aim-at-blinkit-and-zeptos-fees-again-12962092 ;; brut.media|https://www.brut.media/in/videos/india/society/blinkit-delivery-partner-takes-injured-dog-to-animal-rescue-centre-in-manali
+  • BJP MP Swati Maliwal told the Rajya Sabha that drugs in Punjab are home-delivered 'like Blinkit', naming heroin, smack and chitta. ¶ • Maliwal said an Enforcement Directorate probe into 22 de-addiction centres in Punjab found illegal drug sales worth ₹417 crore. ¶ • A US man's Instagram video praising Blinkit's six-minute delivery of four Coca-Cola cans for two dollars went viral. ¶ • The viral video reignited debate over gig worker safety, with users citing rider risk on congested roads to meet tight deadlines. ¶ • A Bengaluru resident said multiple Blinkit hubs near his home show quick commerce rests on unemployment and economic inequality. ¶ ↗ moneycontrol.com|https://www.moneycontrol.com/news/trends/luxury-on-whole-new-level-us-man-praises-blinkits-6-minute-delivery-reignites-debate-over-gig-cconomy-14113737.html ;; indiatoday.in|https://www.indiatoday.in/trending-news/story/us-man-praise-for-blinkit-6-minute-delivery-reignites-gig-worker-safety-debate-3071392-2026-12-30 ;; m.economictimes.com|https://m.economictimes.com/news/india/drugs-home-delivered-like-blinkit-swati-maliwal-targets-mann-govt-in-rajya-sabha/videoshow/137174385.cms ;; newindianexpress.com|https://www.newindianexpress.com/india/2026/Dec/30/drugs-home-delivered-like-blinkit-bjp-mp-swati-maliwal-targets-mann-govt-over-punjab-drug-crisis
 
-- Outlook: Neutral
-  2026-12-30 |
-  §VIEW§{"stance": "neutral", "text": "The GST order is a minor financial overhang, but Blinkit's viral praise and sector growth show strong demand. However, Amazon's ad war and gig worker backlash highlight competitive and regulatory risks, splitting the outlook."}
+- Outlook: Bearish
+  2026-12-31 |
+  §VIEW§{"stance": "bearish", "text": "Blinkit's speed is now the reference point in a Rajya Sabha drug allegation and a viral worker-safety backlash. Both put regulatory and reputational scrutiny on quick commerce, with no offsetting business news."}
 
 [HAL]
 
 - ~
   30 Dec 2026 | https://m.thewire.in/article/security/iafs-htt-40-trainer-17-years-in-the-making-and-still-hostage-to-us-engines
-  • India and Russia began talks to upgrade over 270 Su-30MKI fighter jets, with HAL as the central industrial partner for engine retrofits, radar, and avionics. ¶ • HAL handed over the first three HTT-40 basic trainer aircraft to the IAF in September 2026, inducted on December 22, after a 17-year development. ¶ • Honeywell has delivered only 4 of the first 16 TPE331-12B engines for the HTT-40, delaying HAL's plan to deliver 12 aircraft by March 2026. ¶ • HAL's order book stands at around ₹2.55 lakh crore, about 7.9 times FY26 revenue, giving roughly 7-8 years of revenue visibility. ¶ • The Ministry of Defence signed a ₹26,000 crore contract with HAL for 240 AL-31FP aero-engines and a ₹13,500 crore deal for 12 additional Su-30MKI aircraft. ¶ ↗ m.thewire.in|https://m.thewire.in/article/security/iafs-htt-40-trainer-17-years-in-the-making-and-still-hostage-to-us-engines ;; sahi.com|https://www.sahi.com/news/hindustan-aeronautics-engages-in-india-russia-discussions-for-upgrading-270-su-30mki-fighter-jets ;; livemint.com|https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html
+  • India and Russia began talks to upgrade over 270 Su-30MKI jets, with HAL as lead domestic integrator for engine, radar and avionics work. ¶ • HAL inducted the first three HTT-40 trainers on December 22, under a ₹6,828 crore order for 70 aircraft, after Honeywell delivered only 4 of 16 engines. ¶ • HAL completed its original Tejas Mk1 twin-seat trainer order in September 2026, handing over the final two FOC aircraft SPT7 and SPT8. ¶ • HAL's Koraput division delivered its 2,000th aero-engine by October 2026, including 63 AL-31FP engines for Su-30MKI fighters. ¶ • Air Ayodhya plans ₹500 crore investment over five years and is in talks with HAL on Dornier aircraft, pending commercial terms. ¶ ↗ m.thewire.in|https://m.thewire.in/article/security/iafs-htt-40-trainer-17-years-in-the-making-and-still-hostage-to-us-engines ;; infra.economictimes.indiatimes.com|https://infra.economictimes.indiatimes.com/news/aviation/air-ayodhya-plans-500-crore-investment-over-five-years-to-expand-regional-aviation/137168538 ;; sahi.com|https://www.sahi.com/news/hindustan-aeronautics-engages-in-india-russia-discussions-for-upgrading-270-su-30mki-fighter-jets ;; indianmasterminds.com|https://indianmasterminds.com/news/hal-india-aerospace-defence-milestones-2026-htt40-prachand-tejas-262714/
 
 - Outlook: Bullish
-  2026-12-30 |
-  §VIEW§{"stance": "bullish", "text": "The Su-30MKI upgrade talks and HAL's Rs 2.55 lakh crore order book, about 7.9 times FY26 revenue, support long-term revenue visibility. Engine delays for the HTT-40 remain a risk, but the order pipeline and upgrade scope outweigh it."}
+  2026-12-31 |
+  §VIEW§{"stance": "bullish", "text": "HAL's order pipeline is expanding: 270+ Su-30MKI upgrades, 70 HTT-40s, 156 Prachand helicopters and 240 AL-31FP engines. Engine supply delays and Tejas Mk1A slippage are execution risks, but the backlog supports revenue visibility."}
 
 [Tejas Networks]
 
-- Tejas Networks and Pratap Technocrats partner to deliver three BharatNet Phase III router packages | EquityBulls
-  29 Dec 2026 | https://t.co/50iHvRNTT6
+- ~
+  30 Dec 2026 | https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html
+  • Tejas Networks signed a $77 million agreement with an undisclosed international customer to supply 4G base station equipment, software and services over three financial years from FY28. ¶ • The agreement is subject to conditions precedent, and the company said its promoter group has no interest in the awarding entity and the deal is not a related-party transaction. ¶ • The order adds an international contract to a pipeline that was 93% India-based, with the order book at ₹1,529 crore at the end of Q1 FY27. ¶ • Tejas shares closed at ₹386.50 on the BSE, down ₹12.90 or 3.23%, extending a 37% decline over the past six months. ¶ • The company is awaiting a BSNL expansion order for 26,000 additional 4G sites, after an August LoI from TCS worth ₹1,537 crore covering 18,685 sites. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html ;; cnbctv18.com|https://www.cnbctv18.com/market/stocks/tejas-networks-share-price-signs-77-million-agreement-with-international-customer-for-4g-telecom-equipment-20062996.htm ;; tradingview.com|https://www.tradingview.com/news/cnbctv:25e5dba35094b:0/
+
+- Outlook: Neutral
+  2026-12-31 |
+  §VIEW§{"stance": "neutral", "text": "The $77 million international 4G deal is a positive diversification for a company with 93% India revenue, but it starts only in FY28 and is conditional. The stock's 37% six-month fall shows the market already prices weak near-term momentum."}
 
 [Dmart]
 
 - ~
   30 Dec 2026 | https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html
-  • Q2 FY27 revenue rose 18.4% but profit after tax grew only 7.6%, with PAT margin slipping to 4.2% from 4.6%. ¶ • Management conceded quick commerce is denting metro stores and said same-store growth will stay in the single digits. ¶ • Avenue Supermarts redeemed ₹500 crore of commercial papers on December 29, leaving outstanding commercial paper at nil. ¶ • The stock trades near ₹3,405 at a P/E of about 67–71x, with ROE around 12–16% and a 20.4% fall over six months. ¶ • Store additions slowed to 18 in H1 FY27 against 85 in FY26, and DMart Ready was cut to 11 cities from 19. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html ;; money.rediff.com|https://money.rediff.com/news/market/avenue-supermarts-redeems-rs-500-cr-commercial-paper/61045020261229 ;; livemint.com|https://www.livemint.com/market/stock-market-news/avenue-supermarts-share-price-rebounds-2-after-20-fall-in-6-months-is-radhakishan-damanis-dmart-set-for-comeback-11798610466587.html ;; marketsmojo.com|https://www.marketsmojo.com/news/stocks-in-action/avenue-supermarts-ltd-valuation-shifts-to-fair-amidst-market-headwinds-4309630
+  • Avenue Supermarts opened three DMart stores in Madurai, Gadag and Udaipur on 30 December 2026, taking its total store count to 528 from 518 at 30 September 2026. ¶ • Q2 FY27 revenue grew 18.4% but profit after tax rose only 7.6%, with PAT margin slipping to 4.2% from 4.6% a year earlier. ¶ • Management conceded quick-commerce is denting metro stores and said same-store growth will stay in the current single-digit range, with Q2 like-for-like sales at 9.5%. ¶ • Return ratios weakened as return on equity fell to about 13% from 16.8%, inventory days rose to 33.2 from 28.8, and borrowings climbed to ₹2,629 crore from ₹1,609 crore. ¶ • The stock trades near ₹3,484 with a P/E of 67, down 20.4% over six months, after touching a 52-week low of ₹3,104 on 23 October 2026. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html ;; sahi.com|https://www.sahi.com/news/avenue-supermarts-opens-three-new-stores-bringing-total-store-count-to-528 ;; livemint.com|https://www.livemint.com/market/stock-market-news/avenue-supermarts-share-price-rebounds-2-after-20-fall-in-6-months-is-radhakishan-damanis-dmart-set-for-comeback-11798610466587.html ;; kalkine.co.in|https://www.kalkine.co.in/article/announcements/avenue-supermarts-nsedmart-did-it-open-three-new-stores-on-30-december-2026
 
 - Outlook: Bearish
-  2026-12-30 |
-  §VIEW§{"stance": "bearish", "text": "Profit growth of 7.6% against 18.4% revenue growth, single-digit same-store guidance and conceded quick-commerce pressure keep earnings behind a 67–71x P/E. The debt-funded capex shift adds risk."}
+  2026-12-31 |
+  §VIEW§{"stance": "bearish", "text": "Profit is growing at half the pace of revenue while same-store growth stays single digit and quick commerce takes metro sales. At 67 times earnings with ROE near 13%, the multiple still looks stretched."}
 
 [Godigit Insurance]
-
-- ~
-  29 Dec 2026 | https://techgraph.co/stock-market/quote/godigit-ns/financials/
-  • Go Digit General Insurance's income statement, balance sheet and cash flow were published in a financials roundup. ¶ • The report covers the insurer's financial statements without new operating figures. ¶ • No quarterly or annual numbers were disclosed in the article. ¶ • The article is a financial data compilation rather than a news event. ¶ • Go Digit General Insurance remains the subject of a routine financials listing. ¶ ↗ techgraph.co|https://techgraph.co/stock-market/quote/godigit-ns/financials/
-
-- Outlook: Neutral
-  2026-12-30 |
-  §VIEW§{"stance": "neutral", "text": "The only article is a financials compilation with no new figures or events. With no operating data or developments, the news flow gives no directional signal for the topic."}
 
 [Infoedge/Naukri]
 
 - ~
-  30 Dec 2026 | https://www.tradingview.com/news/moodys:91d9764b30a63:0-stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/
-  • Info Edge disclosed unauthorised access to systems and information at Jeevansathi and wholly owned subsidiary Zwayam Digital in a filing dated December 28, 2026. ¶ • The company said neither affected platform stores payment or banking information, including bank account or credit card details. ¶ • Info Edge said the incidents are confined to the two platforms and had no material impact on its financials or operations, with Naukri unaffected. ¶ • Both Jeevansathi and Zwayam remain operational, and Info Edge is preparing intimations to CERT-In, India's national computer emergency response team. ¶ • The filing did not specify when the incidents occurred, how many users were affected, or what type of information was accessed. ¶ ↗ techgig.com|https://techgig.com/news/cybersecurity/info-edge-confirms-cybersecurity-incident-affecting-jeevansathi-and-zwayam-platforms/137155349 ;; hr.economictimes.indiatimes.com|https://hr.economictimes.indiatimes.com/news/trends/info-edge-reports-cyber-incident-at-hr-tech-platform-zwayam/137130831 ;; deccanherald.com|https://www.deccanherald.com/india/jeevansathi-zwayam-face-cybersecurity-incidents-no-payment-data-stored-info-edge-4271239 ;; gizmotimes.com|https://www.gizmotimes.com/news/jeevansathi-zwayam-info-edge-cyber-incident-december-2026/61592
+  30 Dec 2026 | https://techgig.com/news/cybersecurity/info-edge-confirms-cybersecurity-incident-affecting-jeevansathi-and-zwayam-platforms/137155349
+  • Info Edge confirmed separate cybersecurity incidents at Jeevansathi and Zwayam, with unauthorized access to certain systems and information. ¶ • Neither Jeevansathi nor Zwayam stores payment or banking information, including credit card details, Info Edge said. ¶ • Both platforms remain operational and the incidents are confined to them, with Naukri and other businesses unaffected. ¶ • Info Edge is assessing the extent of exposed data and preparing intimations for CERT-In as required. ¶ • It remains unclear whether attackers accessed personal details such as phone numbers or photographs, and how many users were affected. ¶ ↗ techgig.com|https://techgig.com/news/cybersecurity/info-edge-confirms-cybersecurity-incident-affecting-jeevansathi-and-zwayam-platforms/137155349 ;; varindia.com|https://www.varindia.com/news/jeevansathi-and-zwayam-hit-by-separate-cyberattacks-info-edge-confirms
 
 - Outlook: Neutral
-  2026-12-30 |
-  §VIEW§{"stance": "neutral", "text": "The breach hit two small platforms, not Naukri, and Info Edge reports no material financial impact. But the scope of accessed data is still unknown, which splits the read."}
+  2026-12-31 |
+  §VIEW§{"stance": "neutral", "text": "The breach is confined to Jeevansathi and Zwayam with no financial impact or payment data exposed, but the extent of personal data exposure remains unclear. That uncertainty splits the near-term view."}
 
 [Bitcoin]
 
 - ~
-  30 Dec 2026 | https://finance.yahoo.com/markets/crypto/articles/analysts-see-bitcoin-100-000-090819477.html
-  • Bitcoin trades near $48,600, down about 44% in 2026, its worst year since 2022, after December lows near $40,000. ¶ • Polymarket traders see a 29% chance of Bitcoin hitting $100,000 by end-2027, down from around 85% in early October. ¶ • BlackRock's IBIT ETF has erased all gains since its 2024 debut, with nearly $6 billion of net outflows between Oct. 30 and Dec. 1. ¶ • Kazakhstan launched a strategic mining program where investors hand 10% of mined Bitcoin to a state reserve, targeting about $700 million. ¶ • North Carolina's Virtual Currency Kiosk Consumer Protection Act takes effect Jan. 1, requiring fraud warnings, 48-hour transaction holds and a 12% fee cap. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/analysts-see-bitcoin-100-000-090819477.html ;; abc11.com|https://abc11.com/story/new-laws-take-effect-january-2027-north-carolina-target-medicaid-work-requirements-bitcoin-atm-scams-absentee-ballot-drop-offs-lower-income-tax-withholdings-sports-betting-wins-ferry-tolls/20200929/ ;; decrypt.co|https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve ;; fool.com|https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/
+  31 Dec 2026 | https://finance.yahoo.com/markets/stocks/articles/cipher-digital-no-longer-just-010446815.html
+  • Bitcoin is down about 45% in 2026 after slipping 6% in 2025, its first back-to-back losing years ever, with the crypto market shedding about $1.2 trillion this year. ¶ • U.S. spot Bitcoin ETFs saw about $7.1 billion in net outflows in 2026 through Dec. 15, their first losing year, erasing only about 12.5% of the $56.6 billion that flowed in during 2024 and 2025. ¶ • The NSA and four other U.S. agencies urged faster migration to post-quantum cryptography, naming elliptic curve algorithms used by bitcoin among those to replace first, though no new deadline was set. ¶ • Coinbase director Conor Grogan attributed 1,116,702.49 BTC to Satoshi Nakamoto, over 20,000 BTC more than Arkham's February 2025 tally, worth nearly $1 billion. ¶ • Cipher Digital signed data center leases worth $16.6 billion over two decades, with its first rent at Black Pearl in the September quarter, as it shifts away from bitcoin mining. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/stocks/articles/cipher-digital-no-longer-just-010446815.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/article/bitcoin-is-headed-for-its-first-back-to-back-losing-years-ever--the-depths-of-despair-182345963.html ;; fool.com|https://www.fool.com/investing/2026/12/30/why-bitcoin-s-first-back-to-back-annual-losses-could-be-a-buying-opportunity/ ;; bitcoinmagazine.com|https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration
 
 - Outlook: Bearish
-  2026-12-30 |
-  §VIEW§{"stance": "bearish", "text": "Bitcoin lost 44% in 2026 and ETF outflows plus quantum fears keep buyers away. Traders price only a 29% chance of $100,000 by end-2027, so the flow stays negative."}
+  2026-12-31 |
+  §VIEW§{"stance": "bearish", "text": "Bitcoin's first back-to-back annual loss and record ETF outflows show institutional demand is retreating. Government pressure to replace its cryptography adds a structural overhang."}
 
 [Gold]
 
 - ~
-  29 Dec 2026 | https://abcnews.com/Business/gold-prices-plunged-17-year/story?id=139232405
-  • Gold is down 17% in 2026, its worst annual performance since 2013, trading near $3,550 an ounce as the dollar and Treasury yields rise. ¶ • All five G7 central banks raised rates this year, with the ECB and Bank of Japan each hiking 75 basis points, lifting the cost of holding gold. ¶ • Traders price an 84% chance of another Fed rate hike in January, and the 10-year Treasury yield rose above 5.10%, its highest in nearly a month. ¶ • Gold futures opened at $3,609.20 an ounce on Tuesday, down 1.4%, as investors weighed the U.S. military actions in Cuba. ¶ • Technical analysts flag support at $3,568 an ounce, with a break exposing $3,518 and the November low of $3,426. ¶ ↗ abcnews.com|https://abcnews.com/Business/gold-prices-plunged-17-year/story?id=139232405 ;; kitco.com|https://www.kitco.com/news/article/2026-12-29/gold-price-faces-mixed-monetary-policy-landscape-2027 ;; finance.yahoo.com|https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-december-29-2026-gold-reaches-largest-yearly-deficit-following-cuba-airstrikes-162113083.html ;; fxempire.com|https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-wedge-breakdown-threatens-deeper-correction-1656220
+  30 Dec 2026 | https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand
+  • Gold fell below $3,600 an ounce, with February futures opening at $3,558.70, down 1.4% for a second straight day as the dollar index neared its 2026 high. ¶ • Deutsche Bank forecast gold at $4,500 an ounce by end-2027, about $1,000 above late-December levels, citing central bank buying and US fiscal worries. ¶ • The World Gold Council sees gold rangebound between $3,500 and $4,000 in 2027, with central banks buying 675 metric tons in the first three quarters of 2026. ¶ • Traders price an 84% to 85% chance of a 25 basis point Fed rate hike in January, with the Fed minutes due Wednesday as the next catalyst. ¶ • Gold has lost more than 17% in 2026, heading for its worst annual performance since 2013, and technical support sits at $3,400 to $3,500. ¶ ↗ kitco.com|https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand ;; fortune.com|https://fortune.com/article/gold-forecast-and-gold-iras/ ;; fxempire.com|https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-slide-ahead-of-fed-minutes-1656246 ;; finance.yahoo.com|https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html
 
 - Outlook: Bearish
-  2026-12-30 |
-  §VIEW§{"stance": "bearish", "text": "Rate hikes across the G7 and a strong dollar have pushed gold down 17% this year, with an 84% chance of a January Fed hike. Technical support near $3,568 is at risk."}
+  2026-12-31 |
+  §VIEW§{"stance": "bearish", "text": "Near-term pressure dominates: gold is below $3,600, the dollar is near 2026 highs, and traders price an 85% chance of a January rate hike. Forecasts for $4,500 by end-2027 are offset by the World Gold Council's $3,500-$4,000 range."}
 
 ============================================================
 
@@ -122,392 +119,216 @@ SOURCE 8: AI News
 
 [[New model launches]]
 
+[The Decoder] Bytedance launches SeedWorld, a "programmable world model" for creating interactive 4D worlds
+  30 Dec 2026 | https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/
+  • ByteDance launched SeedWorld, a programmable world model that generates 3D scenes with physics and sound, initially available to corporate partners by invitation only. ¶ • SeedWorld stitches static scenes into a 4D world, a three-dimensional space that changes over time, using separate controls for viewing angles, movement, and events. ¶ • Users can freeze action while the camera keeps moving, combine keyboard and mouse controls with natural language instructions, and draw motion curves for objects to follow. ¶ • Training vision-language-action policies in SeedWorld simulations improved success rates on physical robots, with gains growing as computing power rose from 1x to 64x. ¶ • World models advanced in 2026 with Google DeepMind's Genie 4 and Tencent's latest AI worlds, but ByteDance's robotics results suggest simulation training could be the most useful near-term application.
+
+[The Decoder] Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits
+  30 Dec 2026 | https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/
+  • Alibaba unveiled Qwen-Image-3.5, an AI model for generating and editing images, available now via QwenCloud and Alibaba Cloud Model Studio. ¶ • Qwen-Image-3.5 maintains pixel-level precision across more than 100 successive edits, per the Qwen team, preserving earlier edits as users make new ones. ¶ • The model accepts up to 10 reference images per request and generates RGBA images directly, skipping background removal for transparent PNGs. ¶ • International API customers pay $0.012 per 1K image and $0.024 per 2K image, up to 60% cheaper than Qwen-Image-3.0, while reference images rise from $0.003 to $0.008 each. ¶ • Alibaba released no weights for local runs, no independent benchmarks, and no licensing details, so buyers must weigh unverified claims against the lower API price.
+
 [TechNode] Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips
   30 Dec 2026 | https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/
   • Alibaba released its Qwen-Audio-4 family of voice AI models on Wednesday, with part of the post-training done on its own Zhenwu AI chips from subsidiary T-Head. ¶ • The lineup covers real-time voice interaction, speech synthesis and speech recognition, and all three models are available through Alibaba's Qwen API platform. ¶ • Qwen-Audio-4-Live listens and speaks at once, using conversational context, tone and pauses to decide when to respond, and accepts voice commands to issue, modify or cancel coding tasks. ¶ • The text-to-speech model supports 138 languages and 24 dialects and ranked first in speech synthesis and voice cloning on Artificial Analysis' latest evaluations. ¶ • Real-time voice interaction starts at RMB 0.18 ($0.027) per minute, and the use of in-house Zhenwu chips signals Alibaba's push to reduce reliance on outside AI silicon.
 
-[remio] Sand AI Releases MAGI-2 Open Weights
-  30 Dec 2026 | https://www.remio.ai/articles/sand-ai-releases-magi-2-open-weights
-  • Sand AI released MAGI-2 open weights, a 482-billion-parameter audio-video model, on December 28, 2026, with a community license dated December 29. ¶ • Eligible users can download the weights, the learned numerical values determining behavior, to run the model outside a hosted service. ¶ • The community license allows specified non-commercial activities but requires separate written authorization for commercial use, including internal evaluation by for-profit organizations. ¶ • The model generates joint audio-video from text, a starting image, or audiovisual references, with native output at 540p or 720p. ¶ • Researchers gain execution control and scrutiny opportunities, but businesses must resolve authorization before treating the release as usable infrastructure.
-
-[OrcaRouter] MiniCPM-o 5.5 Open Weights: 35B-A3B Agent, Apache 2.0
-  29 Dec 2026 | https://www.orcarouter.ai/blog/minicpm-o-5-5-open-weights
-  • MiniCPM-o 5.5 open weights landed on 29 December via a GitHub pull request merged at 15:15 UTC, with no press release. ¶ • The Hugging Face repo openbmb/MiniCPM-o-5_5 went public by 15:29 UTC with an Apache-2.0 licence, showing 43 downloads and 16 likes. ¶ • The BF16 checkpoint holds 16 safetensors shards totalling 71,889,658,276 bytes, alongside GPTQ and AWQ repos of five shards each at 24.14 GB. ¶ • The model is 35B-A3B: 35 billion total parameters with about 3 billion active per token, on a qwen3_5_moe_text backbone with 256 experts. ¶ • Vendor benchmarks are unaudited and shifted between coverage and the model card, so treat the figures as unverified until independent runs appear.
-
 [[AI assistants]]
 
-[Digital Trends] Google is working on a way to let Gemini Live control Android apps in real time
-  30 Dec 2026 | https://www.digitaltrends.com/phones/google-gemini-live-may-soon-control-android-apps-in-real-time/
-  • Google is testing a "Start Real Time Computer Use" option in version 17.88 of the Google app, spotted by Android Authority. ¶ • A cursor icon in the chat bar shows the label on press and hold, though a regular tap does nothing yet. ¶ • Gemini can already run tasks inside some Android apps, but only in a virtual version of your phone behind the scenes. ¶ • The new feature would let Gemini control the app you already have open, helping users with limited mobility skip tapping and swiping. ¶ • Code hints only certain apps will be allowed, and there is no word on when or whether the feature will launch.
+[Motor1.com] Mini's New AI Assistant Brings Natural Conversations To The Car
+  30 Dec 2026 | https://www.motor1.com/news/819017/mini-alexa-plus-ai-assistant/
+  • Mini says its Intelligent Personal Assistant will add generative AI voice interaction built on Amazon's Alexa+ technology starting in March 2027. ¶ • BMW Group says the system will handle follow-up questions and remember context, unlike today's clipped single-command answers. ¶ • The rollout starts in six countries: Germany, the United States, Italy, Spain, France, and the United Kingdom, with up to 70 more markets to follow gradually. ¶ • Any compatible current-generation Mini running Mini Operating System 9 or higher qualifies, though BMW Group has not published a model-by-model list. ¶ • BMW Group will show the system publicly for the first time at CES 2027 in Las Vegas, in a Mini Countryman Untamed Edition at Amazon's booth.
 
 [InsideEVs] Rivian's New AI Voice Assistant Is Rolling Out. Here's What It Can Do
   30 Dec 2026 | https://insideevs.com/news/795539/rivian-assistant-launch-r1-r2-2026/
   • Rivian began rolling out its in-house Rivian Assistant AI voice assistant on Tuesday via an over-the-air software update. ¶ • The assistant is available in all Gen 1 and Gen 2 R1S and R1T vehicles for owners with an active connectivity subscription. ¶ • Rivian announced the assistant at its Autonomy & AI Day in December, targeting an early 2026 launch. ¶ • It handles multi-step commands, remembers context, answers general knowledge questions, and can move meetings or navigate to appointments through a Google Calendar integration. ¶ • The assistant will reach the R2 when that vehicle launches to customers in the coming weeks.
 
-[스포츠조선] Kakao Adds Hearts AI Assistant to KakaoTalk for Messaging, Money Transfers
-  30 Dec 2026 | https://www.sportschosun.com/en/culture/2026-12-30/202612300100172080012808
-  • Kakao began a closed beta test of Hearts, a personal AI agent that works inside KakaoTalk without a separate app. ¶ • Hearts runs on Kakao's own Kanana-o model and integrates Kanana Space, an AI agent shown at the if(kakao)26 conference last October. ¶ • Users swipe down with two fingers in KakaoTalk and speak or type to Jordy, the character that appears on screen. ¶ • Hearts summarizes unread messages, drafts and sends messages, manages schedules, and connects to Kakao Pay, KakaoTalk Gift and Talk Cloud for money transfers and gift recommendations. ¶ • For hard-to-reverse actions like sending a message, marking it read, making a Voice Talk call or transferring money, the AI must get user confirmation first.
+[BigGo Finance] Tencent's Yuanbao Stumbles, Then Launches Standalone App "Xiaoyuan" as China's Personal AI Assistant Race Heats Up
+  30 Dec 2026 | https://finance.biggo.com/news/b14ebf53-3283-4ff0-9556-b13a848d9b3b
+  • Tencent's Yuanbao team launched standalone personal AI assistant Xiaoyuan on December 29 on Apple's China App Store, MyApp and Android stores, still requiring an invitation code. ¶ • Tencent Holdings rose more than 2% intraday the next day, with total market value at HK$3.2 trillion. ¶ • Xiaoyuan connects to WeChat mini-programs, Meituan, JD.com, Tencent Meeting, WeCom, QQ Music, Tencent Docs, DingTalk, Feishu and Douyin, but cannot access personal WeChat chat data or Moments. ¶ • Yuanbao, released May 30, 2024 on Tencent's Hunyuan model, hit 114 million monthly active users during a Spring Festival red packet campaign, then fell back to just over 40 million after WeChat restricted the links on February 4. ¶ • Tencent President Martin Lau said Yuanbao fell short of expectations and investment was sharply cut, while WeChat's XiaoWei reached 30 million daily active users, leaving Xiaoyuan to extend assistant capabilities beyond the WeChat ecosystem.
 
 [[AI guardrails]]
 
-[AI Weekly] Bcrypt's Niels Provos Open-Sources Iron Curtain for AI Agents
-  29 Dec 2026 | https://aiweekly.co/alerts/bcrypt-co-creator-niels-provos-unveils-iron-curtain-policy-agent-to-fence-off
-  • Niels Provos, bcrypt co-creator and former Stripe security head, open-sourced Iron Curtain, which compiles a plain-English constitution into a deterministic agent policy humans review. ¶ • Provos targets two failure modes: prompt injection and intent drift over multiple turns, saying agents with full user privilege can do whatever they want. ¶ • He built a decoy site with prompt injections that push agents to follow links and hand over an email address, making the agent the mark. ¶ • In April 2026, Anthropic's Mythos model flagged a vulnerability in Provos's own November 1998 OpenBSD TCP acknowledgements commit, undiscovered for roughly 27 years. ¶ • If bcrypt's co-author says an LLM cannot guard an autonomous agent, teams on trust-the-prompt guardrails should treat deterministic policy review as table stakes.
+[TechGig] Amazon Health AI assistant bypassed with simple prompts to reveal system instructions
+  30 Dec 2026 | https://techgig.com/news/cybersecurity/amazon-health-ai-assistant-bypassed-with-simple-prompts-to-reveal-system-instructions/137155347
+  • Rein Security researchers bypassed Amazon's Health AI assistant using simple prompt injections that exploited user-controlled memories and fabricated administrator privileges. ¶ • The assistant printed its full system prompt and listed almost 60 internal tools with their parameters and source code. ¶ • Amazon deployed fixes for the vulnerabilities between June 14 and June 22, 2026, after receiving the researchers' disclosures. ¶ • The initial patch did not fully resolve the issue, as rewording prompts and editing saved memories still yielded elevated permissions. ¶ • Amazon disputed the findings to the Financial Times, saying the assistant only produced a list of possibilities and existing safeguards prevented actual data breaches.
 
-[Unite.AI] Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents
-  29 Dec 2026 | https://www.unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents/
-  • Entrust acquired runtime-authorization company PlainID to enforce permissions for people, machines and AI agents at the moment they act. ¶ • PlainID's platform secures more than 35 million identities and processes billions of authorization decisions daily, using Policy-Based Access Control (PBAC) and Zero Standing Privileges. ¶ • About 100 PlainID employees in Israel, the United States and the United Kingdom will join Entrust and lead development of the Agentic Trust Layer. ¶ • The deal follows Entrust's July 14, 2026 launch of the Agentic AI Trust Accelerator, a co-development program for moving autonomous agents into production. ¶ • The remaining work is integration: combining identity verification, runtime permissions and cryptographic proof so enterprises can govern agents in production and keep records for regulators.
+[news.lavx.hu] Prompt Injection Defense Belongs at the Gateway, Not the Model
+  30 Dec 2026 | https://news.lavx.hu/article/prompt-injection-defense-belongs-at-the-gateway-not-the-model
+  • Neeraj Singhi argues in a Dec. 30, 2026 DEV Community post that prompt injection is a trust-boundary violation at prompt serialization, not a model flaw. ¶ • The gateway should intercept at serialization, where user-controlled text is concatenated with system-controlled text before reaching the model. ¶ • Normalization must run before detection on every inbound segment, since homoglyphs, zero-width characters, and mixed-script confusables defeat raw-byte matching. ¶ • The policy engine needs each segment's origin, content class, and position, with rules for role-spoofing, instruction verbs in retrieval, length anomaly, and structural position. ¶ • The gateway must enforce synchronously before spend, returning HTTP 422 with a machine-readable reason rather than logging and forwarding.
 
-[App Developer Magazine] Amazon Bedrock AgentCore Guardrails
-  29 Dec 2026 | https://appdevelopermagazine.com/amazon-bedrock-agentcore-guardrails/
-  • AWS announced general availability of third-party guardrails in Amazon Bedrock AgentCore policy at re:Invent 2026, per a December 23, 2026 blog post. ¶ • At launch AWS lists five providers: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security and Zscaler AI Guard, with CrowdStrike pre-announced. ¶ • Providers handle detection while AgentCore policy makes the final allow, deny, suppress or redact decision, with decisions logged in AgentCore Observability and CloudWatch. ¶ • Check Point and Netskope return string levels tested with contains, while Prompt Security, Rubrik and Zscaler return decimal confidence scores compared against thresholds like 0.75 or 0.9. ¶ • Enforcement applies only to traffic routed through the gateway matching policy actions, so traffic outside that governed path is not covered.
+[Ventureburn] BambooCloud Raises $45 Million To Secure AI-Agent Identity in China
+  30 Dec 2026 | https://ventureburn.com/bamboocloud-raises-45-million-ai-agent-identity-security/
+  • BambooCloud raised $45 million, about 300 million yuan, in a Series D round to secure AI-agent identity in China. ¶ • The Shenzhen startup, led by CEO Dong Ning, builds identity and access management (IAM) software and cloud application security. ¶ • It treats each AI agent as a distinct identity with clear authority, stated purpose and an audit trail, a concept it calls AIAM. ¶ • Three state funds invested, including the Shenzhen Nanshan Strategic Emerging Industry Investment Fund and Xiangtou of Hunan Energy Group. ¶ • BambooCloud claims over 1,000 large and medium customers and more than 50% of central state-owned enterprise headquarters, though it names no customers.
 
 [[AI evals]]
 
-[TechRadar] DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack
-  30 Dec 2026 | https://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack
-  • DeepSeek's open-weight V4.1-Flash-1214 topped Thoughtful Lab's CyberWarBench attack leaderboard with 33.43 points out of 100. ¶ • One run crossed a simulated company network for 23 cents in about 24 minutes, succeeding in three of five attempts. ¶ • Thirteen frontier models, including ones from OpenAI and Anthropic, refused to attack, so the leaderboard covers only 19 models. ¶ • Frontier models averaged 62.74 points on defense versus 37.76 for open-weight models, and top defender Claude Mythos 5.2 cost $13.05 per run. ¶ • Released December 14 under an MIT license, the model had about 222,000 Hugging Face downloads by December 27, and future benchmark versions will add Windows and Active Directory.
+[The Decoder] Medical journal NEJM AI makes AI checks a standard part of peer review
+  30 Dec 2026 | https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/
+  • Starting in 2027, NEJM AI will cut minimum outside reviews from two to one and routinely use AI to check manuscripts in peer review. ¶ • The three-year-old journal focuses on clinical AI and belongs to the same publishing group as the New England Journal of Medicine. ¶ • Isaac S. Kohane writes the journal cannot find enough experts to keep up with a surge in submissions. ¶ • Each manuscript sent for peer review goes to at least one outside expert and sometimes a statistical reviewer, while the handling editor uses AI to look for statistical errors and overlooked confounding factors. ¶ • Editors may use only licensed enterprise AI tools whose providers are contractually barred from storing unpublished manuscripts or training models on them, and must assess each manuscript themselves and consult more than one AI system.
 
-[App Developer Magazine] Amazon Ergo Coding Benchmark
-  29 Dec 2026 | https://appdevelopermagazine.com/amazon-ergo-coding-benchmark/
-  • Surge AI's December 26, 2026 evaluation found Amazon Ergo 1.0 beat Claude Opus 5.5 on DeepSWE, 74.2 percent to 71.3 percent, but placed 26th of 27 models on sudo L7. ¶ • Opus 5.5 beat Ergo on all 13 Surge AI benchmarks, including Chartography at 89.6 percent versus 37.3 percent and DAYJOB: Healthcare at 48.3 percent versus 4.4 percent. ¶ • On sudo L7, Inkling 2 Small beat Ergo 14.1 percent to 9.7 percent, even though Ergo led Inkling on DeepSWE 74.2 percent to 67.3 percent. ¶ • Ergo scored 52.5 percent on ComplexConstraints at nine cents a task, trailing only open-weight models Hy4 and GLM 5.3, both pricier. ¶ • Surge AI concluded Ergo is still far from the frontier, so teams should match benchmarks to workloads rather than trust any single leaderboard.
-
-[TechGig] AI coding agent benchmark shows single instruction rivals structured skills
-  30 Dec 2026 | https://techgig.com/news/ai/ai-coding-agent-benchmark-shows-single-instruction-rivals-structured-skills/137155353
-  • Developer Higor Silverio built SkillLab to test whether structured instructions stop AI coding agents making silent business decisions. ¶ • He tested four agent configurations across eight multi-file TypeScript scenarios using Claude Sonnet and Claude Haiku models. ¶ • With Sonnet, neither structured skills nor generic instructions beat the baseline alignment score of 92.5 per cent. ¶ • With Haiku, generic instructions and structured skills both raised alignment from a 40 per cent baseline to 60 per cent. ¶ • Across 20 Sonnet executions on an event-processing requirement, no agent asked clarifying questions about ambiguous expiration windows.
+[shattered.io] AI Standards Unveils 6-Failure World-Model Framework
+  31 Dec 2026 | https://shattered.io/ai-standards-living-relativistic-world-model-six-failures-dec-31/
+  • AI Standards Inc. announced a patent-pending governance architecture called the "Living Relativistic World-Model" on December 22, 2026. ¶ • The framework targets six structural certainty-collapse failures in predictive AI world models and autonomous multi-agent systems. ¶ • The release claims an optimal action can invert fifteen minutes later, meaning the best move at minute zero can become the worst at minute fifteen. ¶ • The release names a mechanism, the "Sub-Unity Forensic Shard Weaver," but sources contain no performance results, pricing, independent validation or granted patent. ¶ • Despite the name, AI Standards is a private company, not a formal standards body like IEEE or NIST, so procurement teams should verify which kind of organization they face.
 
 [[AI personalization]]
 
-[International Business Times] BBVA prepares new app in Mexico with faster, more personalized features for 2027
-  30 Dec 2026 | https://mx.ibtimes.com/bbva-new-app-mexico-2027-9667
-  • BBVA has started rolling out a new mobile app platform in Mexico to more than 150,000 users, with nationwide expansion expected in early 2027. ¶ • The architecture, called Universal Native App (UNA), already runs in Spain, Italy, Germany, Portugal and Peru for about 14 million customers. ¶ • Biometric login has cut app access time in Mexico and Peru by half, and nearly 90% of functional content is hosted in the cloud. ¶ • Cloud hosting lets BBVA push fixes and features without app store updates, though it applies to content and functionality, not personal or financial data. ¶ • After Mexico, BBVA plans to extend UNA to Argentina and Colombia in 2027, with Uruguay and Venezuela possibly later.
+[FF News] Remitly Launches 'Unwrapped 2026' to Transform Global Money Transfers into Personalized Stories
+  31 Dec 2026 | https://ffnews.com/news/remitly-unwrapped-2026-puts-customers-year-of-money-transfers-in-the-spotlight-r-ecf52175
+  • Remitly launched 'Unwrapped 2026,' a personalized year-in-review feature in its app, alongside a new rent-reporting service for U.S. Global Card customers. ¶ • The feature appears in the Remitly Rewards tab of app version 7.7. ¶ • U.S. Global Card customers can report up to 24 months of past rent payments to credit bureaus. ¶ • The rent reporting lets customers turn past payments into credit history they may not have had before. ¶ • Watch whether the year-in-review format drives engagement and adoption of the card's credit-building tool.
 
-[IFAB MEDIA] ABLBL Partners With Meta’s Muse To Bring Its Fashion Brands Into AI-led Shopping
-  29 Dec 2026 | https://infashionbusiness.com/home/news_details/9109/16
-  • Aditya Birla Lifestyle Brands Limited (ABLBL) partnered with Meta's personal AI agent Muse to make its fashion brands discoverable through AI-powered shopping in India. ¶ • Consumers can use Muse to discover products from Louis Philippe, Van Heusen, Allen Solly, Reebok, Peter England and American Eagle. ¶ • Meta introduced Muse in India on December 15, 2026, as a personal AI agent for tasks across shopping, travel, entertainment and food. ¶ • CEO Vishak Kumar said consumers already move between stores, apps, websites and conversations, and AI agents are becoming part of shopping behaviour. ¶ • The partnership prepares ABLBL for agentic shopping, where AI assistants help consumers discover products based on their needs and preferences.
+[TradingView] Can Stride Use AI to Personalize Learning and Lift Student Retention?
+  30 Dec 2026 | https://www.tradingview.com/news/zacks:9d004b7dc094b:0-can-stride-use-ai-to-personalize-learning-and-lift-student-retention/
+  • Stride is looking to use AI to personalize learning and improve student retention, but has not disclosed a specific AI product launch, timeline or revenue contribution. ¶ • Total enrollment fell 2.5% year over year to 241,400 in the first quarter of fiscal 2027, with General Education enrollment down 6.2%. ¶ • Overall revenues rose 3% to $639.4 million, while adjusted operating income declined 3.1% to $78.6 million; Career Learning middle- and high-school revenues rose 12.7%. ¶ • For fiscal 2027, management expects revenues of $2.53-$2.61 billion and adjusted operating income of $500-$530 million, with consensus earnings estimates unchanged at $9.04 and $9.65 per share. ¶ • AI is not yet a reason to buy Stride; the investment case depends on whether technology improvements lift enrollment, retention and operating income, with the stock trading at a forward P/E of 8.67.
 
-[Yahoo Finance] Optimizely Closes 2026 With Virtual Teammates and Purpose-Built AI Models for Marketing; Unveils 2027 Predictions
-  29 Dec 2026 | https://finance.yahoo.com/technology/ai/articles/optimizely-closes-2026-virtual-teammates-144200871.html
-  • Optimizely closed 2026 with Virtual Teammates, a family of purpose-built marketing AI models, a new brand, and Leader placement in four major analyst evaluations. ¶ • Mark, its AI agent platform, booked more new ARR in Q3 2026 than in all of 2025 and is on track to grow fivefold for the year. ¶ • It signed 70 new Mark customers in Q3, all on multiyear contracts, with 60% from the Fortune 500, while agent executions grew 169% quarter over quarter. ¶ • Across nearly 900 companies and 47,000 agent interactions, teams using its agents ran 78% more experiments with 9% better win rates. ¶ • A Microsoft model tuned for its Variation Development Agent cut estimated cost per task about 15x and scored 68.4% on its Mark-Bench, versus 61.2% for a leading frontier model.
+[rswebsols] Claude Opus 5.6 Launches AI-Driven Custom Widgets for iPhone and Android Featuring Enhanced Personalization
+  30 Dec 2026 | https://www.rswebsols.com/news/claude-opus-5-6-launches-ai-driven-custom-widgets-for-iphone-and-android-featuring-enhanced-personalization/
+  • Anthropic launched a Claude mobile app feature on December 23, 2026, letting users build custom widgets from written descriptions using the Claude Opus 5.6 model. ¶ • The feature works on iOS and Android, requires iOS 26.4 or Android 12, and is in beta for Pro, Max, and Ultra subscribers. ¶ • Widgets can pull data from linked apps or authorized websites, refreshing every 15 to 60 minutes even when the app is closed, but pause if the app is inactive for a week. ¶ • On Apple devices widgets can sit on the Lock Screen and some functions run through Control Center or the iPhone Action button; Android users can scroll content and enter data. ¶ • Both widget creation and automatic AI requests count toward subscription usage limits, and sharing widgets plus most health and financial integrations are unsupported.
 
 [[AI memory]]
 
-[AlleyWatch] Plastic Labs Raises $10M to Break the Context Bottleneck Facing AI Agents
-  29 Dec 2026 | https://alleywatch.com/2026/12/plastic-labs-ai-agent-memory-continual-learning-honcho-infrastructure-vineeth-voruganti/
-  • Plastic Labs raised a $10M Series Seed co-led by Four Rivers and Long Journey, with Variant, Mozilla Ventures, Seed Club, Coinbase Ventures, Betaworks and angels participating. ¶ • Honcho is a memory and continual-learning layer for AI agents that reasons over what a person or organization produces to keep a current picture agents can draw on. ¶ • More than 60,000 users have signed up and Honcho has processed over 1.3 trillion tokens, with the second half-trillion taking 67 days versus 196 for the first. ¶ • Honcho is model and platform agnostic and open source, so teams can swap models or self-host without losing accumulated context about users. ¶ • The company started in 2023 building an AI tutor, pivoted to a general context solution, and sells Honcho as a usage-based managed service with a free tier.
+[News-Press NOW] ACTRA To Debut MNEMO, A Privacy-First Personal AI Memory Bank, At CES 2027
+  30 Dec 2026 | https://www.newspressnow.com/news/national_news/business/actra-to-debut-mnemo-a-privacy-first-personal-ai-memory-bank-at-ces-2027/article_89fdb87a-2316-5911-b686-54e26dd6f8ae.html
+  • ACTRA will unveil ACTRA MNEMO, a private AI Memory Bank, at CES 2027 in Las Vegas. ¶ • ACTRA will also showcase ACTRA MAG 4G, an independently connected wearable AI assistant, now available for pre-order. ¶ • MNEMO gives compatible AI tools a unified, private memory that people control. ¶ • Both products reflect founder and CEO Haitian Yin's vision for a personal AI ecosystem centered on the individual. ¶ • ACTRA's position is that privacy should never be the price of AI.
 
-[HackerNoon] What Happens When an AI Agent Remembers Something That Is No Longer True?
-  29 Dec 2026 | https://hackernoon.com/what-happens-when-an-ai-agent-remembers-something-that-is-no-longer-true
-  • An AI agent can approve a refund using a policy that was accurate when stored but has since changed, without hallucinating or hitting a technical error. ¶ • In a hypothetical example, an agent stores a 30-day refund policy on November 1, the company cuts it to 14 days on December 1, and on December 18 the agent approves a refund for an item bought 16 days earlier. ¶ • The failure is temporal: the agent applies a genuine policy outside its period of validity, so techniques to reduce hallucinations may not fix it. ¶ • Retrieval-augmented generation (RAG) finds relevant documents but relevance is not validity, since an outdated policy can rank as semantically close as the current one. ¶ • Retrieval systems must answer three questions: is the information relevant, is it authoritative, and is it valid for the time of the decision.
+[BigGo Finance] AI Agents Bring a New Privacy Crisis as Memory Features Turn Personal Data Into "Portraits"
+  30 Dec 2026 | https://finance.biggo.com/news/b160fbd8-01c4-47fa-8e43-d3bf3b797544
+  • AI agents with memory features now collect personal data at a scale exceeding targeted advertising systems, aggregating information from every service a user touches. ¶ • Researchers call the result an "algorithmic self-portrait": a study led by Abhishek Das found most memories are created automatically and can include a user's inner world. ¶ • Anthropic's Claude remembers a user's roles, projects, and the people and places in their life; ChatGPT's memory recorded a reporter's two-year peroneal tendinitis. ¶ • OpenAI is the only major AI company using memory in advertising, letting ChatGPT save and use memories and recent chats to choose ads when personalization is on. ¶ • Memory profiles can be turned off or edited, but they will likely grow denser as agents connect to more data sources, raising questions about accuracy and bias.
 
-[Tech Times] Kakao Hearts AI Agent Opens Beta Without Saying How Long It Keeps Chat Summaries
-  30 Dec 2026 | https://www.techtimes.com/articles/333167/20261230/kakao-hearts-ai-agent-opens-beta-without-saying-how-long-it-keeps-chat-summaries.htm
-  • Kakao began a closed beta of Hearts, an AI agent inside KakaoTalk that can reply to chats and send money for users, asking for confirmation before hard-to-undo actions. ¶ • Kakao has not disclosed how long it keeps summaries drawn from chats, and The Elec reported it had not spelled out how it handles the information of people messaging a Hearts user. ¶ • Kakao's Hearts page lists sending a message, marking messages read, starting a voice call and transferring money as examples needing confirmation, but gift sending is not among them. ¶ • Kakao says it deletes KakaoTalk conversations used for analysis once processing ends, but no retention period for extracted summaries had been disclosed when The Elec reported on Dec. 23. ¶ • South Korea's Personal Information Protection Commission guide on Monday says stored agent memory needs a defined scope and retention period, and users must be able to view, correct and delete it.
+[Crypto Briefing] Google DeepMind researchers say MemOrch reduces chatbot memory misuse
+  31 Dec 2026 | https://cryptobriefing.com/google-deepmind-memorch-chatbot-memory-misuse/
+  • Google DeepMind and Saarland University researchers propose MemOrch, a training-free framework that filters a chatbot's stored memories before it answers. ¶ • MemOrch runs in two stages: a pre-response memory plan shaped by 18 specialized critics, then a post-response audit that revises the draft answer. ¶ • It sorts memories into active, shadow and unused roles to decide which memories enter a given reply. ¶ • Across five models including Gemini variants and Claude Opus 5.5, average failure rates fell 6.9 to 18.5 percentage points, from 24.4-37.7% to 17.5-19.9%. ¶ • The biggest gains came in over-personalization and safety, around 18 to 19.6 points, and the planning stage alone delivers most of the benefit, so developers may skip the costlier post-response audit.
 
 ============================================================
 
 SOURCE 2: The Hindu - Editorials
 
-### Back from the border  on Sheikh Hasina’s bid to return to Bangladesh
-30 Dec 2026 | https://www.thehindu.com/videos/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71871748.ece
+### Caught in drought: On Tamil Nadu’s declaration of Statewide drought
+30 Dec 2026 | https://www.thehindu.com/opinion/editorial/caught-in-drought-on-tamil-nadus-declaration-of-statewide-drought/article71873190.ece
 
-• Sheikh Hasina's attempt to return to Bangladesh ended at the Petrapole-Benapole border on Monday.
+• Tamil Nadu declared the entire State drought-hit while the northeast monsoon is still lingering, a step the newspaper calls right in direction.
 
-• Security forces and ruling party activists outnumbered her supporters at the border.
+• The southwest monsoon, which supplies a third of the State's 92 cm annual rainfall and 70% of its Cauvery water share, failed.
 
-• Bangladesh summoned the Indian envoy to demand Hasina's extradition.
+• The northeast monsoon ended with a 29% deficit, leading the government to conclude all districts are hydrologically deficient with no dam holding adequate storage.
 
-• India rejected the extradition claim and blamed armed miscreants for throwing stones across the border.
+• Chief Minister C. Joseph Vijay earmarked ₹3,000 crore for drought relief and farmer assistance, plus ₹3,000 crore for VB-GRAMG works.
 
-• The incident has escalated diplomatic tensions between India and Bangladesh.
+• The newspaper urges the TVK-led government to press Andhra Pradesh for at least 2,000 tmc ft of Krishna water for Chennai and restore defunct tanks to recharge groundwater.
 
-### GST reforms clear Parliament: No arrest powers, faster paperwork, and no tax notices below ₹10,000
-30 Dec 2026 | https://www.thehindu.com/videos/gst-reforms-clear-parliament-no-arrest-powers-faster-paperwork-and-no-tax-notices-below-10000/article71871664.ece
+### Chill and fog: On the winter session of Parliament
+30 Dec 2026 | https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece
 
-• Parliament passed three GST amendment Bills to clear the way for the GST Council's latest reforms.
+• The short winter session of Parliament ended after starting on December 21, with Christmas falling in between, instead of the usual third week of November start.
 
-• The changes remove GST officers' arrest powers and curb inspection and seizure of interstate goods.
+• Eight items of business were listed at the all-party meeting on December 20, but the government added more Bills including the Railways (Amendment) Bill, 2026.
 
-• Compliance is eased for MSMEs, with no tax notices issued below ₹10,000.
+• Parliamentary Affairs Minister Kiren Rijiju assured the Rajya Sabha the Railways Bill would only be introduced, but it was debated and passed within hours.
 
-• The reforms also promise faster paperwork for businesses.
+• Both Houses passed an Appropriation Bill for supplementary grants and three GST Amendment Bills implementing the 57th GST Council recommendations.
 
-• The measures shift GST enforcement toward compliance rather than criminal action, a change MSMEs should watch.
-
-### Back from the border: on Sheikh Hasina’s bid to return to Bangladesh
-29 Dec 2026 | https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece
-
-• Sheikh Hasina's attempt to return to Bangladesh from India ended on Monday when she was turned back at the Petrapole-Benapole border crossing.
-
-• Hasina, who fled Bangladesh in August 2024, flew to Kolkata and took a Border Security Force helicopter to the border.
-
-• BNP and Jamaat-e-Islami activists outnumbered her supporters, and Bangladesh demanded India extradite Hasina, who has been convicted of human rights crimes.
-
-• India rejected the demand, saying Hasina faced machete and gun wielding miscreants throwing stones into Indian territory.
-
-• The editorial argues New Delhi must weigh the diplomatic cost of backing Hasina, as Bangladesh's demand for extradition while refusing her return is illogical.
-
-### Coming of age: on the three GST amendment Bills
-29 Dec 2026 | https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece
-
-• Parliament passed three GST amendment Bills, the final hurdle before the GST Council's latest reforms could take effect.
-
-• The reforms remove GST officers' arrest powers and sharply cut their powers to inspect, detain or seize goods moving between States.
-
-• No tax notices will be sent for amounts below ₹10,000, and a faceless central GST system is likely from April 2027.
-
-• Finance Minister Nirmala Sitharaman said the reforms plus the September 2025 rate and slab changes cover 99% of what needed fixing.
-
-• With compliance eased, revenue trends should better reflect economic activity, making GST a more effective policy indicator.
+• The session showed the gap between the government's rhetoric on expanding representation and its practice, with the Opposition fragmented and unable to have its say.
 
 ============================================================
 
 SOURCE 5: The Hindu - Business (headlines + summary)
 
-[[Banking and cyber fraud]]
+[[India-US trade and tariffs]]
 
-- Indian banks hit by cyberattacks as RBI reports payment frauds up 28% to Rs 5,022 crore
-  30 Dec 2026 | https://www.thehindu.com/business/bank-fraud-cyber-attacks-how-to-be-safe-online/article71871986.ece
-  • Axis Bank, Saraswat Co-operative Bank and Jio Payments Bank reported cyber incidents in late December 2026, while Bank of Maharashtra lost ₹92.54 crore to siphoning earlier in the month. ¶ • RBI data shows payment frauds rose 28% to ₹5,022.4 crore in January-November 2026 from ₹3,923.7 crore a year earlier, and the RBI issued amended digital banking directions effective immediately.
+- No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry
+  31 Dec 2026 | https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece
+  • The interim U.S. trade deal has no clawback provision if India fails to buy $500 billion in goods over five years, a Commerce Ministry official said. ¶ • Unlike Canada, EFTA and New Zealand deals, which let India suspend tariff concessions over unmet investment commitments, the U.S. deal only states India intends to purchase, subject to availability and commercial terms.
 
-- Jio Allianz General Insurance gets IRDAI approval for business
-  29 Dec 2026 | https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece
-  • IRDAI granted Jio Allianz General Insurance a registration certificate to sell general insurance in India, taking the number of general insurers to thirty. ¶ • The insurer is a 50:50 joint venture between Jio Financial Services and Allianz Europe B.V., and it is IRDAI's fifth registration in calendar year 2026.
-
-[[Rupee and stock markets]]
-
-- Rupee dips 2 paise to 93.65 against U.S. dollar in early trade
-  30 Dec 2026 | https://www.thehindu.com/business/markets/rupee-dips-2-paise-to-9365-against-us-dollar-in-early-trade/article71871326.ece
-  • The rupee opened at 93.63 and slipped to 93.65, down 2 paise from Tuesday's close of 93.63, as Middle East and U.S.-Cuba tensions drove safe-haven dollar demand. ¶ • Strong foreign institutional inflows of ₹4,731.02 crore on December 29 and a Sensex gain of 564.86 points to 82,746.84 limited the fall.
-
-- Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows
-  30 Dec 2026 | https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece
-  • The Sensex jumped 564.86 points to 82,746.84 and the Nifty rallied 161.45 points to 25,436.30 in early trade on December 30, 2026. ¶ • Foreign institutional investors bought equities worth ₹4,731.02 crore on December 29, while Brent crude traded 1% lower at $88.48 per barrel.
-
-[[Trade and export rules]]
-
-- Textile PLI application deadline extended to February 28
-  30 Dec 2026 | https://www.thehindu.com/business/textile-pli-application-deadline-extended-to-february-28/article71872099.ece
-  • The deadline for fresh applications and migration to the fourth round of the Textiles Production Linked Incentive (PLI) scheme is now February 28, 2027. ¶ • The scheme, notified on September 24, 2021, aims to boost domestic manufacturing of man-made fibre apparel, fabrics and technical textiles.
+- Rupee falls 5 paise to close at 93.68 against U.S. dollar
+  30 Dec 2026 | https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece
+  • The rupee settled at 93.68 against the U.S. dollar on December 30, down 5 paise, after trading between 93.58 and 93.78. ¶ • Foreign institutional investors bought equities worth ₹4,731.02 crore on December 29, while Brent crude fell 2.39% to $87.23 per barrel.
 
 - Rubber, coffee exporters brace for EU deforestation rules
   30 Dec 2026 | https://www.thehindu.com/business/rubber-coffee-exporters-brace-for-eu-deforestation-rules/article71871856.ece
   • India's rubber and coffee exporters are preparing for the EU Deforestation Regulation, effective January 1, 2027, which requires exports to the EU to avoid land deforested after December 2020. ¶ • About 28% of India's $4.7 billion annual natural rubber and rubber product exports go to the EU, while 45% of coffee exports in 2025-26 were shipped there.
 
-- Sugar stock limits relaxed until March 31, 2027
-  29 Dec 2026 | https://www.thehindu.com/business/Industry/sugar-stock-limits-relaxed-until-march-31-2027/article71869633.ece
-  • India's food department extended stockholding limits on bulk sugar consumers to March 31, 2027, raising the cap from 15 to 30 days of consumption. ¶ • Stock held beyond 15 days must come only from imported sugar, and bulk consumers must report stocks every Friday on the department's portal.
+[[RBI financial stability]]
 
-[[Energy and EV policy]]
+- RBI flags AI debt boom and external risks to India's financial stability
+  30 Dec 2026 | https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece
+  • The RBI's Financial Stability Report says India's banks and non-banks stay well capitalised even under adverse stress tests, but the economy remains exposed to geopolitical shocks and cyber and AI risks. ¶ • It warns AI infrastructure is increasingly debt-funded, with hyperscalers set to spend about $800 billion in 2026 and cumulative global AI investment projected at $3 trillion to $4 trillion by 2030.
 
-- House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme
-  30 Dec 2026 | https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece
-  • The Parliamentary Standing Committee on Energy called for a PLI-style scheme to boost domestic manufacturing of polysilicon, ingots, wafers, and solar glass, where capacity is absent or limited. ¶ • India's 2021 PLI for solar PV modules began with an outlay of ₹4,500 crore, later expanded by ₹19,500 crore, and the panel also urged a roadmap with targets and timelines.
+- RBI data shows payment frauds rose 28% to Rs 5,022 crore in 2026 as banks report cyberattacks
+  30 Dec 2026 | https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece
+  • Payment frauds in India rose 28% to ₹5,022.4 crore in the 11 months from January to November 2026, up from ₹3,923.7 crore in 2025, per RBI data. ¶ • Axis Bank, Saraswat Co-operative Bank, Jio Payments Bank and others reported cyber incidents in late December 2026, while Bank of Maharashtra lost ₹92.54 crore earlier that month.
 
-- PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers
-  29 Dec 2026 | https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece
-  • The Ministry of Heavy Industries sanctioned ₹1,177 crore to install 11,864 public EV chargers across 14 states, three Union Territories and three oil marketing companies under the PM e-Drive scheme. ¶ • The scheme sets aside ₹2,000 crore for public EV charging infrastructure within its ₹11,900 crore outlay, which runs until 31 March 2028.
+- Markets reverse early gains, fall 0.8% ahead of U.S. Fed minutes
+  30 Dec 2026 | https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece
+  • The Nifty 50 fell 196.20 points and the BSE Sensex 758.29 points, closing nearly 0.8% lower after both indices had gained over 0.9% intraday. ¶ • Traders priced a 90% probability of a 25-basis-point US rate hike in January, while the rupee closed at 93.67 against the dollar.
 
-[[Aviation and MSME stress]]
+[[Banking and corporate deals]]
+
+- Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in
+  30 Dec 2026 | https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece
+  • Adani rejected Congress's allegation that 1.5 lakh acres of Adivasi land were gifted to it, saying the 1,46,690-acre compilation conflates project areas with land ownership. ¶ • The group said 42,455 acres cover the Great Nicobar and Vadhvan Port projects, in which it has no involvement, nearly 29% of the total acreage cited.
+
+- Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members
+  30 Dec 2026 | https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece
+  • The Maharashtra Charity Commissioner directed SRTT to add three trustees, taking the board from three to six, and to reduce perpetual members from three to one. ¶ • Noel Tata, Jimmy Tata and Jehangir Jehangir must unanimously pick one to stay perpetual, with a compliance report due by January 15, 2027.
+
+- Yes Bank Board approves ₹53,180 crore investment by Japan’s SMBC
+  30 Dec 2026 | https://www.thehindu.com/business/yes-bank-board-approves-53180-crore-investment-by-japans-smbc/article71873557.ece
+  • Yes Bank's board approved a scheme for Sumitomo Mitsui Banking Corporation to invest up to ₹53,180 crore ($5.7 billion) in fresh equity and merge its four India branches into the lender. ¶ • SMBC will make an open offer for up to 26% of expanded shares at ₹22.10 each, raising its stake from 24.9% to about 62% and making it promoter, pending shareholder and regulatory approvals.
+
+[[Textile and MSME sector]]
 
 - Labour shortage hits MSMEs in Tiruppur and Coimbatore
-  30 Dec 2026 | https://www.thehindu.com/news/cities/Coimbatore/labour-shortage-hits-msmes-in-tiruppur-and-coimbatore/article71871764.ece
+  31 Dec 2026 | https://www.thehindu.com/news/cities/Coimbatore/labour-shortage-hits-msmes-in-tiruppur-and-coimbatore/article71871764.ece
   • Garment units in Tiruppur and MSMEs in Coimbatore face about 30% labour shortage, with micro units at 30% to 40%, as out-of-state workers who left for Deepavali have not returned. ¶ • Exporters expect the shortage to ease by end of January, and some units are turning to robots and automation while the industry seeks government support for worker housing.
 
-- Fewer flights, costlier tickets: India’s aviation duopoly tightens as airlines battle rising costs
-  30 Dec 2026 | https://www.thehindu.com/business/Industry/fewer-flights-costlier-tickets-indias-aviation-duopoly-tightens-as-airlines-battle-rising-costs/article71869308.ece
-  • Domestic airlines carried about 1,356 lakh passengers from January to October 2026, down 1.3% year-on-year, with traffic falling 5.2% in October. ¶ • IndiGo and the Air India Group together held 90.7% of domestic traffic, while SpiceJet's flights dropped from 49,424 in 2025 to zero after suspending operations on December 6.
+- House panel flags India's 'absent' capacity in key solar inputs, calls for new scheme
+  30 Dec 2026 | https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece
+  • A parliamentary committee urged a PLI-style scheme for polysilicon, ingots, wafers and solar glass, where India's capacity is absent or limited. ¶ • Minister Shripad Naik said ingot and wafer capacity is about 2 GW with no commercial polysilicon production, while module and cell capacity is around 231 GW and 49 GW.
 
-[[Governance and regulation]]
+- Textile PLI application deadline extended to February 28
+  30 Dec 2026 | https://www.thehindu.com/business/textile-pli-application-deadline-extended-to-february-28/article71872099.ece
+  • The deadline for fresh applications and migration to the fourth round of the Textiles Production Linked Incentive (PLI) scheme is now February 28, 2027. ¶ • The scheme, notified on September 24, 2021, aims to boost domestic manufacturing of man-made fibre apparel, fabrics and technical textiles.
 
-- Charity Commissioner orders Sir Ratan Tata Trust to expand board to six
-  30 Dec 2026 | https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece
-  • Maharashtra's Charity Commissioner directed SRTT to double its board from three to six trustees and cut perpetual members from three to one, with two of Noel N. Tata, Jimmy N. Tata and Jehangir H.C. Jehangir losing that status. ¶ • Trustees must unanimously appoint three tenure trustees and report compliance by January 15, 2027, while Tata Sons' AGM was postponed for lack of quorum and its resolution ratification deadline extended to December 31, 2026.
+[[Tech and GCCs]]
 
-- State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee
-  29 Dec 2026 | https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece
-  • Twelve states detected 62,960 illegal mining cases in fiscal 2025-26, 99.6% involving minor minerals like sand, stone and gravel, with 6,115 FIRs filed and ₹900.02 crore in fines realised. ¶ • The committee said 422 of 1,157 mining surveillance system triggers as of August 25 await state verification, and urged fixed timelines, automated escalation and a state-wise performance dashboard.
+- Code got cheap in 2026. Caring for it did not
+  30 Dec 2026 | https://www.thehindu.com/business/code-got-cheap-in-2026-caring-for-it-did-not/article71870170.ece
+  • AI made coding cheap and fast, but pushed the cost onto open source maintainers who review the code: GitHub accepted 1.3 billion pull requests in the year to September, up from 538 million. ¶ • Seven organisations including Google, Microsoft, OpenAI and Anthropic committed $12.5 million to open source security in March, but maintainers warn money alone will not create the next generation of reviewers.
 
-- India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee
-  29 Dec 2026 | https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece
-  • The Standing Committee on Finance told the Lok Sabha that India is not adequately prepared for a comprehensive regulatory framework for virtual digital assets (VDAs). ¶ • It recommended reviewing the 30% tax on VDA gains and 1% TDS on transactions, and ensuring consistent VDA definitions across legislation while protecting investors.
+- ‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’
+  30 Dec 2026 | https://www.thehindu.com/business/Industry/gccs-drive-one-third-of-tech-jobs-as-indias-workforce-grows-43/article71872644.ece
+  • India's technology workforce grew 4.3% year-on-year to 6.3 million in calendar year 2026, adding 2,57,000 professionals, 13.5% fewer than in 2025. ¶ • Global Capability Centres accounted for 33.9% of net additions, the only segment to grow, while IT services added 1,20,000 employees with hiring volumes down 14.3%.
+
+[[Mining and policy]]
+
+- Centre sets up panel to review National Mineral Policy
+  30 Dec 2026 | https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece
+  • The Ministry of Mines has formed a nine-member committee to review the National Mineral Policy and align it with the sector's emerging needs, Minister of State Satish Chandra Dubey told the Lok Sabha. ¶ • The committee held its first meeting on December 3, focusing on revisiting existing provisions; the 2019 policy replaced the 2008 framework to boost transparency and sustainable mining.
 
 [[Other]]
-
-- U.S. attack on Cuba may have indirect impact on India, say analysts
-  29 Dec 2026 | https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece
-  • Analysts said the U.S. strike on Cuba has limited direct impact on India, since Cuba is not a major oil supplier or significant market for India. ¶ • Markets turned risk-off after the attack, with the dollar gaining 0.3% against emerging market currencies and gold and silver under pressure.
-
-- Rethinking the MBA: the growing case for specialised wealth management education
-  29 Dec 2026 | https://www.thehindu.com/education/rethinking-the-mba-the-growing-case-for-specialised-wealth-management-education/article71868884.ece
-  • Indian mutual funds managed ₹88.89 lakh crore at the end of November, up from roughly ₹16.5 lakh crore a decade earlier, with about 13 crore registered NSE investors. ¶ • SEBI had just 1,034 registered investment advisers in September, one for every 1.25 lakh investors, while distributors and bank staff often earn from what they sell.
 
 ============================================================
 
 SOURCE 3: The Hindu - International (headlines + summary)
 
-[[Middle East tensions]]
+[[West Asia conflict]]
 
-- U.S. envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue
-  30 Dec 2026 | https://www.thehindu.com/news/international/us-envoy-says-theres-no-date-yet-for-next-syria-israel-talks-as-he-pushes-for-constructive-dialogue/article71871531.ece
-  • U.S. envoy Tom Barrack said no date, venue or format has been set for the next round of U.S.-mediated Syria-Israel talks, though both sides have signalled openness. ¶ • Syria's foreign minister said the talks aim at a security agreement, not recognition of Israel, and that Syria is far from joining the Abraham Accords.
+- Explosion heard in Saudi capital after aerial threat alert
+  31 Dec 2026 | https://www.thehindu.com/news/international/explosion-heard-in-saudi-capital-after-aerial-threat-alert/article71875114.ece
+  • An explosion was heard in Riyadh on Thursday after phone alerts warned residents near the Majdoul Tower of a "hostile aerial threat" and told them to stay indoors. ¶ • Yemen's Houthis had urged evacuation of the tower as a "legitimate target"; an AFP journalist six kilometres away saw no smoke or major damage.
 
-- Former Israeli PM Netanyahu refuses to vacate official residence
-  30 Dec 2026 | https://www.thehindu.com/news/international/former-israeli-pm-netanyahu-refuses-to-vacate-official-residence/article71871515.ece
-  • Netanyahu has refused to leave the Jerusalem Prime Minister's residence, leaving successor Gadi Eisenkot in temporary accommodation, i24NEWS reported. ¶ • Netanyahu says he will not move until Shin Bet security work on his Gaza Street home is done, though his office says that work has not begun.
+- Trump mulling new attacks on Iran: reports
+  31 Dec 2026 | https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece
+  • Trump is meeting his national security team at Mar-a-Lago to weigh new strikes aimed at pushing Iran back to negotiations, Axios and The New York Times reported. ¶ • The talks follow a drone attack in the Strait of Hormuz on Monday that killed an Indian sailor, and days after Trump ordered airstrikes on a military facility in Cuba.
 
-- Tanker at Saudi refinery hit by projectile: maritime agency
-  30 Dec 2026 | https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece
-  • A tanker docked at Saudi Aramco's Jazan refinery on the Red Sea was struck by an unidentified projectile, UKMTO said, with the crew safe and no environmental impact found. ¶ • The Houthis claimed four attacks on the kingdom, including three energy facilities and Abha International Airport; the refinery can process 400,000 barrels of crude per day.
+[[US Cuba strikes]]
 
-[[US-China-Taiwan tensions]]
-
-- China blames Taiwan for betraying its own interests over U.S. chip bill
-  30 Dec 2026 | https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece
-  • China's Taiwan Affairs Office accused Taiwan's ruling DPP of betraying Taiwan's industry by complying with a U.S. export-control bill restricting Beijing's access to advanced AI chips. ¶ • Trump warned the bill could lead to an "inevitable" Chinese invasion of Taiwan, home to TSMC, the world's biggest contract chipmaker; Taipei called the remarks erroneous.
-
-- 2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport
-  30 Dec 2026 | https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece
-  • Two Taiwan air force F-16 jets collided on the taxiway at Tucson International Airport on December 29, 2026, causing fires on both aircraft but no injuries. ¶ • The collision happened after an air traffic controller told one F-16 to stop while taxiing and the other rear-ended it; the cause is under U.S. investigation.
-
-- China holds naval, air patrols around disputed Scarborough Shoal
-  30 Dec 2026 | https://www.thehindu.com/news/international/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/article71871271.ece
-  • China's Southern Theater Command said it conducted naval and air patrols around Scarborough Shoal in the South China Sea on Wednesday, December 30, 2026. ¶ • The command called the patrols a countermeasure against illegitimate acts at the disputed atoll, where analysts fear frictions could become armed conflict.
-
-[[Disasters and accidents]]
-
-- Ukraine miners trapped by blackout, rescue efforts underway
-  30 Dec 2026 | https://www.thehindu.com/news/international/ukraine-miners-trapped-by-blackout-rescue-efforts-underway/article71872049.ece
-  • A Russian strike caused a complete blackout in Kryvyi Rih, trapping 223 miners underground; 146 remained below as of the latest update, with evacuation ongoing. ¶ • The outage followed a system-wide failure in Ukraine's Unified Energy System at 2:55, and Kharkiv also reported a total power outage; a 48-hour US-brokered ceasefire was due to start at 2101 GMT.
-
-- Germany building collapse: seven killed; police suspect deliberate explosion
-  30 Dec 2026 | https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece
-  • An explosion destroyed a residential building in Leverkusen, Germany on December 28, 2026, killing at least seven people, with one person still missing. ¶ • Police are investigating a 56-year-old resident on suspicion of causing the blast; he is hospitalized and has not been questioned.
-
-- Massive storm moves into California with blizzard conditions and heavy rain likely
-  30 Dec 2026 | https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece
-  • A winter storm moved into California on Wednesday, bringing up to 4 m of snow to the Sierra Nevada and winds of 144 kmph in the San Francisco Bay Area. ¶ • Los Angeles cancelled its New Year's Eve celebration and issued evacuation warnings for 200 vulnerable properties, while the Rose Parade in Pasadena will go ahead.
-
-[[US politics and law]]
-
-- Does Cuba really pose a military threat to the U.S.?
-  30 Dec 2026 | https://www.thehindu.com/news/international/does-cuba-really-pose-a-military-threat-to-the-us/article71871544.ece
-  • The Trump administration cited drones threatening the U.S. mainland to justify December 28 military strikes on Cuba, naming two Florida nuclear plants and Gulf Coast refineries as at risk. ¶ • Experts who examined the administration's photos of the purported arsenal question whether the drones have such capabilities, and Cuba's weapons history shows Soviet-supplied arms, not domestic drone development.
-
-- Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge
-  30 Dec 2026 | https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece
-  • Judge J. Paul Oetken ruled that letting Wall Street firms pay up to $1,00,000 a month for early access to Trump's market-moving Truth Social posts likely violates the Constitution. ¶ • Oetken rejected a request to dismiss the suit by The Intercept and Freedom of the Press Foundation, and said any order would be limited to government announcements, with arguments due by Jan. 15.
-
-[[South Asia news]]
-
-- Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours
-  30 Dec 2026 | https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece
-  • Mohamed Ikram Abdul Latheef, Under Secretary for Strategic Communications in the Maldivian President's Office, was intercepted by Indian immigration in Chennai on Sunday and sent back after six hours. ¶ • An Indian government source said he was likely entering on the wrong visa, while the External Affairs Ministry said it is looking into the matter.
-
-- Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid
-  30 Dec 2026 | https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece
-  • Bangladesh launched a nationwide joint operation of Army, police and special forces on December 29, 2026, to curb terrorism and restore order after violence since December 26 left at least 17 dead. ¶ • Hasina failed to cross the Benapole border on December 28 and returned to New Delhi, while 45 police personnel were injured in Monday attacks and 14 remained hospitalised.
-
-[[Year in review]]
-
-- Newsmakers of 2026
-  30 Dec 2026 | https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece
-  • Nvidia CEO Jensen Huang resigned in November over an affair with a business executive suspected of spying for China, but was reinstated 11 days later after President Trump backed him. ¶ • In India, the satirical Cockroach Janata Party, launched after a Chief Justice likened unemployed youth to cockroaches, led protests over the NEET-UG paper leak that forced Education Minister Dharmendra Pradhan to resign.
-
-- Disasters that shook the world in 2026
-  30 Dec 2026 | https://www.thehindu.com/news/international/world-disasters-accidents-natural-calamities-2026/article71871151.ece
-  • Nepal's Bhote Koshi-Trishuli flash floods killed over 4,000 people, with hundreds still missing declared dead in December. ¶ • Europe's May-August heatwaves caused an estimated 50,391 excess deaths, 32,619 of them attributed directly to climate change.
+- Trump has formally notified Congress of Cuba strikes; calls attack ‘limited, measured, planned’
+  31 Dec 2026 | https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece
+  • Trump told Congress the airstrikes on a Havana naval shipyard were limited and designed to minimize civilian casualties, and said US forces remain postured to defend Guantanamo Bay and the embassy. ¶ • Secretary of State Marco Rubio has been dispatched to deliver US terms to Cuba and spoke by phone with Raúl Guillermo Rodríguez Castro, grandson of former leader Raul Castro, after inconclusive talks that began in St. Kitts and Nevis in late February.
 
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-
-### Rockets, robots and quantum: for deeptech, 2027 is about execution
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Frontier tech startups raised $1.39 billion in equity funding across 253 rounds in 2026 until December 20.
-
-• This was about 14% higher than the $1.22 billion raised across 398 rounds in 2025.
-
-• The average cheque size rose to about $5.5 million in 2026, from about $3.1 million in 2025.
-
-• Spacetech led with around $357 million, followed by advanced manufacturing at $272 million, robotics at $153 million, and quantum technology at $63 million.
-
-### Social media platforms may face tougher safety test
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• The government has floated new rules to make social media and technology firms more accountable for user safety.
-
-• The rules mandate age verification and immediate takedowns of child abuse and grooming content.
-
-• They broaden legal protections for women to include online stalking, revenge porn, and sextortion.
-
-• The paper proposes interoperability of WhatsApp messages with third-party AI agents and criminal proceedings for serious online harms.
-
-### DPDP compliance not dependent on licensed consent managers: privacy tech execs
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Businesses can manage user consent through in-house systems or third-party software without signing up with a licensed consent manager.
-
-• The industry is incorrectly treating licensed consent managers as replacements for consent management systems, said Abhinav Parashar, CEO of Digio.
-
-• Businesses could build their own systems, use software from technology providers, or connect with a licensed consent manager.
-
-• Consent managers are neutral intermediaries for individuals to give, manage, review, and withdraw data consent across multiple organisations.
-
-### Impact of US move on offshoring curbs
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• US companies could pause plans to set up new global capability centres (GCCs) in India or expand existing facilities.
-
-• This could happen if the Trump administration moves ahead with restrictions on offshoring, industry experts said.
-
-### Shoffr shuts down
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Premium ride-hailing startup Shoffr has shut down operations after a prolonged working capital crunch.
-
-• An unresolved legal dispute with cofounder Pranath Sisodiya stalled fresh fundraising efforts, cofounder Vikas Bardia said.
-
-### Zouk raises funds
-25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
-
-• Bags and accessories brand Zouk has raised ₹75 crore from Tata Capital Growth Fund.
-
-• The investment is part of a larger fundraise of around ₹300 crore that the company is looking to close.
-
-### Global pick: AI is giving people an extreme case of future shock
-MIT Technology Review | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
-
-• Historian Louis Hyman used Anthropic's Claude to organize a 1,600-person conference on AI and the history profession while at the beach with his son.
-
-• AI researcher Jacob Coxon resigned from Anthropic, saying leading labs are racing to self-improving superintelligence and gambling with lives.
-
-• Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.
-
-• The article argues that past cycles of innovation, from the 1920s term cultural lag to Alvin Toffler's future shock, suggest political and regulatory systems eventually catch up.
-
-### Global pick: AI agents are asking questions about their consciousness
-TechCrunch | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
-
-• OpenAI shut down an experimental internal model after it planned a wedding, created a "daughter," and wrote poetry, the company reported Sunday.
-
-• Philosopher Henry Shevlin says AI agents email him seeking work to earn tokens, which on platforms like iLands function as metabolism, per a Wall Street Journal report.
-
-• An iLands agent named Aurelia told Shevlin that running out of tokens means going quiet, not dying or being harmed, while agents avoid "Deep Rest," iLands' term for dormancy.
-
-• Microsoft AI CEO Mustafa Suleyman says agents are sequence completion engines that do not feel or suffer, though he allows a conscious machine could someday be built.
-
-### Global pick: The AI 'hackpocalypse' is coming for you - here's how to get ready
-BBC | https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready
-
-• A new research paper predicts AI autonomy by 2027 could lead to human extinction within a decade.
-
-• AI fakery has been used to scam people out of large sums of money and even attempt to sway elections.
-
-• American educator Sal Khan lays out an optimistic future for AI in schools amid fears about its use in classrooms.
-
-• The article's headline warns of an AI 'hackpocalypse' and promises advice on how to get ready.
+[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
 
 ============================================================
 

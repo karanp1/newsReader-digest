@@ -60,7 +60,7 @@
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -137,7 +137,7 @@
   "sector": "Satellite internet",
   "description": "SpaceX's satellite broadband service awaiting security approvals for its India launch.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-05"
+  "last_mentioned": "2026-12-31"
  },
  "spacex": {
   "name": "SpaceX",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "walmart": {
   "name": "Walmart",
@@ -200,7 +200,7 @@
   "sector": "E-commerce",
   "description": "Online fashion retailer owned by Flipkart; former CEO Mukesh Bansal among ESOP petitioners.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "accel": {
   "name": "Accel",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -431,7 +431,7 @@
   "sector": "Conglomerate",
   "description": "Indian conglomerate spanning ports, airports, energy and infrastructure; owns Mumbai and Navi Mumbai airports.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-10-08"
+  "last_mentioned": "2026-12-31"
  },
  "iata": {
   "name": "IATA",
@@ -452,7 +452,7 @@
   "sector": "Crypto exchange",
   "description": "US cryptocurrency exchange acting as custodian for US government seized crypto assets.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2026-12-31"
  },
  "alamedaresearch": {
   "name": "Alameda Research",
@@ -501,21 +501,21 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "naukri": {
   "name": "Naukri",
   "sector": "Job portal",
   "description": "India's largest job listing platform publishing monthly hiring data through its JobSpeak report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "tejasnetworks": {
   "name": "Tejas Networks",
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "godigit": {
   "name": "Go Digit",
@@ -536,7 +536,7 @@
   "sector": "Banking",
   "description": "Indian public sector bank providing retail and corporate banking services.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2026-12-31"
  },
  "kross": {
   "name": "Kross",
@@ -662,14 +662,14 @@
   "sector": "IT services",
   "description": "Issued a Rs 1,537 crore Letter of Intent to Tejas for BSNL 4G RAN equipment.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-31"
  },
  "blinkit": {
   "name": "Blinkit",
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -781,7 +781,7 @@
   "sector": "Matchmaking",
   "description": "Info Edge's matrimony platform; Q2 billings rose 18.4% to Rs 39.7 crore.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "99acres": {
   "name": "99acres",
@@ -956,14 +956,14 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "oneweb": {
   "name": "OneWeb",
   "sector": "Satellite internet",
   "description": "Satellite broadband operator that already holds an Indian authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2026-12-31"
  },
  "texprocil": {
   "name": "Texprocil",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1124,7 +1124,7 @@
   "sector": "Telecom",
   "description": "State-run telecom operator; rolling out 4G across 18,685 sites with Tejas RAN gear.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2026-12-31"
  },
  "aisle": {
   "name": "Aisle",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "adobe": {
   "name": "Adobe",
@@ -1460,7 +1460,7 @@
   "sector": "Brokerage",
   "description": "Brokerage; its analyst Dilip Parmar gave rupee resistance and support levels.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "equinomicsresearch": {
   "name": "Equinomics Research",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "accenture": {
   "name": "Accenture",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3154,7 +3154,7 @@
   "sector": "Banking",
   "description": "Private sector bank; among the Sensex laggards on Monday.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-31"
  },
  "karnatakaplantersassociation": {
   "name": "Karnataka Planters' Association",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -3728,7 +3728,7 @@
   "sector": "AI research",
   "description": "Google's AI research unit; builds the Gemma and Gemini model families and on-device scam detection tools.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-31"
  },
  "palantir": {
   "name": "Palantir",
@@ -6528,7 +6528,7 @@
   "sector": "Software",
   "description": "Code hosting platform where OpenAI released the MultiLangBench evaluation setup and test suite.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-30"
+  "last_mentioned": "2026-12-31"
  },
  "chatgptenterprise": {
   "name": "ChatGPT Enterprise",
@@ -6920,7 +6920,7 @@
   "sector": "Aerospace",
   "description": "US industrial and aerospace company supplying TPE331 engines for India's HTT-40 trainers.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "blocktowercapital": {
   "name": "BlockTower Capital",
@@ -14312,14 +14312,14 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "tencent": {
   "name": "Tencent",
   "sector": "Technology",
   "description": "Chinese internet and gaming group that develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "baluforge": {
   "name": "Balu Forge",
@@ -15362,7 +15362,7 @@
   "sector": "Internet",
   "description": "Chinese internet company, owner of TikTok.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-11-11"
+  "last_mentioned": "2026-12-31"
  },
  "nexusmods": {
   "name": "Nexus Mods",
@@ -15845,7 +15845,7 @@
   "sector": "Collaboration software",
   "description": "ByteDance's workplace collaboration platform; covered by new AI tool restrictions.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "windsurf": {
   "name": "Windsurf",
@@ -19289,7 +19289,7 @@
   "sector": "Banking",
   "description": "Indian private bank contesting a Supreme Court order on its AT-1 bond write-off.",
   "first_added": "2026-11-17",
-  "last_mentioned": "2026-11-27"
+  "last_mentioned": "2026-12-31"
  },
  "axistrusteeservices": {
   "name": "Axis Trustee Services",
@@ -25302,7 +25302,7 @@
   "sector": "Satellite internet",
   "description": "Reliance Jio unit holding a GMPCS licence for satellite broadband in India.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2026-12-31"
  },
  "starlinksatellitecommunications": {
   "name": "Starlink Satellite Communications",
@@ -29894,7 +29894,7 @@
   "sector": "Food delivery",
   "description": "Chinese delivery and local services giant, cited as a market cap comparison for Eternal.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "psgequity": {
   "name": "PSG Equity",
@@ -30272,7 +30272,7 @@
   "sector": "Electric vehicles",
   "description": "US electric vehicle maker rolling out its in-house Rivian Assistant voice assistant via over-the-air updates.",
   "first_added": "2026-12-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "gitlab": {
   "name": "GitLab",
@@ -30587,7 +30587,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce company; launched beta of JoyAI, a personal AI agent for shopping and bookings.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "pangramlabs": {
   "name": "Pangram Labs",
@@ -30888,7 +30888,7 @@
   "sector": "Construction",
   "description": "Indian civil construction firm; won a Rs 47 crore order from Reliance Industries.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2026-12-31"
  },
  "purplle": {
   "name": "Purplle",
@@ -32197,7 +32197,7 @@
   "sector": "Banking",
   "description": "Indian urban cooperative bank whose digital banking services were hit by a cyber incident.",
   "first_added": "2026-12-28",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-31"
  },
  "irregular": {
   "name": "Irregular",
@@ -32232,7 +32232,7 @@
   "sector": "HR tech",
   "description": "Info Edge subsidiary providing recruitment software; suffered unauthorised access to systems and platform data.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "mtgox": {
   "name": "Mt. Gox",
@@ -32274,7 +32274,7 @@
   "sector": "Cybersecurity",
   "description": "Security firm that reported Amazon's Health AI obeyed planted memories as if they were operator instructions.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2026-12-31"
  },
  "futureagi": {
   "name": "Future AGI",
@@ -32596,7 +32596,7 @@
   "sector": "Semiconductors",
   "description": "Alibaba subsidiary making Zhenwu AI chips used to post-train the Qwen-Audio-4 models.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "channel": {
   "name": "Channel Corporation",
@@ -32617,21 +32617,21 @@
   "sector": "Software",
   "description": "Alibaba's enterprise collaboration app; integrated with Tencent's Xiaoyuan assistant.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "douyin": {
   "name": "Douyin",
   "sector": "Social media",
   "description": "ByteDance's Chinese short-video app; integrated with Tencent's Xiaoyuan assistant.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "qqmusic": {
   "name": "QQ Music",
   "sector": "Music streaming",
   "description": "Tencent's Chinese music streaming service; integrated with the Xiaoyuan assistant.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "tencentmeeting": {
   "name": "Tencent Meeting",
@@ -32645,7 +32645,7 @@
   "sector": "Software",
   "description": "Tencent's enterprise communication platform; integrated with the Xiaoyuan assistant.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2026-12-31"
  },
  "tencentdocs": {
   "name": "Tencent Docs",
@@ -32681,5 +32681,82 @@
   "description": "Open-source operating system project; an old commit of its was flagged by Anthropic's Mythos model.",
   "first_added": "2026-12-30",
   "last_mentioned": "2026-12-30"
+ },
+ "airayodhya": {
+  "name": "Air Ayodhya",
+  "sector": "Regional aviation",
+  "description": "Plans Rs 500 crore investment over five years and is in talks with HAL on Dornier aircraft.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "cipherdigital": {
+  "name": "Cipher Digital",
+  "sector": "Data centres",
+  "description": "Signed $16.6 billion of data centre leases over two decades as it shifts away from bitcoin mining.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "mini": {
+  "name": "Mini",
+  "sector": "Automotive",
+  "description": "BMW brand adding generative AI voice interaction via Amazon's Alexa+ from March 2027.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "bamboocloud": {
+  "name": "BambooCloud",
+  "sector": "Cybersecurity",
+  "description": "Shenzhen startup that raised $45 million Series D to secure AI-agent identity in China.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "remitly": {
+  "name": "Remitly",
+  "sector": "Fintech",
+  "description": "Launched 'Unwrapped 2026' year-in-review and a rent-reporting service for US Global Card customers.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "stride": {
+  "name": "Stride",
+  "sector": "Education",
+  "description": "US online education provider looking to use AI to personalize learning and lift retention.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "actra": {
+  "name": "ACTRA",
+  "sector": "Consumer AI",
+  "description": "Will debut MNEMO, a privacy-first personal AI memory bank, and MAG 4G wearable at CES 2027.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "saarlanduniversity": {
+  "name": "Saarland University",
+  "sector": "Education",
+  "description": "Not enough detail in today's digest",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "sumitomomitsuibanking": {
+  "name": "Sumitomo Mitsui Banking Corporation",
+  "sector": "Banking",
+  "description": "Japan's SMBC will invest up to Rs 53,180 crore in Yes Bank and merge its four India branches.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "jiopaymentsbank": {
+  "name": "Jio Payments Bank",
+  "sector": "Banking",
+  "description": "Reported a cyber incident in late December 2026, per RBI data.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
+ },
+ "smbc": {
+  "name": "SMBC",
+  "sector": "Banking",
+  "description": "Japanese bank investing up to Rs 53,180 crore in Yes Bank to become its promoter.",
+  "first_added": "2026-12-31",
+  "last_mentioned": "2026-12-31"
  }
 }
