@@ -137,14 +137,14 @@
   "sector": "Satellite internet",
   "description": "SpaceX's satellite broadband service awaiting security approvals for its India launch.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "spacex": {
   "name": "SpaceX",
   "sector": "Space aerospace",
   "description": "Rocket launch and satellite company; parent of Starlink broadband service.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "reliancejio": {
   "name": "Reliance Jio",
@@ -221,7 +221,7 @@
   "sector": "E-commerce",
   "description": "Global online retailer running Great Indian Festival sale in competition with Flipkart.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "chennaipetroleum": {
   "name": "Chennai Petroleum",
@@ -452,7 +452,7 @@
   "sector": "Crypto exchange",
   "description": "US cryptocurrency exchange acting as custodian for US government seized crypto assets.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "alamedaresearch": {
   "name": "Alameda Research",
@@ -886,7 +886,7 @@
   "sector": "Retail",
   "description": "US electronics retailer; TCS will take over its India global capability centre.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-10-30"
+  "last_mentioned": "2027-01-01"
  },
  "amazonwebservices": {
   "name": "Amazon Web Services",
@@ -991,7 +991,7 @@
   "sector": "Aviation",
   "description": "Indian airline; raised domestic and international fuel surcharges as costs climbed.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2027-01-01"
  },
  "airindiaexpress": {
   "name": "Air India Express",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "adobe": {
   "name": "Adobe",
@@ -1824,7 +1824,7 @@
   "sector": "Fintech",
   "description": "Payments platform that partnered with DPCGC to simplify OTT regulatory compliance for merchants.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "pluckk": {
   "name": "Pluckk",
@@ -2804,7 +2804,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "dragos": {
   "name": "Dragos",
@@ -2832,7 +2832,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2027-01-01"
  },
  "pwc": {
   "name": "PwC",
@@ -3245,7 +3245,7 @@
   "sector": "Holding company",
   "description": "Holding company controlling the Tata group; reportedly in early talks with banks about a potential listing.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "birlasoft": {
   "name": "Birlasoft",
@@ -8075,7 +8075,7 @@
   "sector": "AI",
   "description": "Personal AI agent startup that raised $1 billion in a Series C at a $10 billion valuation.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2027-01-01"
  },
  "7x24exchangeinternational": {
   "name": "7x24 Exchange International",
@@ -10378,7 +10378,7 @@
   "sector": "Consumer internet",
   "description": "Zomato's going-out and dining business; faces medium-to-high risk from AI shopping agents.",
   "first_added": "2026-10-27",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "deepindergoyal": {
   "name": "Deepinder Goyal",
@@ -12856,7 +12856,7 @@
   "sector": "Identity management",
   "description": "Identity and login platform; DHS data in the leak came from its login system.",
   "first_added": "2026-10-30",
-  "last_mentioned": "2026-11-01"
+  "last_mentioned": "2027-01-01"
  },
  "ficci": {
   "name": "FICCI",
@@ -18302,7 +18302,7 @@
   "sector": "Airlines",
   "description": "Indian airline whose board will consider a fundraising proposal on November 18 amid weak market share.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "nammayatri": {
   "name": "Namma Yatri",
@@ -21543,7 +21543,7 @@
   "sector": "Semiconductors",
   "description": "Taiwanese chipmaker; suspended some chip shipments to Chinese customers.",
   "first_added": "2026-11-20",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "blockstream": {
   "name": "Blockstream",
@@ -25477,7 +25477,7 @@
   "sector": "Fintech",
   "description": "Google's payments app; newer UPI apps are spending to attract its users.",
   "first_added": "2026-12-01",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2027-01-01"
  },
  "relianceindustrialinfrastructure": {
   "name": "Reliance Industrial Infrastructure",
@@ -31546,7 +31546,7 @@
   "sector": "Jewellery",
   "description": "Indian jewellery retail brand owned by Titan.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2027-01-01"
  },
  "hathway": {
   "name": "Hathway",
@@ -32344,7 +32344,7 @@
   "sector": "Financial services",
   "description": "Forecasts gold at about $4,600 an ounce by end-2027.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "sandai": {
   "name": "Sand AI",
@@ -32931,6 +32931,48 @@
   "name": "MoSPI",
   "sector": "Government statistics",
   "description": "India's Ministry of Statistics and Programme Implementation, publisher of GDP data.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "malabar": {
+  "name": "Malabar",
+  "sector": "Jewellery retail",
+  "description": "Indian gold and jewellery retailer; quoted 22K gold at Rs 1,15,350 per 10 grams.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "airbnb": {
+  "name": "Airbnb",
+  "sector": "Travel",
+  "description": "US home-rental marketplace building an AI travel agent for launch in 2027.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "datadog": {
+  "name": "Datadog",
+  "sector": "Cloud monitoring",
+  "description": "US cloud monitoring firm; reportedly bid nearly $4 billion for Upwind.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "upwind": {
+  "name": "Upwind",
+  "sector": "Cloud security",
+  "description": "Cloud security startup monitoring cloud apps and AI agents for breaches.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "harbor": {
+  "name": "Harbor",
+  "sector": "AI",
+  "description": "Open-source project co-authoring the ATIF v2.0 spec for recording AI agent runs.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "generalmotors": {
+  "name": "General Motors",
+  "sector": "Automotive",
+  "description": "US automaker summoned by China over a US law banning Chinese cars.",
   "first_added": "2027-01-01",
   "last_mentioned": "2027-01-01"
  }
