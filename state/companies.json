@@ -4120,7 +4120,7 @@
   "sector": "AI coding",
   "description": "AI coding tool bundled into xAI's new X Subscription plan alongside Grok.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2027-01-01"
  },
  "grok": {
   "name": "Grok",
@@ -4183,7 +4183,7 @@
   "sector": "AI coding",
   "description": "OpenAI's coding tool used by Higgsfield creatives to turn ideas into software prototypes.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-01"
+  "last_mentioned": "2027-01-01"
  },
  "brix": {
   "name": "BriX",
@@ -11645,7 +11645,7 @@
   "sector": "AI",
   "description": "Startup whose AI agents pitch story ideas to journalists and need tokens to stay active.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "foreversecurity": {
   "name": "Forever Security",
@@ -30804,28 +30804,28 @@
   "sector": "Fintech",
   "description": "Indian digital documentation and consent platform; its CEO commented on DPDP consent managers.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "shoffr": {
   "name": "Shoffr",
   "sector": "Ride hailing",
   "description": "Premium ride-hailing startup that shut down after a working capital crunch and legal dispute.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "zouk": {
   "name": "Zouk",
   "sector": "Consumer brands",
   "description": "Indian bags and accessories brand; raised Rs 75 crore from Tata Capital Growth Fund.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "tatacapitalgrowthfund": {
   "name": "Tata Capital Growth Fund",
   "sector": "Private equity",
   "description": "Investment arm of Tata Capital; led a Rs 75 crore round in bags brand Zouk.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "zhipuai": {
   "name": "Zhipu AI",
@@ -32973,6 +32973,20 @@
   "name": "General Motors",
   "sector": "Automotive",
   "description": "US automaker summoned by China over a US law banning Chinese cars.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "rednote": {
+  "name": "Rednote",
+  "sector": "Social media",
+  "description": "Shanghai lifestyle app known as Xiaohongshu; runs AI push through Dots Studio with nearly 11 million Hugging Face downloads.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "dotsstudio": {
+  "name": "Dots Studio",
+  "sector": "AI",
+  "description": "Rednote's artificial intelligence division; offers the dots3-note Preview model free via an official API.",
   "first_added": "2027-01-01",
   "last_mentioned": "2027-01-01"
  }
