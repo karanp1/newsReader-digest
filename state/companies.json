@@ -53,14 +53,14 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-01"
  },
  "google": {
   "name": "Google",
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "olaelectric": {
   "name": "Ola Electric",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "starlink": {
   "name": "Starlink",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,14 +186,14 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "walmart": {
   "name": "Walmart",
   "sector": "Retail",
   "description": "US retail giant and majority owner of Flipkart; facing pressure over employee stock option liquidity.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "myntra": {
   "name": "Myntra",
@@ -242,7 +242,7 @@
   "sector": "Oil refining",
   "description": "State-owned Bharat Petroleum refining and marketing fuels across India.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2027-01-01"
  },
  "hpcl": {
   "name": "HPCL",
@@ -501,21 +501,21 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "naukri": {
   "name": "Naukri",
   "sector": "Job portal",
   "description": "India's largest job listing platform publishing monthly hiring data through its JobSpeak report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "tejasnetworks": {
   "name": "Tejas Networks",
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "godigit": {
   "name": "Go Digit",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-01"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -683,7 +683,7 @@
   "sector": "Quick commerce",
   "description": "Ranked fourth in product availability at 82.5%, per Bernstein.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "criteo": {
   "name": "Criteo",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1201,7 +1201,7 @@
   "sector": "Stock exchange",
   "description": "National Stock Exchange; listed on 24 September at Rs 1,785 per share.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "ntpcgreenenergy": {
   "name": "NTPC Green Energy",
@@ -1355,7 +1355,7 @@
   "sector": "Banking",
   "description": "Private bank; offered credit card discounts on MacBook Neo during Flipkart sale.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2027-01-01"
  },
  "hdfcbank": {
   "name": "HDFC Bank",
@@ -1432,14 +1432,14 @@
   "sector": "Banking",
   "description": "Investment bank; has an overweight rating on Info Edge with Rs 1,500 target.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "citi": {
   "name": "Citi",
   "sector": "Banking",
   "description": "Investment bank; maintains Buy on Info Edge with up to 27% upside.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "nuvama": {
   "name": "Nuvama",
@@ -1460,7 +1460,7 @@
   "sector": "Brokerage",
   "description": "Brokerage; its analyst Dilip Parmar gave rupee resistance and support levels.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "equinomicsresearch": {
   "name": "Equinomics Research",
@@ -1908,14 +1908,14 @@
   "sector": "Financial services",
   "description": "Investment bank appointed for Jio Platforms' IPO.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2027-01-01"
  },
  "bankofamerica": {
   "name": "Bank of America",
   "sector": "Financial services",
   "description": "Investment bank appointed for Jio Platforms' IPO.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2027-01-01"
  },
  "axiscapital": {
   "name": "Axis Capital",
@@ -2601,7 +2601,7 @@
   "sector": "Manufacturing",
   "description": "Metal injection moulding firm; cited as a peer for Aditya Infotech.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "prudent": {
   "name": "Prudent Corp",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "accenture": {
   "name": "Accenture",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -2972,7 +2972,7 @@
   "sector": "Banking",
   "description": "State Bank of India; bought ITC shares in the block deal where GQG sold its stake.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "aramco": {
   "name": "Aramco",
@@ -3266,7 +3266,7 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
@@ -3462,7 +3462,7 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "swiggy": {
   "name": "Swiggy",
@@ -3728,7 +3728,7 @@
   "sector": "AI research",
   "description": "Google's AI research unit; builds the Gemma and Gemini model families and on-device scam detection tools.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "palantir": {
   "name": "Palantir",
@@ -4050,7 +4050,7 @@
   "sector": "Investment banking",
   "description": "Investment bank named among anchor investors in Jio Platforms' IPO.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2027-01-01"
  },
  "religare": {
   "name": "Religare",
@@ -4155,7 +4155,7 @@
   "sector": "AI",
   "description": "Anthropic's AI assistant, adopted by GovTech Singapore and 15 federal agencies.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-01"
  },
  "claudecode": {
   "name": "Claude Code",
@@ -4883,7 +4883,7 @@
   "sector": "Enterprise software",
   "description": "Enterprise workflow software company whose EVA-Bench tests voice agents.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-10"
+  "last_mentioned": "2027-01-01"
  },
  "artificialanalysis": {
   "name": "Artificial Analysis",
@@ -5121,14 +5121,14 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-01"
  },
  "gold": {
   "name": "Gold",
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-01"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5303,7 +5303,7 @@
   "sector": "AI",
   "description": "AI platform company in early discussions with Anthropic about becoming an independent evaluator.",
   "first_added": "2026-10-17",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "bostondynamics": {
   "name": "Boston Dynamics",
@@ -5590,7 +5590,7 @@
   "sector": "AI",
   "description": "Chinese AI lab that released the DeepSeek-V4.1-Flash-1017 model and search APIs.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "amazonconnect": {
   "name": "Amazon Connect",
@@ -7109,7 +7109,7 @@
   "sector": "AI",
   "description": "Google's AI model family; its transcription model was compared with Voxtral 3.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-01"
  },
  "scribe": {
   "name": "Scribe",
@@ -7130,7 +7130,7 @@
   "sector": "AI",
   "description": "OpenAI's AI assistant; its Work version is used by a restaurant franchisee.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-01"
  },
  "himadri": {
   "name": "Himadri",
@@ -9594,7 +9594,7 @@
   "sector": "Oil refining",
   "description": "Indian Oil Corporation, one of India's main oil refining and marketing companies.",
   "first_added": "2026-10-26",
-  "last_mentioned": "2026-10-29"
+  "last_mentioned": "2027-01-01"
  },
  "ujjivan": {
   "name": "Ujjivan",
@@ -13234,7 +13234,7 @@
   "sector": "Gas",
   "description": "Indian state gas company; profit more than doubled on gas marketing and approved a GAIL Gas IPO.",
   "first_added": "2026-10-31",
-  "last_mentioned": "2026-11-01"
+  "last_mentioned": "2027-01-01"
  },
  "gailgas": {
   "name": "GAIL Gas",
@@ -14193,14 +14193,14 @@
   "sector": "Energy",
   "description": "Indian LNG importer; September quarter net profit rose 53.2% to Rs 1,235 crore.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2027-01-01"
  },
  "qatarenergy": {
   "name": "QatarEnergy",
   "sector": "Energy",
   "description": "Qatari state energy firm; declared force majeure on LNG cargoes until December-end.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2027-01-01"
  },
  "supremeinfrastructure": {
   "name": "Supreme Infrastructure",
@@ -14228,7 +14228,7 @@
   "sector": "Semiconductors",
   "description": "Chipmaker whose Instinct MI355X GPUs power Vultr's Chennai AI supercluster.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "gilead": {
   "name": "Gilead",
@@ -14312,14 +14312,14 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "tencent": {
   "name": "Tencent",
   "sector": "Technology",
   "description": "Chinese internet and gaming group that develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "baluforge": {
   "name": "Balu Forge",
@@ -15362,7 +15362,7 @@
   "sector": "Internet",
   "description": "Chinese internet company, owner of TikTok.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "nexusmods": {
   "name": "Nexus Mods",
@@ -17133,7 +17133,7 @@
   "sector": "Media tech",
   "description": "Cloud broadcast and streaming technology firm; Q2 revenue rose 27% to Rs 476 crore and profit jumped nearly 30-fold.",
   "first_added": "2026-11-10",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "moneyview": {
   "name": "Moneyview",
@@ -17413,7 +17413,7 @@
   "sector": "AI",
   "description": "Chinese AI company; recruiting Silicon Valley-based engineers to work on its models.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-01"
  },
  "fact": {
   "name": "FACT",
@@ -17700,7 +17700,7 @@
   "sector": "Banking",
   "description": "Australian bank that built an Anthropic-based assistant.",
   "first_added": "2026-11-12",
-  "last_mentioned": "2026-11-12"
+  "last_mentioned": "2027-01-01"
  },
  "holidayextras": {
   "name": "Holiday Extras",
@@ -18064,7 +18064,7 @@
   "sector": "Space",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-11-13"
+  "last_mentioned": "2027-01-01"
  },
  "davita": {
   "name": "DaVita",
@@ -19751,7 +19751,7 @@
   "sector": "Enterprise software",
   "description": "US data platform acquired by Cisco in 2024 for $28 billion.",
   "first_added": "2026-11-18",
-  "last_mentioned": "2026-12-04"
+  "last_mentioned": "2027-01-01"
  },
  "outreach": {
   "name": "Outreach",
@@ -23678,7 +23678,7 @@
   "sector": "Banking",
   "description": "US bank that more than doubled its iShares Bitcoin Trust stake to about $2.4 billion.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-01"
  },
  "agnicai": {
   "name": "Agnic.AI",
@@ -27696,7 +27696,7 @@
   "sector": "AI detection",
   "description": "AI detector whose CEO warns users trust it more than they should; mixed-text accuracy is limited.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-27"
+  "last_mentioned": "2027-01-01"
  },
  "availalearn": {
   "name": "Availa Learn",
@@ -27745,7 +27745,7 @@
   "sector": "AI",
   "description": "Chinese AI model family from Moonshot AI.",
   "first_added": "2026-12-07",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-01"
  },
  "musinsa": {
   "name": "Musinsa",
@@ -29894,7 +29894,7 @@
   "sector": "Food delivery",
   "description": "Chinese delivery and local services giant, cited as a market cap comparison for Eternal.",
   "first_added": "2026-12-10",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "psgequity": {
   "name": "PSG Equity",
@@ -30272,7 +30272,7 @@
   "sector": "Electric vehicles",
   "description": "US electric vehicle maker rolling out its in-house Rivian Assistant voice assistant via over-the-air updates.",
   "first_added": "2026-12-12",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "gitlab": {
   "name": "GitLab",
@@ -30608,7 +30608,7 @@
   "sector": "Banking",
   "description": "Indian public sector bank; detected a cyberattack on its digital banking platform.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2027-01-01"
  },
  "csbbank": {
   "name": "CSB Bank",
@@ -30860,7 +30860,7 @@
   "sector": "Fintech",
   "description": "Chinese fintech group affiliated with Alibaba; develops AI models including Ling and Agent-Venus.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-01"
  },
  "micron": {
   "name": "Micron",
@@ -31028,7 +31028,7 @@
   "sector": "Asset management",
   "description": "Indian asset management company; down 12.54% post-listing among 2026 IPOs.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "modelscope": {
   "name": "ModelScope",
@@ -32197,7 +32197,7 @@
   "sector": "Banking",
   "description": "Indian urban cooperative bank whose digital banking services were hit by a cyber incident.",
   "first_added": "2026-12-28",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "irregular": {
   "name": "Irregular",
@@ -32225,14 +32225,14 @@
   "sector": "Telecom infrastructure",
   "description": "Indian telecom infrastructure firm partnering Tejas Networks to deploy routers across BharatNet Phase III packages.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "zwayamdigital": {
   "name": "Zwayam Digital",
   "sector": "HR tech",
   "description": "Info Edge subsidiary providing recruitment software; suffered unauthorised access to systems and platform data.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "mtgox": {
   "name": "Mt. Gox",
@@ -32309,7 +32309,7 @@
   "sector": "Industrial sensors",
   "description": "Not enough detail in today's digest.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-01"
  },
  "bikewogreentech": {
   "name": "Bikewo Green Tech",
@@ -32785,14 +32785,14 @@
   "sector": "Consumer electronics",
   "description": "US audio equipment maker; launched 27voice, an AI-powered personal assistant in Early Access.",
   "first_added": "2026-12-31",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "zoho": {
   "name": "Zoho",
   "sector": "Software",
   "description": "Indian software company; reported a data breach after two employee accounts were compromised.",
   "first_added": "2026-12-31",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-01"
  },
  "nejmai": {
   "name": "NEJM AI",
@@ -32835,5 +32835,103 @@
   "description": "Chinese state-linked fund; invested in BambooCloud's Series D round.",
   "first_added": "2026-12-31",
   "last_mentioned": "2026-12-31"
+ },
+ "riverai": {
+  "name": "River AI",
+  "sector": "AI",
+  "description": "Palo Alto AI startup founded by ex-xAI researchers, developer of the open River-1-Base language model.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "modal": {
+  "name": "Modal",
+  "sector": "Cloud AI",
+  "description": "Cloud platform hosting AI model APIs and serverless compute for developers.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "basecompute": {
+  "name": "Base Compute",
+  "sector": "Cybersecurity",
+  "description": "Melbourne cybersecurity company offering the open-source Superfluid Defence platform.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "woolworths": {
+  "name": "Woolworths",
+  "sector": "Retail",
+  "description": "Australian supermarket and retail group.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "australiapost": {
+  "name": "Australia Post",
+  "sector": "Logistics",
+  "description": "Australian national postal and parcel delivery service.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "bunnings": {
+  "name": "Bunnings",
+  "sector": "Retail",
+  "description": "Australian hardware and home improvement retail chain.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "davidjones": {
+  "name": "David Jones",
+  "sector": "Retail",
+  "description": "Australian department store chain.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "virginaustralia": {
+  "name": "Virgin Australia",
+  "sector": "Airlines",
+  "description": "Australian domestic and short-haul airline.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "monashivf": {
+  "name": "Monash IVF",
+  "sector": "Healthcare",
+  "description": "Australian fertility and IVF services provider.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "tencentcloud": {
+  "name": "Tencent Cloud",
+  "sector": "Cloud computing",
+  "description": "Tencent's cloud computing arm, developer of the Cube Sandbox agent runtime.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "bimasugamindiafederation": {
+  "name": "Bima Sugam India Federation",
+  "sector": "Insurance",
+  "description": "IRDAI-regulated platform operator for insurance buying, renewal and servicing.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "siema": {
+  "name": "SIEMA",
+  "sector": "Industrial association",
+  "description": "Southern India Engineering Manufacturers' Association, representing Coimbatore pumpset makers.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "animaconfindustria": {
+  "name": "ANIMA Confindustria",
+  "sector": "Industrial association",
+  "description": "Italian federation representing mechanical engineering industry associations.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
+ },
+ "mospi": {
+  "name": "MoSPI",
+  "sector": "Government statistics",
+  "description": "India's Ministry of Statistics and Programme Implementation, publisher of GDP data.",
+  "first_added": "2027-01-01",
+  "last_mentioned": "2027-01-01"
  }
 }
