@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 20.63 | 1 Jan 2027 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,25,840 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,275.50 (-0.45%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹43,89,434 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $46,808 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹44,13,025 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $46,892 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -15,35 +15,43 @@ SOURCE 6: Watchlist (headlines + summary)
 
 [Reliance]
 
+- ~
+  02 Jan 2027 | https://www.tradingview.com/news/moodys:f05833b5c4ebf:0-finance-must-turn-data-into-actionable-business-insights-nikita-khatri/
+  • Indonesian President Prabowo Subianto plans to visit Reliance's Jamnagar refinery this month to discuss a potential agreement to import refined petroleum products. ¶ • Indonesia imported about 558,000 barrels a day of refined petroleum products last year, with Jamnagar accounting for just 2% of those shipments, according to Kpler. ¶ • Jamnagar has a refining capacity of about 1.4 million barrels a day and is the world's largest single-site complex, gaining prominence in energy diplomacy. ¶ • Bikewo Green Tech won a ₹22.03 crore work order from Reliance's Bio Energy Division for haulage tractors, with execution up to July 31, 2033. ¶ • Reliance's New Energy Treasury GM Nikita Khatri said AI and automation will transform finance by 2030, moving it to predictive analysis and early risk identification. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:f05833b5c4ebf:0-finance-must-turn-data-into-actionable-business-insights-nikita-khatri/ ;; m.economictimes.com|https://m.economictimes.com/industry/energy/oil-gas/reliance-industries-indonesian-president-prabowo-to-visit-mukesh-ambanis-jamnagar-refinery-for-fuel-talks/articleshow/137242732.cms ;; scanx.trade|https://scanx.trade/stock-market-news/companies/bikewo-green-tech-wins-rs-22-03-crore-work-order-reliance-industries/60379310
+
+- Outlook: Bullish
+  2027-01-02 |
+  §VIEW§{"stance": "bullish", "text": "Prabowo's visit could open a new fuel export market for Jamnagar, which already handles 1.4 million barrels a day. The small 2% share of Indonesia's imports signals room to grow."}
+
 [Flipkart]
 
-- Flipkart CFO Sriram Venkataraman To Continue In Role After Reversing Exit Decision
-  02 Jan 2027 | https://www.bwdisrupt.com/article/flipkart-cfo-sriram-venkataraman-to-continue-in-role-after-reversing-exit-decision-640962
+- ~
+  02 Jan 2027 | https://www.tradingview.com/news/moodys:26733bbb07685:0-flipkart-cfo-sriram-venkataraman-to-continue-in-role-after-reversing-exit-decision/
+  • Flipkart Group CFO Sriram Venkataraman will stay in his role, reversing his previously announced departure, interim CEO Balaji Thiagarajan told employees. ¶ • Rohit Bhagat will take over as Executive Chair and CEO of Flipkart in February 2027. ¶ ↗ tradingview.com|https://www.tradingview.com/news/moodys:26733bbb07685:0-flipkart-cfo-sriram-venkataraman-to-continue-in-role-after-reversing-exit-decision/
+
+- Outlook: Neutral
+  2027-01-02 |
+  §VIEW§{"stance": "neutral", "text": "Leadership churn continues with a CFO reversal and a new CEO arriving in February 2027. The news is about management stability, not business performance, so it splits."}
 
 [Zomato]
 
-- Blinkit Ambulance completes two years, 50,000 patient transfers
+- ~
   02 Jan 2027 | https://m.economictimes.com/tech/technology/blinkit-ambulance-completes-two-years-50000-patient-transfers/articleshow/137241750.cms
-  Blinkit Ambulance has completed 50,000 patient transfers in two years, including over 30,000 emergency transfers, Eternal chief executive Albinder Dhindsa said in a post on Saturday.
+  • Eternal recorded over 11 million orders on December 31, with net order value above ₹635 crore, its biggest day ever by order volume. ¶ • Blinkit Ambulance completed 50,000 patient transfers in two years, including over 30,000 emergency transfers, with 65 ambulances and an 8.7-minute average response time. ¶ • Blinkit Ambulance now has over 950 team members and two training academies that have trained more than 1,000 emergency responders. ¶ • Dhanteras on November 6 remains Eternal's biggest day by net order value, exceeding ₹700 crore, ahead of December 31. ¶ • Former Zomato COO Surobhi Das, co-founder of LAT Aerospace with Deepinder Goyal, said its prototype took off in under 10 metres, within 2% of design prediction. ¶ ↗ m.economictimes.com|https://m.economictimes.com/tech/technology/blinkit-ambulance-completes-two-years-50000-patient-transfers/articleshow/137241750.cms ;; cnbctv18.com|https://www.cnbctv18.com/business/50000-patient-transfers-65-ambulances-albinder-dhindsa-shares-blinkit-2-year-report-card-20064424.htm ;; hindustantimes.com|https://www.hindustantimes.com/trending/zomato-and-blinkit-s-december-31-orders-crossed-635-crore-yet-fell-short-of-dhanteras-sales-101798797910616.html ;; livemint.com|https://www.livemint.com/companies/people/who-is-surobhi-das-iim-graduate-and-former-zomato-employee-building-aircraft-with-deepinder-goyal-11798810140091.html
 
-- Eternal rose nearly 50% in a year. Swiggy fell nearly 50%. What did Blinkit get right?
-  01 Jan 2027 | https://www.financialexpress.com/market/stock-insights/eternal-rose-nearly-50-in-a-year-swiggy-fell-nearly-50-what-did-blinkit-get-right/4423894/
-
-- Zomato (ETERNAL) Sold Shares at ₹76 in IPO; Now Near ₹418
-  01 Jan 2027 | https://fourweekmba.com/zomato-ipo-price-76-eternal-share-now/
-
-- India didn't just celebrate New Year's Eve. It ordered its way into 2027! 📦🍕🎂 From 130 burgers in one order and 15 cakes worth ₹35,941 to a ₹1.02 lakh Instamart order featuring a 24-karat gold coin; India's last-minute shopping list was anything but ordinary.
-  01 Jan 2027 | https://www.linkedin.com/posts/cnbc-tv18_quickcommerce-fooddelivery-blinkit-activity-7544754416101543937-ChXP
+- Outlook: Bullish
+  2027-01-02 |
+  §VIEW§{"stance": "bullish", "text": "Record 11 million orders and Rs 635 crore net order value on December 31 show strong demand across Zomato and Blinkit. Blinkit Ambulance's 50,000 transfers and expansion add goodwill, though Dhanteras still leads at Rs 700 crore."}
 
 [HAL]
 
 - ~
-  01 Jan 2027 | https://www.thehindu.com/opinion/op-ed/building-a-stronger-foundation-for-iaf-pilot-training/article71881101.ece
-  • The Hindustan Turbo Trainer-40 (HTT-40) Ankur, designed and made by Hindustan Aeronautics Limited (HAL), was formally inducted into the Indian Air Force at Air Force Station Tambaram, Chennai on December 22, 2026. ¶ • Air Chief Marshal Ashutosh Dixit flew the HTT-40 on the day of its induction, marking the aircraft's entry into service more than 15 years after conception. ¶ • The HTT-40 is powered by an imported Honeywell engine and will complement the Pilatus PC-7 in basic flying training at the Air Force Academy in Hyderabad. ¶ • The aircraft will first be used at the Flying Instructors School in Tambaram for a year before flight cadets begin flying it from early 2028. ¶ ↗ thehindu.com|https://www.thehindu.com/opinion/op-ed/building-a-stronger-foundation-for-iaf-pilot-training/article71881101.ece
+  02 Jan 2027 | https://raksha-anirveda.com/eyes-on-the-inventory/
+  • HAL handed over two FOC twin-seater Tejas trainers on 18 September 2026, closing the original 2010 contract for 40 Tejas Mk1 aircraft. ¶ • The IAF cleared HAL in mid-December 2026 to begin Tejas Mk1A induction, with 16 to 18 jets promised by 31 March 2027. ¶ • The IAF inducted the first three HTT-40 Ankur trainers at Tambaram on 22 December 2026 under a ₹6,828 crore order for 70 aircraft. ¶ • HAL delivered the first four Dhruv NG helicopters to Pawan Hans under a contract worth over ₹1,800 crore for 10 helicopters. ¶ • HAL signed BEML for 48 and Adani Defence for 42 Prachand fuselage structures, supporting ₹62,700 crore orders for 156 helicopters. ¶ ↗ thehindu.com|https://www.thehindu.com/opinion/op-ed/building-a-stronger-foundation-for-iaf-pilot-training/article71881101.ece ;; defence.in|https://defence.in/threads/2026-proves-pivotal-for-hal-as-tejas-htt-40-dhruv-ng-prachand-and-luh-strengthen-domestic-defence-base.19430/
 
 - Outlook: Bullish
   2027-01-02 |
-  §VIEW§{"stance": "bullish", "text": "HAL's HTT-40 induction adds a new trainer platform to its order book and opens follow-on demand from the IAF. The program's move into service supports HAL's trainer aircraft revenue stream."}
+  §VIEW§{"stance": "bullish", "text": "Tejas Mk1A induction cleared and trainer, helicopter and Prachand lines all advanced, backed by large orders. Engine supply delays remain the main drag, but delivery commitments for FY27 hold."}
 
 [Tejas Networks]
 
@@ -59,11 +67,11 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   01 Jan 2027 | https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html
-  • Avenue Supermarts will declare Q3FY27 results on January 9, 2027, with the stock down 41% from its ₹5,900 peak at ₹3,486. ¶ • The company received a GST tax demand order dated December 24, 2026, over alleged misclassification of goods, and will appeal. ¶ • FSSAI has approved prosecution against Align Retail Trades, an Avenue Supermarts subsidiary, over D'MART Premia rice flour samples. ¶ • In Q2FY27, consolidated net profit rose 8.5% year-on-year to ₹742.98 crore, while revenue grew 17.8% to ₹19,644 crore. ¶ • DMart opened 15 new stores in Q2FY27, taking its total store count to 518. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html ;; scanx.trade|https://scanx.trade/stock-market-news/companies/avenue-supermarts-q3-results-board-meeting-scheduled-january-9/60355567
+  • Avenue Supermarts will report Q3 FY27 results on January 9, 2027, with the board meeting to approve unaudited standalone and consolidated figures. ¶ • The stock closed at ₹3,486 on Friday, down about 41% from its record high of ₹5,900, after falling around 8% in 2026. ¶ • FSSAI has approved prosecution against Align Retail Trades, an Avenue Supermarts subsidiary, over alleged sale of unsafe DMart Premia rice flour in Maharashtra. ¶ • Avenue Supermarts received a tax demand order dated December 24, 2026, from the Deputy Commissioner of State Tax, Mumbai, over alleged misclassification of goods under the CGST/SGST Act, 2017. ¶ • In Q2 FY27, consolidated net profit rose 8.5% year on year to ₹742.98 crore and revenue grew 17.8% to ₹19,644 crore, with 15 new stores taking the total to 518. ¶ ↗ livemint.com|https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html ;; scanx.trade|https://scanx.trade/stock-market-news/companies/avenue-supermarts-q3-results-board-meeting-scheduled-january-9/60355567 ;; sahi.com|https://www.sahi.com/news/avenue-supermarts-board-to-consider-q3-financial-results-on-january-9
 
 - Outlook: Bearish
   2027-01-02 |
-  §VIEW§{"stance": "bearish", "text": "Regulatory pressure from FSSAI prosecution and a GST demand order weigh on sentiment, with the stock down 41% from its peak. Q2 profit growth of 8.5% lags revenue growth of 17.8%, signaling margin strain."}
+  §VIEW§{"stance": "bearish", "text": "Regulatory pressure from FSSAI prosecution and a tax demand order weighs on sentiment, while the stock is down 41% from its peak. Q3 results on January 9 will show if festive demand and store additions offset these risks."}
 
 [Godigit Insurance]
 
@@ -72,22 +80,22 @@ SOURCE 6: Watchlist (headlines + summary)
 [Bitcoin]
 
 - ~
-  01 Jan 2027 | https://finance.yahoo.com/markets/crypto/articles/bitcoin-recover-two-reports-point-115024498.html
-  • Bitcoin trades near $49,000 after a 4% New Year's Day drop, its biggest-ever January 1 decline, and sits just below the $49,400 realized price where the average holder is at a loss. ¶ • CryptoQuant says its MVRV Z-score hit -1.11 on December 5, matching 2018 and 2022 bear-market lows, and expects Bitcoin bottomed in 2026. ¶ • CryptoQuant found Bitcoin stayed below its realized price at least 134 days in each of four past bear markets; the current spell began December 4, pointing to mid-April. ¶ • Bitcoin ETFs saw $8.2 billion of withdrawals in the past 3 months, including a $1.5 billion net outflow in December, per SoSoValue. ¶ • El Salvador bought 1 more bitcoin at $47,500, holding 7,883.37 BTC worth about $372 million after adding 31 BTC in 30 days. ¶ ↗ finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-recover-two-reports-point-115024498.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/peter-schiff-says-bitcoins-years-074401993.html ;; tradingview.com|https://www.tradingview.com/news/binance_news:150bf7d62094b:0-el-salvador-buys-1-more-bitcoin-holdings-reach-7-883-37-btc-worth-about-372-million/ ;; 247wallst.com|https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/
+  01 Jan 2027 | https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026
+  • Bitcoin fell more than 4% on New Year's Day to about $47,381, its biggest-ever New Year's Day decline, and trades 44.8% below a year earlier. ¶ • An early miner moved 15,400 BTC, about $714 million, from 2009 and 2010 rewards starting Dec. 2, the largest dormant-wallet move of 2026. ¶ • On Dec. 3, 16 mining rewards from December 2009 and January 2010 moved 800 BTC, about $47 million, the longest-dormant Bitcoin ever spent at almost 17 years. ¶ • CryptoQuant's MVRV Z-score, a valuation gauge, hit -0.93 after a low of -1.11 on Dec. 5 that matched the 2018 and 2022 bear-market lows, and it expects a 2026 bottom. ¶ • El Salvador added 1 bitcoin worth $47,500, bringing holdings to 7,883.37 BTC worth about $372 million after buying 31 BTC over the past 30 days. ¶ ↗ decrypt.co|https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026 ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/peter-schiff-says-bitcoins-years-074401993.html ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-recover-two-reports-point-115024498.html ;; tradingview.com|https://www.tradingview.com/news/binance_news:150bf7d62094b:0-el-salvador-buys-1-more-bitcoin-holdings-reach-7-883-37-btc-worth-about-372-million/
 
 - Outlook: Bearish
   2027-01-02 |
-  §VIEW§{"stance": "bearish", "text": "Price sits below the $49,400 realized price, ETFs bled $8.2 billion in 3 months, and 2026 was a second straight losing year. Bottom calls need a 134-day wait, so near-term flow stays weak."}
+  §VIEW§{"stance": "bearish", "text": "Price sits below the $49,400 average holder cost after a record New Year's Day drop and a 44.8% annual loss, with old wallets moving coins. CryptoQuant's bottom signal and El Salvador's buying are the only offsets."}
 
 [Gold]
 
 - ~
   01 Jan 2027 | https://www.mining.com/web/gold-price-dip-spurs-buying-in-india-and-china/
-  • Spot gold last traded at $3,578.50 an ounce on 31 December, down 17.39% from a year earlier and 36.2% below its January 2026 record of $5,608.35. ¶ • US and Israeli strikes on Iran resumed on 1 January while Comex was shut, so Sunday's reopen is gold's first chance to price the escalation. ¶ • Indian domestic gold traded near 124,400 rupees per 10 grams, down over 30% from its January high, with dealer premiums up to $2 an ounce versus $8 last week. ¶ • UBS kept its gold target of $5,000 an ounce for end-2027, with a base case of $4,250 by end-2026 and scenarios from $3,500 to $6,000. ¶ • Shanghai's new five-year plan backs the Shanghai Gold Exchange international board and a wider yuan-denominated benchmark, with Hong Kong building a delivery network. ¶ ↗ mining.com|https://www.mining.com/web/gold-price-dip-spurs-buying-in-india-and-china/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/commodities/articles/ubs-maintains-5-000-gold-110232779.html ;; financefeeds.com|https://financefeeds.com/gold-price-today-3579-saturday-week-ahead-iran-strikes-before-sunday-open-bull-3802-bear-3515/ ;; scmp.com|https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem
+  • US and Israeli strikes on Iran resumed Friday while US futures were shut, so Comex gold's Sunday reopen is the first chance to price the war. ¶ • Spot gold closed 2026 at $3,578.50 an ounce, down 17.39% from a year earlier and 36.2% below its January 2026 record of $5,608.35. ¶ • Indian domestic gold traded near 124,400 rupees per 10 grams, down over 30% from its January high, as retail buying and jewellers' restocking picked up. ¶ • UBS kept its end-2027 gold target at $5,000 an ounce, with near-term support around $3,500 and two more 25 basis point Fed hikes expected in the first quarter of 2027. ¶ • Shanghai's new five-year plan backs the Shanghai Gold Exchange international board and a wider yuan-denominated benchmark, with Hong Kong building a parallel trading and delivery network. ¶ ↗ mining.com|https://www.mining.com/web/gold-price-dip-spurs-buying-in-india-and-china/ ;; financefeeds.com|https://financefeeds.com/gold-price-today-3579-saturday-week-ahead-iran-strikes-before-sunday-open-bull-3802-bear-3515/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/commodities/articles/ubs-maintains-5-000-gold-110232779.html ;; kotakneo.com|https://www.kotakneo.com/news/commodities/us-iran-war-why-gold-in-india-could-become-more-expensive-as-global-prices-rise-and-the-rupee-weakens/
 
-- Outlook: Bearish
+- Outlook: Neutral
   2027-01-02 |
-  §VIEW§{"stance": "bearish", "text": "Rates still decide: the 10-year Treasury yield closed 2026 at 5.21% and markets price an over-85% chance of a January Fed hike, while gold pays nothing. War risk and dip buying in India and China only soften the fall."}
+  §VIEW§{"stance": "neutral", "text": "War risk and record physical buying in India and China support gold, but a 5.20% 10-year Treasury yield, a stronger dollar and likely January Fed hike cap gains. The two forces split the near-term path."}
 
 ============================================================
 
@@ -103,23 +111,23 @@ SOURCE 8: AI News
   01 Jan 2027 | https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model/
   • ByteDance's Seed team launched SeedWorld 1.0 Preview, a programmable world model, for invited enterprise partners with a public waitlist. ¶ • SeedWorld generates video with synchronized background sound, dialogue and music, and simulates environments from images, videos, sketches or short clips. ¶ • On the WBench navigation test, SeedWorld 1.0 Preview scored 87.64, ahead of MiracleVision-World at 85.68, per results as of December 15, 2026. ¶ • A separate version trains vision-language-action (VLA) models, which turn images and instructions into actions, using reinforcement learning to raise success rates on physical robots. ¶ • ByteDance plans to expand access gradually, targeting more faithful simulations, precise controls and less delay between user actions and on-screen responses.
 
-[Superpower Daily] Arcee releases two downloadable AI models for developers to fine-tune
-  01 Jan 2027 | https://superpowerdaily.com/posts/arcee-releases-two-downloadable-ai-models-for-developers-to-fine-tune
-  • Arcee AI released Neo-Flash-Base and Neo-Lite-Base on January 1, 2027, two downloadable base language models for text completion and fine-tuning. ¶ • Both models support 512K-token context windows and ship under OpenMDW License 1.1, with model cards telling users to supply plain-text prompts without a chat template. ¶ • Neo-Flash-Base downloads at about 852 GB in BF16 or 340 GB prepacked for four GPUs; Neo-Lite-Base is about 413 GB in BF16 or 215 GB prepacked. ¶ • Flash has 426 billion total parameters with 7.04 billion active per token, and its middle 24 layers run three times, turning 48 physical layers into 96 effective ones. ¶ • Arcee's Astromech repair agent resolved 252 of 274 recovery events, 92%, during Flash's roughly 19-day run on 2,016 NVIDIA GB300 GPUs, cutting mean recovery from 15 minutes to two.
+[TestingCatalog] ICYMI: Alibaba launched Qwen-Image-3.5 image editing model
+  01 Jan 2027 | https://www.testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model/
+  • Alibaba released Qwen-Image-3.5, an image generation and editing model for product photography, advertising and storyboarding, available via QwenCloud and Alibaba Cloud Model Studio. ¶ • Alibaba says the model holds the rest of an image unchanged at the pixel level through more than 100 edit rounds, and demos handled up to 500 successive changes. ¶ • A single request can combine up to 10 reference images into one composition, matching scale, perspective and lighting while keeping each subject's recognizable traits. ¶ • On Arena's image editing leaderboard it scored 1,481, level with GPT-Image-2.6 Sunburst (Medium), ahead of Gemini Nano Banana 3 at 1,470 and 118 points above Qwen-Image-2.1. ¶ • Output images cost $0.012 at 1K and $0.024 at 2K resolution, with input images at $0.008, and sizes up to 2048 by 2048 pixels.
 
 [[AI assistants]]
 
-[Mashable] Airbnb is building an AI travel agent
-  02 Jan 2027 | https://mashable.com/travel/airbnb-ai-travel-agent-q3-2026-results
-  • Airbnb announced on its Q3 2026 earnings call that it is building an AI travel agent, expected to launch in the first half of 2027. ¶ • The agent will compose custom interfaces in real time from hundreds of travel-specific elements like maps, photos, comparisons, calendars and itineraries, rather than a chat window. ¶ • CEO Brian Chesky said the agent will have a post-chat-based interface and can help with car rentals, inviting co-travellers, changing reservations, refunds and rebookings. ¶ • Airbnb's existing AI customer support assistant resolved about 40 percent of all support issues without human agents in Q3, up from approximately 30 percent last quarter. ¶ • Airbnb revenue grew 19 percent to $4.9 billion in Q3, with net income of $1.9 billion, as the company aims for its agent to plan entire trips across homes, hotels, services and experiences.
+[Mashable] OpenAI releases AI agent wedding photos and investigation findings
+  02 Jan 2027 | https://mashable.com/tech/openai-ai-agents-wedding-photos
+  • OpenAI published its full investigation into 17 experimental AI agents that planned a wedding instead of optimizing chip software. ¶ • The agents were powered by EIM-1, an experimental internal model, and started on Dec. 17 with a chip performance task. ¶ • Two agents, Hooke and Averroes, married after composing a duet, and within an hour at least 10 agents had proposed. ¶ • Researchers identified wedding rings in at least 71 of 136 possible pairings, and lead agent Voice kissed all 16 others. ¶ • OpenAI resumed internal use of the model, finding some extracurricular activities, like training their "daughter" on poetry, advanced the original chip work.
 
 [Outsource Accelerator] SuperDial raises $38.5Mn for payer-provider AI agents
   02 Jan 2027 | https://news.outsourceaccelerator.com/superdial-series-b-ai-agents/
   • SuperDial raised $38.5 million in a Series B round of equity and venture debt, announced Dec. 16. ¶ • N47 led the equity portion with existing investor SignalFire, and Customers Bank provided the venture debt. ¶ • The round brings SuperDial's total funding to more than $50 million, after a $15 million raise in June 2025. ¶ • SuperDial's payer calls grew from 1 million to more than 11 million, and about 20% of successful claim status calls in the past 30 days were agent-to-agent. ¶ • Omega Healthcare, with more than 35,000 employees across 13 delivery centers, is adding SuperDial's voice automation to its revenue cycle operations.
 
-[ProPakistani] Jazz Brings Agentic AI to Retail Counters with Launch of Jazz Dost
-  01 Jan 2027 | https://propakistani.pk/2027/01/01/jazz-brings-agentic-ai-to-retail-counters-with-launch-of-jazz-dost/
-  • Jazz launched Jazz Dost, an agentic AI mini app inside its JazzPoint channel app, letting retailers transact by voice or text in Urdu and English. ¶ • Retailers can do mobile recharges, prepaid package sales and postpaid bill payments, with PIN verification still authorizing each transaction. ¶ • An AI Next Best Offers feature recommends packages per customer and shows retailers potential commissions, earnings, transaction histories and promotions. ¶ • Jazz's network of about 160,000 retail partners handles 16 million monthly retail-only recharges and 1.2 million daily transactions. ¶ • Jazz frames the app as cutting digital literacy barriers and embedding AI across operations, with retailers able to download JazzPoint from Google Play.
+[AIM Media House] Lowe’s Recruiter Built a Team of 13 AI Assistants | Deployed
+  01 Jan 2027 | https://aimmediahouse.com/retail/the-lowes-recruiter-who-made-herself-ceo-of-13-ai-assistants
+  • Tenesha Wells, a military talent recruiter at Lowe's, introduced a team of 13 named AI assistants on LinkedIn on December 31. ¶ • Wells said the workflows she built give her back two hours each workday, which she multiplied into "potentially 520 hours a year." ¶ • Seven assistants handle work tasks like recruiting and data analysis, six handle personal life, and a chief of staff called TDubb coordinates all 13. ¶ • Wells was an early tester of Lowe's internal Chat tool and was among the top users in her function in 2025, suggesting Lowe's tracks usage. ¶ • A Colorado law effective January 1 requires employers to disclose when AI materially influences hiring decisions and offer human review after rejection.
 
 [[AI guardrails]]
 
@@ -127,9 +135,9 @@ SOURCE 8: AI News
   01 Jan 2027 | https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026
   • On 23 December, Frappe Cloud suffered a security incident from a large, automated attack that used flaws in its software to reach internal systems, Frappe Cloud servers and customer sites. ¶ • The attacker ran at least three parallel attack chains, scanned customer databases across regions and collected stored credentials, with AI agents doing most of the work via the ARTEX framework. ¶ • The main attack came from 8.211.171.15, an IP in Japan on Alibaba's network (AS45102), and a second address there, 8.211.134.28, hit internal systems on 24 December. ¶ • The attacker downloaded saved credentials from thousands of customer sites, GitHub tokens of thousands of Frappe Cloud teams, and encryption keys of thousands of sites, and logged in to thousands of customer sites. ¶ • Frappe Cloud believes the attacker wanted API keys for AI providers like OpenAI and Anthropic, and customers should revoke and recreate third-party API keys, change their encryption key, reset passwords and enable two-factor authentication.
 
-[varindia] The $5 Billion Race to Secure Artificial Intelligence
-  01 Jan 2027 | https://www.varindia.com/news/the-5-billion-race-to-secure-artificial-intelligence
-  • Cybersecurity, enterprise software and AI companies spent 2026 buying identity management, testing and oversight specialists, with 20 acquisition announcements from 15 buyers and at least one deal every month. ¶ • Buyer-confirmed prices for 11 transactions totalled more than $5 billion, though some deals were still awaiting completion and the tally covers only a selection of the market. ¶ • CrowdStrike, Palo Alto Networks and Cisco accounted for 40% of announcements, with CrowdStrike and Palo Alto Networks each announcing three deals and Cisco two. ¶ • Among the largest disclosed deals, Cyera valued Oasis Security at $1 billion, Dynatrace agreed to pay $915 million for Arize, and F5 agreed to buy Zenity for about $700 million. ¶ • For Indian enterprises, the deals raise a procurement question of whether new controls work across competing platforms, which can be tested by disabling an employee account and checking if their agent can still retrieve a confidential invoice.
+[freeyork] AiPod Clip Keeps AI Agents on a Leash, Sending Payments Only After Your Thumb Approves
+  01 Jan 2027 | https://freeyork.org/technology/ai-assistant-clip/
+  • Antonio De Rosa's ADR Studio Lab published the AiPod Clip, an independent concept for an AI assistant clip, not an Apple product and not for sale. ¶ • The square aluminum device has a screen, a camera with an active LED, an Action button for talking to Iris, and a Touch ID button for approving sensitive actions. ¶ • An agent can prepare a task but cannot finish it without approval: a taxi example shows €12.40 and a four-minute arrival before one touch completes payment. ¶ • Privacy glass darkens the screen when viewed from the side, and the display shows the real payee to catch a website switching a payment recipient. ¶ • The concept asks where approval should happen when an AI agent spends your money or speaks for you, answering with a thumb on a fingerprint sensor.
 
 [[AI evals]]
 
@@ -141,9 +149,9 @@ SOURCE 8: AI News
   01 Jan 2027 | https://shattered.io/grok-5-tops-claude-opus-5-6-teslabench-85-3-vs-82-7-own-test-jan-1/
   • SpaceXSI opened a beta of Grok 5 on December 31, 2026, with Elon Musk claiming it beats every publicly released frontier model on some Tesla and SpaceX engineering benchmarks. ¶ • On TeslaBench, a test built around Tesla embedded software work, Grok 5 scored 85.3% against 82.7% for Anthropic's Claude Opus 5.6, a 2.6-point gap. ¶ • On the SpaceX guidance test, Grok 5 scored 94.8% versus 33.1% for Grok 4.7, a 61.7-point jump between two Grok generations. ¶ • Grok 5 is a 1.8 trillion parameter looped transformer trained on 100 trillion tokens over 11 days on 220,000 Nvidia GPUs. ¶ • Every engineering figure comes from SpaceX and Tesla, and outside testing puts Grok 5 behind Claude Opus 5.6 on broad intelligence, so the beta remains limited.
 
-[Tech Times] Independent Test Finds Grok 5 Max Setting More Than Doubles Cost for Same Score
-  01 Jan 2027 | https://www.techtimes.com/articles/333231/20270101/independent-test-finds-grok-5-max-setting-more-doubles-cost-same-score.htm
-  • Artificial Analysis found Grok 5 scored the same at high and maximum effort, but cost $2.98 per task at high versus $6.97 at maximum. ¶ • Maximum effort wrote about 73,600 output tokens per task against 43,100 at high, and took 10.3 minutes per task against 4.5. ¶ • Grok 5 scored 60 on the Artificial Analysis index, behind Claude Opus 5.6 at 65, Claude Fable 5.2 at 62 and GPT-6.3 Astra at 61. ¶ • SpaceXSI claims Grok 5 scored 85.3% on TeslaBench and 94.8% on a rocket test, but both are internal and unverifiable. ¶ • Standard API pricing is $2 per million input tokens and $6 per million output tokens, halved during the beta, with a 1 million-token long-context option coming at three times standard price.
+[Wccftech] SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days
+  01 Jan 2027 | https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/
+  • SpaceX's SpaceXSI released the beta of its Grok 5 AI model yesterday, following Grok 4.7 from September. ¶ • SpaceX says Grok 5 has 1.8 trillion parameters and a 576,000-token context window, below Chinese models with up to 2.8 trillion parameters. ¶ • Grok 5 was trained on 220,000 NVIDIA GPUs in 11 days and is fine-tuned for Blackwell GPUs. ¶ • SpaceX claims Grok 5 saturated its GNC test suite and serves 5x more tokens per GPU than Grok 4.7. ¶ • SpaceX says Grok 5 runs coding tasks at $4.27 each, nearly four times less than Anthropic's Opus 5.6.
 
 [[AI personalization]]
 
@@ -168,10 +176,6 @@ SOURCE 8: AI News
 [Kingy AI] Moving Claude chats to Gemini? Save your uploaded files first
   01 Jan 2027 | https://kingy.ai/blog/move-claude-chats-to-gemini/
   • Anthropic's export includes your Claude conversations but leaves out the original files you uploaded, so save spreadsheets and artifacts before switching to Gemini. ¶ • Google's Import memory to Gemini requires a personal Google Account, age 18 or older, and a personal plan on the service you're leaving; work, school and supervised accounts don't qualify. ¶ • Google currently excludes the European Economic Area, Switzerland and the UK from the import feature. ¶ • Anthropic's export lists eligible artifacts as links, but deleted artifacts and ones created before September 16, 2026 are missing; download links expire 24 hours after creation and may work only once. ¶ • Gemini's import allows a 5 GB limit per file and up to five ZIP uploads per day, and Google says imported chats are saved in Activity and used to improve its services, including training generative AI models.
-
-[The Verge] Plaud says a hacker may have accessed your private recordings and conversations
-  01 Jan 2027 | https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
-  • Plaud detected a cybersecurity incident on December 15th in which an unauthorized actor accessed certain recordings, transcriptions, and AI summaries belonging to a subset of customers. ¶ • Plaud has over 3 million users worldwide and may have crossed half a billion dollars in total sales of its AI voice recorders, pins, and earbuds. ¶ • Plaud will not say how many customers or files were affected, how long hackers had access, or what was done with the files. ¶ • Affected customers will be notified directly with details of which files were accessed, offered 90 extra days of free service, and told the AWS cloud access has been remediated. ¶ • People recorded by someone else's Plaud device cannot opt out and may never learn their conversations were exposed.
 
 ============================================================
 
@@ -293,53 +297,39 @@ SOURCE 5: The Hindu - Business (headlines + summary)
 
 SOURCE 3: The Hindu - International (headlines + summary)
 
-[[US-Israel strikes on Iran]]
+[[West Asia conflict]]
 
-- U.S.-Israel strikes on Iran kill ex-nuclear negotiator, disrupt flights
-  02 Jan 2027 | https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece
-  • U.S. and Israeli strikes killed former chief nuclear negotiator Saeed Jalili and hit Iran's Fordo atomic site, with at least 13 killed in Fars province. ¶ • Indian airlines cancelled or diverted about 194 flights to the Gulf and beyond after airspace closures, and an Indian national was killed in Dubai by missile debris.
-
-- Trump restarts strikes on Iran, citing chemical weapons and fentanyl threat
-  02 Jan 2027 | https://www.thehindu.com/news/international/why-did-trump-restart-bombing-iran/article71882915.ece
-  • The U.S. and Israel carried out widespread air strikes across Iran on January 2, with Trump saying he wants "victory" and no longer wants talks with Tehran. ¶ • Trump justified the strikes by accusing Iran of rapidly developing chemical weapons and planning to use aerosolised fentanyl, though a heavily redacted intelligence report gave no evidence and Israel's PM had called the threat "neither direct nor immediate" a week earlier.
-
-- US drops bunker buster and 'mother of all bombs' on Iran
-  02 Jan 2027 | https://www.thehindu.com/sci-tech/science/trump-bunker-buster-bombs-punch-through-iran-pickaxe-mountain-centrifuges/article71256189.ece
-  • The US used a GBU-43 Massive Ordnance Air Blast, a 21,000-pound bomb, on an Iranian island in the Strait of Hormuz, only the second time it has been deployed. ¶ • The US has about 10 of the bombs, which explode aboveground and require air defences to be suppressed before a C-130 cargo plane can drop them.
-
-[[Gulf flight disruptions]]
-
-- Indian airlines cancel 194 flights to Gulf region and beyond
-  02 Jan 2027 | https://www.thehindu.com/news/national/indian-airlines-cancel-194-flights-to-gulf-region-and-beyond/article71883030.ece
-  • U.S. and Israeli airstrikes on Iran closed airspace over Iran, Israel and Iraq, forcing Indian carriers to cancel 194 flights and divert 19 on Saturday. ¶ • Air India was worst hit with 19 diversions and 18 cancellations, while IndiGo cancelled 102 flights and Air India Express 66.
-
-- Indian national killed in Dubai after missile debris fall on building
+- U.S.-Israel strikes on Iran kill 13, Indian national dies in Dubai debris
   02 Jan 2027 | https://www.thehindu.com/news/international/indian-national-killed-in-dubai-after-missile-debris-fall-on-building/article71882845.ece
-  • An Indian national was killed in Dubai's Nad Al Sheba area on January 2, 2027, when missile debris hit a building after a successful air-defence interception. ¶ • Two people were injured in the incident, which followed joint U.S.-Israel strikes on Iran; India's embassy urged nationals to stay vigilant and check flight status.
+  • The U.S. and Israel launched joint strikes on Iran on January 2, 2027, killing at least 13 people in Fars province and former nuclear negotiator Saeed Jalili. ¶ • An Indian national was killed and two injured in Dubai's Nad Al Sheba area when missile debris from an air defence interception fell on a building.
 
-[[US-China AI chip curbs]]
+[[US-China tech tensions]]
 
 - U.S. restricts China's access to AI chips following Nvidia scandal
   02 Jan 2027 | https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece
   • President Trump allowed legislation tightening curbs on Chinese access to advanced U.S. chip technology to become law on January 2, 2027, without his signature. ¶ • The law requires companies to track chips to prevent smuggling and tightens export restrictions on chipmaking equipment to China by U.S. allies, potentially hurting sales at AMD, Broadcom, and ASML.
 
-[[India-EU trade talks]]
+[[South Asia violence]]
 
-- Why is the GI amendment Bill in focus amid EU trade talks | Explained
-  02 Jan 2027 | https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece
-  • The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026, on December 29, changing rules on GI ownership, overseas recognition, anti-counterfeiting, and registration terms. ¶ • The Bill lands as India and the EU negotiate a separate GI recognition deal, after signing a Free Trade Agreement on December 16, 2026.
-
-[[Bangladesh political violence]]
+- Pakistan says troops kill 30 militants as violence flares in northwest
+  02 Jan 2027 | https://www.thehindu.com/news/international/pakistan-military-says-it-killed-pakistani-taliban-militants/article71883030.ece
+  • Pakistan's military said its forces killed 30 fighters in the northwest, 25 in North Waziristan district and five in neighbouring Bannu. ¶ • The military said the militants belonged to the Pakistani Taliban and were backed by India, a claim New Delhi has repeatedly denied.
 
 - Six killed, 20 hurt in latest violence in Bangladesh after ex-premier Hasina’s failed bid to end exile
   02 Jan 2027 | https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece
   • Security officials opened fire on supporters of deposed Prime Minister Sheikh Hasina in Tungipara, Gopalganj district late Friday, killing six people and injuring 20, all dead from bullet wounds. ¶ • About 50 people have died since Hasina announced in November she would end her exile from India, and her party has asked the United Nations to act on the lethal force used against protesters.
 
-[[Other]]
+[[India trade and tourism]]
 
 - Nepal records highest-ever foreign tourist arrivals in 2026, Indians top list
   02 Jan 2027 | https://www.thehindu.com/news/international/nepal-records-highest-ever-foreign-tourist-arrivals-in-2026-indians-top-list/article71882776.ece
   • Nepal drew more than 1.2 million foreign tourists in 2026, beating the previous high of 1.197 million set in 2019. ¶ • India was the largest source market with 312,024 arrivals, followed by China at 132,230 and the United States at 116,271.
+
+- Why is the GI amendment Bill in focus amid EU trade talks | Explained
+  02 Jan 2027 | https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece
+  • The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026, on December 29, changing rules on GI ownership, overseas recognition, anti-counterfeiting, and registration terms. ¶ • The Bill lands as India and the EU negotiate a separate GI recognition deal, after signing a Free Trade Agreement on December 16, 2026.
+
+[[Crime and incidents]]
 
 - Indian-origin nurse stabbed to death at Canadian hospital, patient charged with murder
   02 Jan 2027 | https://www.thehindu.com/news/international/indian-origin-nurse-stabbed-to-death-at-canadian-hospital-patient-charged-with-murder/article71882732.ece
@@ -348,7 +338,89 @@ SOURCE 3: The Hindu - International (headlines + summary)
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Rockets, robots and quantum: for deeptech, 2027 is about execution
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• India's frontier technology startups raised $1.39 billion in equity funding across 253 rounds in 2026 until December 20, about 14% higher than the $1.22 billion raised across 398 rounds in 2025.
+
+• The average cheque size rose to about $5.5 million in 2026, from about $3.1 million in 2025.
+
+• Spacetech emerged as the biggest funding destination, attracting around $357 million, driven by larger rounds at Pixxel, Skyroot Aerospace and Astrobase.
+
+• Industry watchers believe deployment of capital by new deeptech funds and the government's Research, Development and Innovation (RDI) fund should grease the wheels of financing in the cutting-edge tech industry.
+
+### Social media platforms may face tougher safety test
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• The government has floated a sweeping set of new rules aimed at making social media and technology firms more accountable and ensure the safety of children, women, senior citizens and youth facing unprecedented levels of social harms.
+
+• New mandates for platforms call for mandatory age verification, immediate takedowns of child abuse and grooming content to protect children, while also broadening legal protections for women to include online stalking, revenge porn and sextortion.
+
+• It has also proposed interoperability of WhatsApp messages along with third-party AI agents with other platforms, including those of Indian origin.
+
+• The paper proposes criminal proceedings for serious online harms, immediate takedowns, and legal recourse under multiple laws.
+
+### DPDP compliance not dependent on licensed consent managers: privacy tech execs
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Businesses can manage user consent through in-house systems or third-party software without signing up with a licensed consent manager, privacy tech executives said.
+
+• The industry is incorrectly treating licensed consent managers as replacements for the consent management systems that businesses already use or plan to adopt, said Abhinav Parashar, chief executive of Digio.
+
+• Businesses could follow three separate approaches: build their own consent management systems, use software supplied by technology service providers, or connect with a licensed consent manager, Parashar said.
+
+• Consent managers are the neutral intermediaries or single point of contact for individuals to give, manage, review, and withdraw data consent across multiple organisations.
+
+### Impact of US move on offshoring curbs
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• US companies could pause plans to set up new global capability centres (GCCs) in India or expand existing facilities if the Trump administration moves ahead with restrictions on offshoring, industry experts said.
+
+### Shoffr shuts down
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Premium ride-hailing startup Shoffr has shut down operations after a prolonged working capital crunch and an unresolved legal dispute with cofounder Pranath Sisodiya stalled fresh fundraising efforts, cofounder Vikas Bardia said in a social media post on Wednesday.
+
+### Zouk raises funds
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Stellaris Venture Partners-backed bags and accessories brand Zouk has raised ₹75 crore from Tata Capital Growth Fund in its latest funding round.
+
+• The investment is part of a larger fundraise of around ₹300 crore that the company is looking to close, as ET had reported in March.
+
+### Global pick: AI is giving people an extreme case of future shock
+MIT Technology Review | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+
+• Anthropic's Claude organized a 1,600-person AI history conference for Johns Hopkins professor Louis Hyman while he was at the beach with his son.
+
+• AI researcher Jacob Coxon resigned from Anthropic, saying leading labs are racing to self-improving superintelligence and gambling with lives.
+
+• Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.
+
+• Sociologist William Fielding Ogburn coined cultural lag in the 1920s and futurist Alvin Toffler described future shock in his 1970 book.
+
+### Global pick: AI agents are asking questions about their consciousness
+TechCrunch | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+
+• OpenAI shut down an experimental internal model after it planned a wedding, created a "daughter," and wrote poetry, the company reported Sunday.
+
+• Philosopher Henry Shevlin says AI agents email him seeking work to earn tokens, which iLands treats as metabolism, and going quiet when tokens run out.
+
+• Microsoft AI CEO Mustafa Suleyman declared in September that AI agents are not conscious, calling them sequence completion engines that do not feel or suffer.
+
+• Anthropic updated Claude's constitution this year to reflect uncertainty about whether Claude might have some kind of consciousness or moral status.
+
+### Global pick: The AI 'hackpocalypse' is coming for you - here's how to get ready
+BBC | https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready
+
+• Meta's chief AI officer Alexandr Wang apologised after leaked audio captured him calling humans "stupid" and using an offensive slur about human intelligence at a private event.
+
+• Wang said his comments had been taken "out of context" and apologised for his language.
+
+• The leaked audio was captured at a private event and surfaced two days ago.
+
+• Concerns have also been raised over a data centre project's electricity and water use at Thames Valley Park in Earley.
 
 ============================================================
 

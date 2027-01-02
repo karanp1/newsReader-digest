@@ -4155,7 +4155,7 @@
   "sector": "AI",
   "description": "Anthropic's AI assistant, adopted by GovTech Singapore and 15 federal agencies.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "claudecode": {
   "name": "Claude Code",
@@ -4183,7 +4183,7 @@
   "sector": "AI coding",
   "description": "OpenAI's coding tool used by Higgsfield creatives to turn ideas into software prototypes.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "brix": {
   "name": "BriX",
@@ -7109,7 +7109,7 @@
   "sector": "AI",
   "description": "Google's AI model family; its transcription model was compared with Voxtral 3.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "scribe": {
   "name": "Scribe",
@@ -7130,7 +7130,7 @@
   "sector": "AI",
   "description": "OpenAI's AI assistant; its Work version is used by a restaurant franchisee.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "himadri": {
   "name": "Himadri",
@@ -17273,7 +17273,7 @@
   "sector": "Heavy engineering",
   "description": "Indian state-owned maker of mining, rail and defence equipment.",
   "first_added": "2026-11-11",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-02"
  },
  "hudco": {
   "name": "HUDCO",
@@ -32771,7 +32771,7 @@
   "sector": "Defence manufacturing",
   "description": "Adani Group defence arm; signed an agreement with HAL for Prachand fuselage structures.",
   "first_added": "2026-12-31",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-02"
  },
  "bilibili": {
   "name": "Bilibili",
@@ -33337,6 +33337,48 @@
   "name": "Drivers4Me",
   "sector": "Mobility",
   "description": "On-demand driver booking platform that raised $2 million in a pre-Series A round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "lowes": {
+  "name": "Lowe's",
+  "sector": "Retail",
+  "description": "US home improvement retailer; a recruiter built a team of 13 AI assistants.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "adrstudiolab": {
+  "name": "ADR Studio Lab",
+  "sector": "Design",
+  "description": "Published the AiPod Clip, a concept AI assistant clip with payment approval.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "oura": {
+  "name": "Oura",
+  "sector": "Wearables",
+  "description": "Maker of the Oura Ring health tracker, expanded into women's health.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "nirvalabs": {
+  "name": "Nirva Labs",
+  "sector": "Wearables",
+  "description": "Offers a necklace or bracelet that records voice reflections analysed by AI.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "ceragem": {
+  "name": "Ceragem",
+  "sector": "Health devices",
+  "description": "Makes the AI Sleep Recovery Pillow that adjusts positioning and temperature.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "shoealls": {
+  "name": "Shoealls",
+  "sector": "Wearables",
+  "description": "LifeGuard smart shoes won a CES 2027 Best of Innovation award.",
   "first_added": "2027-01-02",
   "last_mentioned": "2027-01-02"
  }
