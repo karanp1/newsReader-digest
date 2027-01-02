@@ -60,14 +60,14 @@
   "sector": "Internet services",
   "description": "Search, advertising and cloud giant; reports child sexual abuse material detected on its platforms.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "olaelectric": {
   "name": "Ola Electric",
   "sector": "Electric vehicles",
   "description": "Manufacturer of electric scooters and two-wheelers in India; raised Rs 1,000 crore via rights issue.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2027-01-02"
  },
  "razorpay": {
   "name": "Razorpay",
@@ -130,7 +130,7 @@
   "sector": "Semiconductors",
   "description": "Designer of AI and graphics processors; key customer for high-bandwidth memory from Samsung and SK Hynix.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "starlink": {
   "name": "Starlink",
@@ -207,7 +207,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm and early Flipkart investor that has exited with large returns.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-02"
  },
  "tigerglobal": {
   "name": "Tiger Global",
@@ -501,14 +501,14 @@
   "sector": "Internet classifieds",
   "description": "Operator of Naukri.com and other online classified platforms; tracks white-collar hiring trends.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "naukri": {
   "name": "Naukri",
   "sector": "Job portal",
   "description": "India's largest job listing platform publishing monthly hiring data through its JobSpeak report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "tejasnetworks": {
   "name": "Tejas Networks",
@@ -669,7 +669,7 @@
   "sector": "Quick commerce",
   "description": "Led quick-commerce product availability at 94.4%, per a Bernstein report.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "swiggyinstamart": {
   "name": "Swiggy Instamart",
@@ -683,7 +683,7 @@
   "sector": "Quick commerce",
   "description": "Ranked fourth in product availability at 82.5%, per Bernstein.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "criteo": {
   "name": "Criteo",
@@ -998,7 +998,7 @@
   "sector": "Aviation",
   "description": "Air India's low-cost international arm; raised fuel surcharges on bookings.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-10-26"
+  "last_mentioned": "2027-01-02"
  },
  "akasaair": {
   "name": "Akasa Air",
@@ -1012,7 +1012,7 @@
   "sector": "Aviation",
   "description": "India's largest airline; raised domestic fuel surcharges 37-50%.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-02"
  },
  "paytmpaymentsbank": {
   "name": "Paytm Payments Bank",
@@ -1327,7 +1327,7 @@
   "sector": "Automotive",
   "description": "Two-wheeler maker; at the centre of an ownership dispute in Venu Srinivasan's family branch.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2027-01-02"
  },
  "tvsholdings": {
   "name": "TVS Holdings",
@@ -2062,7 +2062,7 @@
   "sector": "E-commerce",
   "description": "Parent company of quick-commerce platform Blinkit.",
   "first_added": "2026-10-10",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-02"
  },
  "bernstein": {
   "name": "Bernstein",
@@ -2342,7 +2342,7 @@
   "sector": "Jewellery",
   "description": "Indian jewellery and watches retailer; Q2 FY27 revenue grew 25% year-on-year.",
   "first_added": "2026-10-11",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2027-01-02"
  },
  "kalyanjewellers": {
   "name": "Kalyan Jewellers",
@@ -2643,7 +2643,7 @@
   "sector": "Banking",
   "description": "Swiss bank; kept a $5,400 gold target for September 2027 while warning of a $4,000 retest.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2027-01-02"
  },
  "crditagricole": {
   "name": "Crédit Agricole",
@@ -2804,7 +2804,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "dragos": {
   "name": "Dragos",
@@ -2832,7 +2832,7 @@
   "sector": "Cybersecurity",
   "description": "Cybersecurity firm; a founding partner in Anthropic's infrastructure defense program.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "pwc": {
   "name": "PwC",
@@ -3266,7 +3266,7 @@
   "sector": "Insurance",
   "description": "General insurance company; mentioned in the watchlist context.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "relianceintelligence": {
   "name": "Reliance Intelligence",
@@ -3462,14 +3462,14 @@
   "sector": "Food delivery",
   "description": "Food delivery platform; founder said company could use drones if delivery partners run short.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "swiggy": {
   "name": "Swiggy",
   "sector": "Food delivery",
   "description": "Food delivery and quick commerce platform; ran drone delivery trials in 2021 and 2022.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-02"
  },
  "cdot": {
   "name": "C-DoT",
@@ -3679,7 +3679,7 @@
   "sector": "Venture debt",
   "description": "Provided venture debt to Mesa School of Business.",
   "first_added": "2026-10-13",
-  "last_mentioned": "2026-10-13"
+  "last_mentioned": "2027-01-02"
  },
  "nazaratechnologies": {
   "name": "Nazara Technologies",
@@ -3938,7 +3938,7 @@
   "sector": "Venture capital",
   "description": "Deep-tech venture capital firm in the first cohort of the government's RDI scheme.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-14"
+  "last_mentioned": "2027-01-02"
  },
  "yournestcapital": {
   "name": "YourNest Capital",
@@ -4085,7 +4085,7 @@
   "sector": "Crypto analytics",
   "description": "Crypto data firm that said falling bitcoin exchange supply could support a rally.",
   "first_added": "2026-10-14",
-  "last_mentioned": "2026-10-15"
+  "last_mentioned": "2027-01-02"
  },
  "ncf": {
   "name": "NCF",
@@ -5128,7 +5128,7 @@
   "sector": "Commodities",
   "description": "Precious metal trading near $4,100 with record ETF holdings.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "yaraj": {
   "name": "Yara J",
@@ -5205,7 +5205,7 @@
   "sector": "Venture capital",
   "description": "Global venture capital firm in talks to invest in Skyroot Aerospace.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2027-01-02"
  },
  "benchmark": {
   "name": "Benchmark",
@@ -5233,7 +5233,7 @@
   "sector": "Venture capital",
   "description": "Early investor in Hocco that may sell some stake in the new round.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-12-07"
+  "last_mentioned": "2027-01-02"
  },
  "scimplify": {
   "name": "Scimplify",
@@ -5590,7 +5590,7 @@
   "sector": "AI",
   "description": "Chinese AI lab that released the DeepSeek-V4.1-Flash-1017 model and search APIs.",
   "first_added": "2026-10-18",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "amazonconnect": {
   "name": "Amazon Connect",
@@ -6045,7 +6045,7 @@
   "sector": "Semiconductors",
   "description": "US chip and infrastructure software maker; featured in telecom news.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-10-21"
+  "last_mentioned": "2027-01-02"
  },
  "metlife": {
   "name": "MetLife",
@@ -6780,7 +6780,7 @@
   "sector": "Electric vehicles",
   "description": "Electric vehicle and energy company; earnings to test Musk's AI spending ambitions amid SpaceX merger talk.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-12-08"
+  "last_mentioned": "2027-01-02"
  },
  "tataconsultancyservices": {
   "name": "Tata Consultancy Services",
@@ -6920,7 +6920,7 @@
   "sector": "Aerospace",
   "description": "US industrial and aerospace company supplying TPE331 engines for India's HTT-40 trainers.",
   "first_added": "2026-10-21",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-02"
  },
  "blocktowercapital": {
   "name": "BlockTower Capital",
@@ -7900,7 +7900,7 @@
   "sector": "Networking",
   "description": "Networking equipment maker; its president used personal AI agents to cut subscription costs.",
   "first_added": "2026-10-22",
-  "last_mentioned": "2026-12-24"
+  "last_mentioned": "2027-01-02"
  },
  "digitalsun": {
   "name": "Digital Sun",
@@ -13437,7 +13437,7 @@
   "sector": "Venture capital",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-11-01",
-  "last_mentioned": "2026-11-02"
+  "last_mentioned": "2027-01-02"
  },
  "waterbridge": {
   "name": "WaterBridge",
@@ -14228,7 +14228,7 @@
   "sector": "Semiconductors",
   "description": "Chipmaker whose Instinct MI355X GPUs power Vultr's Chennai AI supercluster.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "gilead": {
   "name": "Gilead",
@@ -18617,7 +18617,7 @@
   "sector": "Banking",
   "description": "Uses ElevenLabs agents for 24/7 voice and chat support and onboarding.",
   "first_added": "2026-11-14",
-  "last_mentioned": "2026-11-14"
+  "last_mentioned": "2027-01-02"
  },
  "numaligarhrefinery": {
   "name": "Numaligarh Refinery",
@@ -19030,7 +19030,7 @@
   "sector": "Consumer goods",
   "description": "Luggage brand that raised prices 15% on cost pressure.",
   "first_added": "2026-11-16",
-  "last_mentioned": "2026-11-16"
+  "last_mentioned": "2027-01-02"
  },
  "wellbeingnutrition": {
   "name": "Wellbeing Nutrition",
@@ -21641,7 +21641,7 @@
   "sector": "Watches",
   "description": "Indian watchmaker that issued a legal notice to Flipkart after its CEO bought a fake Rs 290 watch on the platform.",
   "first_added": "2026-11-21",
-  "last_mentioned": "2026-11-21"
+  "last_mentioned": "2027-01-02"
  },
  "twentyonecapital": {
   "name": "Twenty One Capital",
@@ -21830,7 +21830,7 @@
   "sector": "Logistics software",
   "description": "Delivery and logistics software platform used by Flipkart Wholesale for dispatch, routing and payments.",
   "first_added": "2026-11-22",
-  "last_mentioned": "2026-11-25"
+  "last_mentioned": "2027-01-02"
  },
  "hathwaycable": {
   "name": "Hathway Cable",
@@ -21858,7 +21858,7 @@
   "sector": "Venture capital",
   "description": "Hired Peak XV Partners vice president Kriti Gupta.",
   "first_added": "2026-11-23",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2027-01-02"
  },
  "keralastartupmission": {
   "name": "Kerala Startup Mission",
@@ -23489,7 +23489,7 @@
   "sector": "Consumer goods",
   "description": "Indian beauty and personal care firm behind Mamaearth, holding gross margins near 70%.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-02"
  },
  "shadowfaxtechnologies": {
   "name": "Shadowfax Technologies",
@@ -23720,7 +23720,7 @@
   "sector": "Semiconductors",
   "description": "Dutch semiconductor equipment maker partnering with Tata Electronics on a fabrication project in India.",
   "first_added": "2026-11-26",
-  "last_mentioned": "2026-11-26"
+  "last_mentioned": "2027-01-02"
  },
  "actionconstructionequipment": {
   "name": "Action Construction Equipment",
@@ -27122,14 +27122,14 @@
   "sector": "Cybersecurity",
   "description": "Application security and delivery company acquiring AI agent security startup Zenity for about $700 million.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2027-01-02"
  },
  "zenity": {
   "name": "Zenity",
   "sector": "Cybersecurity",
   "description": "Israeli startup that maps and controls corporate AI agents; being acquired by F5.",
   "first_added": "2026-12-05",
-  "last_mentioned": "2026-12-11"
+  "last_mentioned": "2027-01-02"
  },
  "chalk": {
   "name": "Chalk",
@@ -27514,14 +27514,14 @@
   "sector": "Financial services",
   "description": "Investor in Soket AI's $27 million seed round.",
   "first_added": "2026-12-06",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2027-01-02"
  },
  "indiaaccelerator": {
   "name": "India Accelerator",
   "sector": "Venture capital",
   "description": "Investor in Soket AI's seed round.",
   "first_added": "2026-12-06",
-  "last_mentioned": "2026-12-06"
+  "last_mentioned": "2027-01-02"
  },
  "sequoiacapital": {
   "name": "Sequoia Capital",
@@ -30538,7 +30538,7 @@
   "sector": "Deeptech",
   "description": "Deeptech startup; raised funds this week.",
   "first_added": "2026-12-24",
-  "last_mentioned": "2026-12-26"
+  "last_mentioned": "2027-01-02"
  },
  "cremecastle": {
   "name": "Creme Castle",
@@ -33064,6 +33064,279 @@
   "name": "Konwert India Motors",
   "sector": "Electric vehicles",
   "description": "EV converter venture in Tamil Nadu that attracted angel funding in 2026.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "sosovalue": {
+  "name": "SoSoValue",
+  "sector": "Crypto data",
+  "description": "Data provider that reported $8.2 billion of Bitcoin ETF withdrawals in three months.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "arceeai": {
+  "name": "Arcee AI",
+  "sector": "AI",
+  "description": "Released Neo-Flash-Base and Neo-Lite-Base, downloadable base language models for fine-tuning.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "superdial": {
+  "name": "SuperDial",
+  "sector": "Healthtech",
+  "description": "Raised $38.5 million Series B for payer-provider AI voice agents.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "n47": {
+  "name": "N47",
+  "sector": "Venture capital",
+  "description": "Led the equity portion of SuperDial's $38.5 million Series B round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "signalfire": {
+  "name": "SignalFire",
+  "sector": "Venture capital",
+  "description": "Existing investor that joined SuperDial's Series B equity round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "omegahealthcare": {
+  "name": "Omega Healthcare",
+  "sector": "Healthcare services",
+  "description": "Adding SuperDial's voice automation to its revenue cycle operations.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "cyera": {
+  "name": "Cyera",
+  "sector": "Cybersecurity",
+  "description": "Valued Oasis Security at $1 billion in an acquisition.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "oasissecurity": {
+  "name": "Oasis Security",
+  "sector": "Cybersecurity",
+  "description": "Identity management specialist acquired by Cyera at a $1 billion valuation.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "dynatrace": {
+  "name": "Dynatrace",
+  "sector": "Software",
+  "description": "Agreed to pay $915 million for Arize.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "arize": {
+  "name": "Arize",
+  "sector": "AI observability",
+  "description": "AI testing and oversight specialist being acquired by Dynatrace for $915 million.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "phoenix": {
+  "name": "Phoenix",
+  "sector": "Healthtech",
+  "description": "AI care specialist supporting users during and between sessions and augmenting clinicians.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "ipv": {
+  "name": "IPV",
+  "sector": "Venture capital",
+  "description": "Co-led Drivers4Me's $2 million pre-Series A round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "firstportcapital": {
+  "name": "Firstport Capital",
+  "sector": "Venture capital",
+  "description": "Co-led Drivers4Me's $2 million pre-Series A round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "888vcfund": {
+  "name": "888VC Fund",
+  "sector": "Venture capital",
+  "description": "Co-led Drivers4Me's $2 million pre-Series A round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "vcgrid": {
+  "name": "VC Grid",
+  "sector": "Venture capital",
+  "description": "Co-led Drivers4Me's $2 million pre-Series A round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "moveinsync": {
+  "name": "MoveInSync",
+  "sector": "Enterprise software",
+  "description": "Employee transportation startup acquiring MTAP Technologies and filing for an IPO.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "mtaptechnologies": {
+  "name": "MTAP Technologies",
+  "sector": "Enterprise software",
+  "description": "Employee transportation and fleet management software company being acquired by MoveInSync.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "couchcommerce": {
+  "name": "Couch Commerce",
+  "sector": "Consumer goods",
+  "description": "Company behind oral care brand Fang Oral; Honasa Consumer is raising its stake.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "minuszero": {
+  "name": "Minus Zero",
+  "sector": "Autonomous driving",
+  "description": "Bengaluru autonomous driving startup shutting down after five years.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "enlite": {
+  "name": "Enlite",
+  "sector": "Proptech",
+  "description": "Secured its third Indian patent for cloud-native remote monitoring and control of building operations.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "gocarin": {
+  "name": "Gocarin",
+  "sector": "Animal nutrition",
+  "description": "Signed an MoU with ICAR-NIANP for research in animal nutrition and livestock solutions.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "upi": {
+  "name": "UPI",
+  "sector": "Payments",
+  "description": "Recorded its highest-ever monthly transaction volume in December 2026, 25.85 billion transactions.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "gladebrookcapital": {
+  "name": "Glade Brook Capital",
+  "sector": "Venture capital",
+  "description": "Existing backer that participated in Zepto's pre-IPO placement.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "avrafund": {
+  "name": "Avra Fund",
+  "sector": "Venture capital",
+  "description": "Existing backer that participated in Zepto's pre-IPO placement.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "procmart": {
+  "name": "ProcMart",
+  "sector": "B2B procurement",
+  "description": "Raised Rs 50 crore in equity and debt from existing investors Fundamentum and Alteria Capital.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "fundamentum": {
+  "name": "Fundamentum",
+  "sector": "Venture capital",
+  "description": "Existing investor that backed ProcMart's Rs 50 crore round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "masaischool": {
+  "name": "Masai School",
+  "sector": "Edtech",
+  "description": "Secured Rs 47.2 crore led by Saral Incorporated VCC.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "saralincorporatedvcc": {
+  "name": "Saral Incorporated VCC",
+  "sector": "Venture capital",
+  "description": "Led Masai School's Rs 47.2 crore funding round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "capriaventures": {
+  "name": "Capria Ventures",
+  "sector": "Venture capital",
+  "description": "Participated in Masai School's Rs 47.2 crore round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "indiaquotient": {
+  "name": "India Quotient",
+  "sector": "Venture capital",
+  "description": "Participated in Masai School's Rs 47.2 crore round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "omidyarnetwork": {
+  "name": "Omidyar Network",
+  "sector": "Venture capital",
+  "description": "Participated in Masai School's Rs 47.2 crore round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "dssinvestments": {
+  "name": "DSS Investments",
+  "sector": "Venture capital",
+  "description": "Participated in Masai School's Rs 47.2 crore round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "equentis": {
+  "name": "Equentis",
+  "sector": "Financial services",
+  "description": "Investor in Uppercase's ongoing Series B round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "leadangels": {
+  "name": "Lead Angels",
+  "sector": "Venture capital",
+  "description": "Investor in Uppercase's ongoing Series B round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "dvarai": {
+  "name": "Dvar AI",
+  "sector": "AI infrastructure",
+  "description": "Raising $6 million in a maiden pre-seed round co-led by General Catalyst and Picus Capital.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "picuscapital": {
+  "name": "Picus Capital",
+  "sector": "Venture capital",
+  "description": "Co-led Dvar AI's $6 million pre-seed round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "qedinvestors": {
+  "name": "QED Investors",
+  "sector": "Venture capital",
+  "description": "Participated in Dvar AI's $6 million pre-seed round.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "kleenest": {
+  "name": "KleeNest",
+  "sector": "Home services",
+  "description": "Gurugram homecare startup that raised $2.4 million led by Sharrp Ventures.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "drivers4me": {
+  "name": "Drivers4Me",
+  "sector": "Mobility",
+  "description": "On-demand driver booking platform that raised $2 million in a pre-Series A round.",
   "first_added": "2027-01-02",
   "last_mentioned": "2027-01-02"
  }
