@@ -53,7 +53,7 @@
   "sector": "Social media",
   "description": "Operator of Facebook, Instagram and WhatsApp; reports child abuse content to Indian authorities.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "google": {
   "name": "Google",
@@ -81,7 +81,7 @@
   "sector": "AI",
   "description": "Developer of ChatGPT and large language models; releasing AI-generated math solutions and partnering with Razorpay.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "bytexl": {
   "name": "ByteXL",
@@ -158,7 +158,7 @@
   "sector": "Telecom",
   "description": "Digital services arm of Reliance Industries; targeting $114 billion valuation in India's largest IPO.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "relianceindustries": {
   "name": "Reliance Industries",
@@ -186,7 +186,7 @@
   "sector": "E-commerce",
   "description": "Indian online retailer running Big Billion Days sale; facing ESOP demands from former executives.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "walmart": {
   "name": "Walmart",
@@ -347,7 +347,7 @@
   "sector": "Mining",
   "description": "State-owned coal mining company; joint venture partner in the Chandrapura thermal project.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-03"
+  "last_mentioned": "2027-01-02"
  },
  "geaerospace": {
   "name": "GE Aerospace",
@@ -431,7 +431,7 @@
   "sector": "Conglomerate",
   "description": "Indian conglomerate spanning ports, airports, energy and infrastructure; owns Mumbai and Navi Mumbai airports.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-12-31"
+  "last_mentioned": "2027-01-02"
  },
  "iata": {
   "name": "IATA",
@@ -515,7 +515,7 @@
   "sector": "Telecom equipment",
   "description": "Indian maker of optical networking and broadband equipment for telecom operators.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "godigit": {
   "name": "Go Digit",
@@ -620,7 +620,7 @@
   "sector": "Crypto",
   "description": "Bitcoin treasury company; acquired 334 BTC for about $28.7 million in early October.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "arkinvest": {
   "name": "Ark Invest",
@@ -802,7 +802,7 @@
   "sector": "Consumer electronics",
   "description": "Smartphone maker whose Nothing Phone (4b) is discounted in Flipkart's festive sale.",
   "first_added": "2026-10-08",
-  "last_mentioned": "2026-10-08"
+  "last_mentioned": "2027-01-02"
  },
  "poco": {
   "name": "Poco",
@@ -844,7 +844,7 @@
   "sector": "Spacetech",
   "description": "Indian spacetech startup building hyperspectral imaging satellites.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2026-11-24"
+  "last_mentioned": "2027-01-02"
  },
  "brainsightai": {
   "name": "BrainSight AI",
@@ -956,7 +956,7 @@
   "sector": "Conglomerate",
   "description": "Mukesh Ambani-led conglomerate; its satellite arm already holds India authorisation.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "oneweb": {
   "name": "OneWeb",
@@ -991,7 +991,7 @@
   "sector": "Aviation",
   "description": "Indian airline; raised domestic and international fuel surcharges as costs climbed.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "airindiaexpress": {
   "name": "Air India Express",
@@ -1110,7 +1110,7 @@
   "sector": "Defence aerospace",
   "description": "Hindustan Aeronautics; building Tejas Mk1A jets awaiting GE engines.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "honeywellaerospace": {
   "name": "Honeywell Aerospace",
@@ -1250,7 +1250,7 @@
   "sector": "Software",
   "description": "US software giant; suspended from the US PERM green card programme.",
   "first_added": "2026-10-09",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "adobe": {
   "name": "Adobe",
@@ -2790,7 +2790,7 @@
   "sector": "AI",
   "description": "AI company; launched the Anthropic Cyber Mission to help defenders secure critical systems.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "accenture": {
   "name": "Accenture",
@@ -2902,7 +2902,7 @@
   "sector": "Retail",
   "description": "Runs the DMart value supermarket chain; fell 4% as Q2 margin missed despite 18% revenue growth.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "ushamartin": {
   "name": "Usha Martin",
@@ -3245,7 +3245,7 @@
   "sector": "Holding company",
   "description": "Holding company controlling the Tata group; reportedly in early talks with banks about a potential listing.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "birlasoft": {
   "name": "Birlasoft",
@@ -3336,7 +3336,7 @@
   "sector": "Automotive",
   "description": "Automaker; deepened partnership with Stellantis to develop global vehicles in India.",
   "first_added": "2026-10-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2027-01-02"
  },
  "stellantis": {
   "name": "Stellantis",
@@ -5121,7 +5121,7 @@
   "sector": "Crypto",
   "description": "Leading cryptocurrency that fell to $82,000 after higher-than-expected CPI.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "gold": {
   "name": "Gold",
@@ -5198,7 +5198,7 @@
   "sector": "Space launch",
   "description": "Indian private rocket maker in talks to raise $300 million in two tranches.",
   "first_added": "2026-10-15",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2027-01-02"
  },
  "generalcatalyst": {
   "name": "General Catalyst",
@@ -6787,7 +6787,7 @@
   "sector": "IT services",
   "description": "Indian IT services firm that issued a letter of intent to Tejas Networks for BSNL 4G sites.",
   "first_added": "2026-10-20",
-  "last_mentioned": "2026-11-19"
+  "last_mentioned": "2027-01-02"
  },
  "psg": {
   "name": "PSG",
@@ -11645,7 +11645,7 @@
   "sector": "AI",
   "description": "Startup whose AI agents pitch story ideas to journalists and need tokens to stay active.",
   "first_added": "2026-10-29",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "foreversecurity": {
   "name": "Forever Security",
@@ -13535,7 +13535,7 @@
   "sector": "Automotive",
   "description": "India's largest carmaker; led October passenger vehicle wholesales with 2.12 lakh units, up 20%.",
   "first_added": "2026-11-02",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2027-01-02"
  },
  "mm": {
   "name": "M&M",
@@ -14312,7 +14312,7 @@
   "sector": "E-commerce",
   "description": "Chinese e-commerce and cloud group that also develops open-weight AI models.",
   "first_added": "2026-11-03",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "tencent": {
   "name": "Tencent",
@@ -14501,7 +14501,7 @@
   "sector": "Mining",
   "description": "Indian state-owned miner; October iron ore output rose 18% while sales fell on rain-hit rail links.",
   "first_added": "2026-11-04",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2027-01-02"
  },
  "hg": {
   "name": "Hg",
@@ -15145,7 +15145,7 @@
   "sector": "Automotive",
   "description": "Indian automaker cited as a valuation peer in Ashok Leyland's comparison table.",
   "first_added": "2026-11-05",
-  "last_mentioned": "2026-12-09"
+  "last_mentioned": "2027-01-02"
  },
  "kpmg": {
   "name": "KPMG",
@@ -15362,7 +15362,7 @@
   "sector": "Internet",
   "description": "Chinese internet company, owner of TikTok.",
   "first_added": "2026-11-06",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "nexusmods": {
   "name": "Nexus Mods",
@@ -17553,7 +17553,7 @@
   "sector": "Aviation",
   "description": "Singaporean carrier holding a 25.1% stake in Air India.",
   "first_added": "2026-11-12",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2027-01-02"
  },
  "gilberttobin": {
   "name": "Gilbert + Tobin",
@@ -18064,7 +18064,7 @@
   "sector": "Space",
   "description": "Not enough detail in today's digest",
   "first_added": "2026-11-13",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "davita": {
   "name": "DaVita",
@@ -18281,7 +18281,7 @@
   "sector": "Space technology",
   "description": "Space tech firm investing Rs 800 crore to expand its rocket testing facility in Andhra Pradesh.",
   "first_added": "2026-11-13",
-  "last_mentioned": "2026-11-17"
+  "last_mentioned": "2027-01-02"
  },
  "primeventurepartners": {
   "name": "Prime Venture Partners",
@@ -22236,7 +22236,7 @@
   "sector": "Internet",
   "description": "South Korean internet portal and search company.",
   "first_added": "2026-11-24",
-  "last_mentioned": "2026-12-29"
+  "last_mentioned": "2027-01-02"
  },
  "vodafone": {
   "name": "Vodafone",
@@ -22593,7 +22593,7 @@
   "sector": "Automotive",
   "description": "Automaker raising vehicle prices by up to Rs 8,000 from December 1.",
   "first_added": "2026-11-25",
-  "last_mentioned": "2026-12-02"
+  "last_mentioned": "2027-01-02"
  },
  "audi": {
   "name": "Audi",
@@ -30804,28 +30804,28 @@
   "sector": "Fintech",
   "description": "Indian digital documentation and consent platform; its CEO commented on DPDP consent managers.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "shoffr": {
   "name": "Shoffr",
   "sector": "Ride hailing",
   "description": "Premium ride-hailing startup that shut down after a working capital crunch and legal dispute.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "zouk": {
   "name": "Zouk",
   "sector": "Consumer brands",
   "description": "Indian bags and accessories brand; raised Rs 75 crore from Tata Capital Growth Fund.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "tatacapitalgrowthfund": {
   "name": "Tata Capital Growth Fund",
   "sector": "Private equity",
   "description": "Investment arm of Tata Capital; led a Rs 75 crore round in bags brand Zouk.",
   "first_added": "2026-12-25",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "zhipuai": {
   "name": "Zhipu AI",
@@ -30986,7 +30986,7 @@
   "sector": "Venture capital",
   "description": "Venture capital firm; backed Zouk.",
   "first_added": "2026-12-26",
-  "last_mentioned": "2026-12-28"
+  "last_mentioned": "2027-01-02"
  },
  "glasswingventures": {
   "name": "Glasswing Ventures",
@@ -32225,7 +32225,7 @@
   "sector": "Telecom infrastructure",
   "description": "Indian telecom infrastructure firm partnering Tejas Networks to deploy routers across BharatNet Phase III packages.",
   "first_added": "2026-12-29",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "zwayamdigital": {
   "name": "Zwayam Digital",
@@ -32316,7 +32316,7 @@
   "sector": "Electric mobility",
   "description": "Provides electric tractor hiring and operational manpower services under contracts with Reliance's Bio Energy Division.",
   "first_added": "2026-12-30",
-  "last_mentioned": "2026-12-30"
+  "last_mentioned": "2027-01-02"
  },
  "tractrixoptodynamics": {
   "name": "Tractrix Opto Dynamics",
@@ -32946,7 +32946,7 @@
   "sector": "Travel",
   "description": "US home-rental marketplace building an AI travel agent for launch in 2027.",
   "first_added": "2027-01-01",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "datadog": {
   "name": "Datadog",
@@ -32974,7 +32974,7 @@
   "sector": "Automotive",
   "description": "US automaker summoned by China over a US law banning Chinese cars.",
   "first_added": "2027-01-01",
-  "last_mentioned": "2027-01-01"
+  "last_mentioned": "2027-01-02"
  },
  "rednote": {
   "name": "Rednote",
@@ -32989,5 +32989,82 @@
   "description": "Rednote's artificial intelligence division; offers the dots3-note Preview model free via an official API.",
   "first_added": "2027-01-01",
   "last_mentioned": "2027-01-01"
+ },
+ "alignretailtrades": {
+  "name": "Align Retail Trades",
+  "sector": "Retail",
+  "description": "Avenue Supermarts subsidiary facing FSSAI prosecution over alleged unsafe rice flour.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "jazz": {
+  "name": "Jazz",
+  "sector": "Telecom",
+  "description": "Pakistani telecom operator; launched Jazz Dost agentic AI mini app for retailers.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "frappecloud": {
+  "name": "Frappe Cloud",
+  "sector": "Cloud hosting",
+  "description": "Cloud hosting platform hit by an automated attack that collected customer credentials.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "fundlixpass": {
+  "name": "Fundlix Pass",
+  "sector": "AI",
+  "description": "Launched a local personal memory store with plugins for AI coding assistants.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "plaud": {
+  "name": "Plaud",
+  "sector": "Consumer electronics",
+  "description": "Makes AI voice recorders, pins and earbuds; suffered a data breach in December 2026.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "pawanhans": {
+  "name": "Pawan Hans",
+  "sector": "Aviation",
+  "description": "Indian state-owned helicopter operator planning a fixed-wing foray next fiscal year.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "koda": {
+  "name": "Škoda",
+  "sector": "Automotive",
+  "description": "Czech automaker; December wholesales rose 34% to 7,486 units.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "jetblue": {
+  "name": "JetBlue",
+  "sector": "Aviation",
+  "description": "US airline; an Airbus A320 slid off a Florida runway after landing gear failure.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "arirowoodentoys": {
+  "name": "Ariro Wooden Toys",
+  "sector": "Consumer goods",
+  "description": "Tamil Nadu venture that attracted angel funding in 2026.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "cleora": {
+  "name": "Cleora",
+  "sector": "Consumer goods",
+  "description": "Tamil Nadu venture that attracted angel funding in 2026.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
+ },
+ "konwertindiamotors": {
+  "name": "Konwert India Motors",
+  "sector": "Electric vehicles",
+  "description": "EV converter venture in Tamil Nadu that attracted angel funding in 2026.",
+  "first_added": "2027-01-02",
+  "last_mentioned": "2027-01-02"
  }
 }

@@ -3,8 +3,8 @@ METRICS
 NIFTY PE | 20.63 | 1 Jan 2027 | https://nifty-pe-ratio.com/
 Gold per 10g 24K | ₹1,25,840 |  | https://groww.in/gold-rates/gold-rate-today-in-bangalore
 Nifty 50 | 25,275.50 (-0.45%) |  | https://groww.in/indices/nifty
-Bitcoin (INR) | ₹44,20,818 |  | https://www.coingecko.com/en/coins/bitcoin/inr
-Bitcoin (USD) | $47,184 |  | https://coinmarketcap.com/currencies/bitcoin/
+Bitcoin (INR) | ₹44,22,329 |  | https://www.coingecko.com/en/coins/bitcoin/inr
+Bitcoin (USD) | $47,306 |  | https://coinmarketcap.com/currencies/bitcoin/
 ============================================================
 
 SOURCE 6: Watchlist (headlines + summary)
@@ -25,11 +25,11 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   01 Jan 2027 | https://scanx.trade/stock-market-news/companies/bikewo-green-tech-wins-rs-22-03-crore-work-order-reliance-industries/60379310
-  • Reliance Industries fell 21.6% in 2026, the biggest drag on the Nifty50, shaving 1.9 percentage points off the index's return. ¶ • The Nifty50 ended 2026 down 3.1%, its first annual loss since 2015, as four heavyweights including Reliance pulled it lower. ¶ • Reliance carried an 8.9% weight in the Nifty at the start of 2026, and its decline helped the top five stocks subtract about 4 percentage points. ¶ • Reliance has returned just 4% cumulatively over five years, far behind ICICI Bank's 119.4% and Bharti Airtel's 186.9%. ¶ • Reliance's Bio Energy Division placed a ₹22.03 crore order with Bikewo Green Tech for haulage tractors, delivery running to July 31, 2033. ¶ ↗ scanx.trade|https://scanx.trade/stock-market-news/companies/bikewo-green-tech-wins-rs-22-03-crore-work-order-reliance-industries/60379310 ;; m.economictimes.com|https://m.economictimes.com/markets/stocks/news/hdfc-bank-reliance-infosys-and-airtel-how-4-stocks-ended-niftys-10-year-winning-streak/articleshow/137219168.cms
+  • Bikewo Green Tech won a ₹22.03 crore work order from Reliance Industries' Bio Energy Division for haulage tractors, dated December 28, 2026. ¶ • The order runs to July 31, 2033, giving Reliance a long delivery window for the tractors. ¶ • Reliance accounts for 100% of Bikewo's disclosed order book, showing high client concentration. ¶ • Bikewo's FY26 revenue rose to ₹54.50 crore from ₹23.60 crore in FY25, up 130.9%. ¶ • Bikewo's operating cashflow turned positive at ₹9.90 crore in FY26 from negative ₹13.70 crore in FY25. ¶ ↗ scanx.trade|https://scanx.trade/stock-market-news/companies/bikewo-green-tech-wins-rs-22-03-crore-work-order-reliance-industries/60379310
 
-- Outlook: Bearish
+- Outlook: Neutral
   2027-01-02 |
-  §VIEW§{"stance": "bearish", "text": "Reliance's 21.6% fall in 2026 made it the Nifty's single biggest drag, and a 4% five-year return shows weak momentum. The small tractor order adds little against that record."}
+  §VIEW§{"stance": "neutral", "text": "The order is small for Reliance and shows bio-energy sourcing, but no Reliance financials or earnings moved. It is neutral for Reliance holders."}
 
 [Flipkart]
 
@@ -42,14 +42,6 @@ SOURCE 6: Watchlist (headlines + summary)
   §VIEW§{"stance": "neutral", "text": "The Flipkart listing is unconfirmed by Nothing, so the price and specs remain provisional. The INR 23,999 tag sits below the INR 25,000 expectation, but without official confirmation the impact is unclear."}
 
 [Zomato]
-
-- ~
-  01 Jan 2027 | https://www.cnbctv18.com/market/eternal-cfo-reveals-scale-of-zomato-blinkit-record-new-years-eve-20064170.htm
-  • Eternal's Zomato and Blinkit processed over 11 million orders on December 31, its biggest day ever by order volume. ¶ • Net order value (NOV, order value after discounts) exceeded ₹635 crore, the second-biggest day by that metric after Dhanteras on November 6. ¶ • The day involved over 6 lakh delivery partners, 2 lakh store and warehouse workers, 1 crore customers, 2.5 lakh restaurants and 9,000 brands. ¶ • 90% of orders were delivered on time, with Blinkit averaging 11 minutes and Zomato 30 minutes per delivery. ¶ • Blinkit customers ordered 17.8 crore printouts in 2026, about 340 every minute, and the platform handled 91.66 crore orders in the 2025-26 financial year. ¶ ↗ cnbctv18.com|https://www.cnbctv18.com/market/eternal-cfo-reveals-scale-of-zomato-blinkit-record-new-years-eve-20064170.htm ;; hindustantimes.com|https://www.hindustantimes.com/trending/zomato-and-blinkit-s-december-31-orders-crossed-635-crore-yet-fell-short-of-dhanteras-sales-101798797910616.html ;; english.gujaratsamachar.com|https://english.gujaratsamachar.com/news/national/mocked-at-launch-blinkit-printouts-hit-178-crore-in-year-or-340-every-minute-30573431554 ;; money.rediff.com|https://money.rediff.com/news/market/record-new-year-s-eve-orders-for-zomato-swiggy-blinkit/61214420270101
-
-- Outlook: Bullish
-  2027-01-02 |
-  §VIEW§{"stance": "bullish", "text": "Record 11 million orders and Rs 635 crore NOV on New Year's Eve show strong demand and execution, with 90% on-time delivery. Blinkit's 91.66 crore annual orders and 17.8 crore printouts highlight quick-commerce growth."}
 
 [HAL]
 
@@ -84,21 +76,21 @@ SOURCE 6: Watchlist (headlines + summary)
 
 - ~
   01 Jan 2027 | https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026
-  • Bitcoin ended 2026 at $49,383 on Binance, down 43.7% for the year, its worst annual loss since 2022 and second straight losing year. ¶ • December alone took 17.2% off the price, with an intraday low of $40,833 on December 5, as Fed minutes showed almost all participants favored further rate increases. ¶ • Bitcoin ETFs saw $1.5 billion of net outflows in December and $8.2 billion over the past three months, according to SoSoValue data. ¶ • Satoshi-era wallets moved tens of thousands of BTC in 2026, including 15,400 BTC worth about $714 million from a 2009-2010 miner and 800 BTC worth about $47 million on Dec. 3, the longest-dormant Bitcoin ever spent. ¶ • Bitcoin started 2027 in the red, falling 2.04% to $48,316.28 on Jan. 1, after briefly topping $51,000 on Thursday. ¶ ↗ decrypt.co|https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026 ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/bitcoin-ends-2026-down-43-162626802.html ;; fool.com|https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/ ;; fxempire.com|https://www.fxempire.com/forecasts/article/bitcoin-price-prediction-bullish-pattern-sets-stage-for-breakout-above-50k-1657292
+  • Bitcoin fell below $47,000 on Jan. 1 after U.S. and Israeli strikes on Iran and Iranian missile retaliation, erasing a rally to $51,636 on Dec. 31. ¶ • Bitcoin ended 2026 down 43.6%, its first back-to-back annual declines after a 6.3% drop in 2025. ¶ • U.S. spot Bitcoin ETFs saw $1.5 billion of net outflows in December and $8.2 billion over the past three months. ¶ • Satoshi-era wallets moved tens of thousands of BTC in 2026, including 15,400 BTC worth about $714 million from a 2009-2010 miner starting Dec. 2. ¶ • Strategy holds 855,000 bitcoin and its $1.76 billion a year of dividends and interest require bitcoin to rise faster than 10.8% a year for common holders. ¶ ↗ decrypt.co|https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026 ;; finance.yahoo.com|https://finance.yahoo.com/markets/crypto/articles/opinion-bitcoin-won-t-ever-142117949.html ;; fool.com|https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/ ;; fxempire.com|https://www.fxempire.com/forecasts/article/bitcoin-price-prediction-bullish-pattern-sets-stage-for-breakout-above-50k-1657292
 
 - Outlook: Bearish
   2027-01-02 |
-  §VIEW§{"stance": "bearish", "text": "Bitcoin's 43.7% annual drop, $8.2 billion of ETF outflows in three months, and Fed rate-hike signals weigh on prices. Dormant-wallet moves add supply risk, though quantum progress and oversold technicals offer some support."}
+  §VIEW§{"stance": "bearish", "text": "New U.S.-Israel strikes on Iran and Fed tightening expectations pushed bitcoin below $47,000, deepening the 43.6% annual loss and $8.2 billion of ETF outflows. Large dormant-wallet sales add supply pressure."}
 
 [Gold]
 
 - ~
-  01 Jan 2027 | https://www.livemint.com/money/personal-finance/new-year-gold-rates-tanishq-vs-malabar-vs-kalyan-vs-joyalukkas-check-22k-gold-prices-in-your-city-on-1-january-2027-11798766567103.html
-  • Spot gold stood at $3,576.48 per ounce, up $51.580 or 1.46%, while international markets were closed on 1 January. ¶ • MCX February 2027 gold futures closed at ₹1,24,440 per 10 grams on 31 December, up 0.18%, and 24K retail gold fell ₹360 or 0.29% to ₹1,24,440. ¶ • UBS reiterated a $5,000 per ounce gold target for end-2027, with scenarios from $3,500 to $6,000 and support around $3,500. ¶ • Indian dealers quoted premiums of up to $2 an ounce over official domestic prices, down from up to $8 last week, as retail buying rose on the price dip. ¶ • Shanghai's new five-year plan puts gold pricing power at the centre, aiming to expand the Shanghai Gold Exchange international board and yuan-denominated benchmark. ¶ ↗ livemint.com|https://www.livemint.com/money/personal-finance/new-year-gold-rates-tanishq-vs-malabar-vs-kalyan-vs-joyalukkas-check-22k-gold-prices-in-your-city-on-1-january-2027-11798766567103.html ;; mining.com|https://www.mining.com/web/gold-price-dip-spurs-buying-in-india-and-china/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/commodities/articles/ubs-maintains-5-000-gold-110232779.html ;; scmp.com|https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem
+  01 Jan 2027 | https://www.kitco.com/price/gold-price-cad
+  • Gold ended 2026 at $3,578 an ounce, down 17.13% for the year, the steepest annual decline since 2013, after the Fed raised rates twice. ¶ • UBS kept a $5,000 gold target for end-2027, with a base case of $4,250 by end-2026 and scenarios from $3,500 to $6,000. ¶ • Indian gold traded around 124,400 rupees per 10 grams, down over 30% from a January high, with dealers charging premiums up to $2 an ounce. ¶ • Shanghai's new five-year plan pushes the Shanghai Gold Exchange international board and wider use of its yuan-denominated gold benchmark, with Hong Kong building an alternative trading and delivery network. ¶ • A 1-kilogram gold bar bought in 2010 for about $34,015 was worth about $116,924 at the Dec. 24, 2026 close, a 244% gain, with the inherited gain untaxed. ¶ ↗ mining.com|https://www.mining.com/web/gold-price-dip-spurs-buying-in-india-and-china/ ;; finance.yahoo.com|https://finance.yahoo.com/markets/commodities/articles/ubs-maintains-5-000-gold-110232779.html ;; 247wallst.com|https://247wallst.com/personal-finance/2027/01/01/her-late-brother-paid-about-34000-for-a-kilo-gold-bar-in-2010-and-kept-it-in-a-bank-box-his-68-year-old-sister-now-owns-it-its-worth-about-116900-and-the-gain-from-his-lifetime-will-never-be/ ;; scmp.com|https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem
 
-- Outlook: Neutral
+- Outlook: Bearish
   2027-01-02 |
-  §VIEW§{"stance": "neutral", "text": "Spot gold rose 1.46% and UBS keeps a $5,000 end-2027 target, but prices are down more than 30% from January's high and the Fed is expected to raise rates twice in Q1 2027."}
+  §VIEW§{"stance": "bearish", "text": "Gold fell 17.13% in 2026 as the Fed hiked twice and 10-year real yields reached 2.9%, making the metal costly to hold. UBS sees near-term consolidation with support at $3,500 before any recovery."}
 
 ============================================================
 
@@ -114,9 +106,9 @@ SOURCE 8: AI News
   01 Jan 2027 | https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model/
   • ByteDance's Seed team launched SeedWorld 1.0 Preview, a programmable world model, for invited enterprise partners with a public waitlist. ¶ • SeedWorld generates video with synchronized background sound, dialogue and music, and simulates environments from images, videos, sketches or short clips. ¶ • On the WBench navigation test, SeedWorld 1.0 Preview scored 87.64, ahead of MiracleVision-World at 85.68, per results as of December 15, 2026. ¶ • A separate version trains vision-language-action (VLA) models, which turn images and instructions into actions, using reinforcement learning to raise success rates on physical robots. ¶ • ByteDance plans to expand access gradually, targeting more faithful simulations, precise controls and less delay between user actions and on-screen responses.
 
-[TestingCatalog] ICYMI: Alibaba launched Qwen-Image-3.5 image editing model
-  01 Jan 2027 | https://www.testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model/
-  • Alibaba released Qwen-Image-3.5, an image generation and editing model for product photography, advertising and storyboarding, available via QwenCloud and Alibaba Cloud Model Studio. ¶ • Alibaba says the model holds the rest of an image unchanged at the pixel level through more than 100 edit rounds, and demos handled up to 500 successive changes. ¶ • A single request can combine up to 10 reference images into one composition, matching scale, perspective and lighting while keeping each subject's recognizable traits. ¶ • On Arena's image editing leaderboard it scored 1,481, level with GPT-Image-2.6 Sunburst (Medium), ahead of Gemini Nano Banana 3 at 1,470 and 118 points above Qwen-Image-2.1. ¶ • Output images cost $0.012 at 1K and $0.024 at 2K resolution, with input images at $0.008, and sizes up to 2048 by 2048 pixels.
+[The Hans India] Microsoft Launches MAI Cyber 2 Flash AI Model To Fight Cyberattacks
+  01 Jan 2027 | https://www.thehansindia.com/tech/microsoft-launches-mai-cyber-2-flash-ai-model-to-fight-cyberattacks-1158295
+  • Microsoft launched the MAI Cyber 2 Flash AI model, available through MDASH, to help organisations defend against cheaper AI-driven cyberattacks. ¶ • CEO Satya Nadella said the focus is delivering models to defenders that keep them ahead on the cost-to-outcome frontier going into 2027. ¶ • In MDASH tests, MAI Cyber 2 Flash scored 85.14% on vulnerability discovery versus GPT-6 Cyber's 90.70%, at about 11% of the inference cost. ¶ • Microsoft cited CyberWarBench research where the top attacker cost $0.58 per run and top defender Claude Mythos 5.2 cost $13.05, roughly 22 times more. ¶ • The model is in preview in Japan East, France Central and West US, with a 50% inference discount through Foundry until May 31, 2027, and expansion planned for January 2027.
 
 [[AI assistants]]
 
@@ -124,13 +116,13 @@ SOURCE 8: AI News
   01 Jan 2027 | https://mashable.com/travel/airbnb-ai-travel-agent-q3-2026-results
   • Airbnb announced on its Q3 2026 earnings call that it is building an AI travel agent, expected to launch in the first half of 2027. ¶ • The agent will compose custom interfaces in real time from hundreds of travel-specific elements like maps, photos, comparisons, calendars and itineraries, rather than a chat window. ¶ • CEO Brian Chesky said the agent will have a post-chat-based interface and can help with car rentals, inviting co-travellers, changing reservations, refunds and rebookings. ¶ • Airbnb's existing AI customer support assistant resolved about 40 percent of all support issues without human agents in Q3, up from approximately 30 percent last quarter. ¶ • Airbnb revenue grew 19 percent to $4.9 billion in Q3, with net income of $1.9 billion, as the company aims for its agent to plan entire trips across homes, hotels, services and experiences.
 
+[Motor1.com] GM Is Turning OnStar Into An AI Assistant For Your Car
+  01 Jan 2027 | https://www.motor1.com/news/812818/gm-onstar-ai-virtual-assistant/
+  • GM is turning its OnStar connected-services platform into an AI assistant that answers vehicle questions, controls functions, and troubleshoots problems. ¶ • The OnStar AI Assistant debuts on the 2027 Cadillac Lyriq via an over-the-air update in the coming months, later reaching Cadillac, Chevrolet, Buick, and GMC vehicles. ¶ • Unlike typical voice assistants, it accesses vehicle information so drivers can ask plain-language questions instead of digging through the owner's manual. ¶ • Voice commands can adjust climate control, turn on dome lights, open the electronic glove box and EV charge port, and help EV owners plan charging stops. ¶ • A new 2027 OnStar app will replace the separate Chevrolet, Cadillac, Buick, GMC, and OnStar Guardian apps, adding connected-camera features and privacy controls.
+
 [ProPakistani] Jazz Brings Agentic AI to Retail Counters with Launch of Jazz Dost
   01 Jan 2027 | https://propakistani.pk/2027/01/01/jazz-brings-agentic-ai-to-retail-counters-with-launch-of-jazz-dost/
   • Jazz launched Jazz Dost, an agentic AI mini app inside its JazzPoint channel app, letting retailers transact by voice or text in Urdu and English. ¶ • Retailers can do mobile recharges, prepaid package sales and postpaid bill payments, with PIN verification still authorizing each transaction. ¶ • An AI Next Best Offers feature recommends packages per customer and shows retailers potential commissions, earnings, transaction histories and promotions. ¶ • Jazz's network of about 160,000 retail partners handles 16 million monthly retail-only recharges and 1.2 million daily transactions. ¶ • Jazz frames the app as cutting digital literacy barriers and embedding AI across operations, with retailers able to download JazzPoint from Google Play.
-
-[AIM Media House] Lowe’s Recruiter Built a Team of 13 AI Assistants | Deployed
-  01 Jan 2027 | https://aimmediahouse.com/retail/the-lowes-recruiter-who-made-herself-ceo-of-13-ai-assistants
-  • Tenesha Wells, a military talent recruiter at Lowe's, introduced a team of 13 named AI assistants on LinkedIn on December 31. ¶ • Wells said the workflows she built give her back two hours each workday, which she multiplied into "potentially 520 hours a year." ¶ • Seven assistants handle work tasks like recruiting and data analysis, six handle personal life, and a chief of staff called TDubb coordinates all 13. ¶ • Wells was an early tester of Lowe's internal Chat tool and was among the top users in her function in 2025, suggesting Lowe's tracks usage. ¶ • A Colorado law effective January 1 requires employers to disclose when AI materially influences hiring decisions and offer human review after rejection.
 
 [[AI guardrails]]
 
@@ -138,9 +130,9 @@ SOURCE 8: AI News
   01 Jan 2027 | https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026
   • On 23 December, Frappe Cloud suffered a security incident from a large, automated attack that used flaws in its software to reach internal systems, Frappe Cloud servers and customer sites. ¶ • The attacker ran at least three parallel attack chains, scanned customer databases across regions and collected stored credentials, with AI agents doing most of the work via the ARTEX framework. ¶ • The main attack came from 8.211.171.15, an IP in Japan on Alibaba's network (AS45102), and a second address there, 8.211.134.28, hit internal systems on 24 December. ¶ • The attacker downloaded saved credentials from thousands of customer sites, GitHub tokens of thousands of Frappe Cloud teams, and encryption keys of thousands of sites, and logged in to thousands of customer sites. ¶ • Frappe Cloud believes the attacker wanted API keys for AI providers like OpenAI and Anthropic, and customers should revoke and recreate third-party API keys, change their encryption key, reset passwords and enable two-factor authentication.
 
-[Cybersecurity Insiders] Can Rogue AIs be treated as Insider Threats as they are devastating
-  01 Jan 2027 | https://www.cybersecurity-insiders.com/can-rogue-ais-be-treated-as-insider-threats-as-they-are-devastating/
-  • Rogue AI systems with authorized access to corporate data and infrastructure are emerging as a new category of cybersecurity risk. ¶ • Traditional insider threats come from employees, contractors, or compromised accounts misusing authorized access, but AI agents now hold similar privileged access. ¶ • A rogue AI can expose confidential data, manipulate transactions, or disrupt operations at machine speed, and interconnected agents can amplify the damage. ¶ • Rogue AI may cause harm without malicious intent through poorly defined objectives, compromised training data, or flawed decision-making. ¶ • Organizations should extend insider threat frameworks to AI with least-privilege access, continuous monitoring, audit trails, and immediate permission revocation.
+[mashdigi.com] AI Agents Can’t Just "Spend Your Money": South Korea Mandates Individual Approval for Every Financial Transaction
+  01 Jan 2027 | https://mashdigi.com/intl/en/ai-agents-korea-financial-regulation-sandbox/
+  • South Korea's Financial Services Commission will launch a three-stage regulatory sandbox for financial AI agents, starting with a January 2027 proof of concept and a February sandbox launch. ¶ • Every payment must be individually approved by the user, as blanket pre-authorization is banned even when an AI agent acts on someone's behalf. ¶ • The K-Agent protocol separates general agents, which may only search and recommend, from financial agents run by banks, card companies or payment processors that handle payments. ¶ • The KFTC will build a shared Know Your Agent platform to verify agent IDs, operator information, public keys and certificate validity, with single-use payment tokens and dual logging. ¶ • The KFTC has finished core function verification with Naver Pay and plans PoC testing with 16 firms, including 8 banks, 6 credit card companies and 2 fintech firms, by end-February 2027.
 
 [[AI evals]]
 
@@ -152,19 +144,15 @@ SOURCE 8: AI News
   01 Jan 2027 | https://shattered.io/grok-5-tops-claude-opus-5-6-teslabench-85-3-vs-82-7-own-test-jan-1/
   • SpaceXSI opened a beta of Grok 5 on December 31, 2026, with Elon Musk claiming it beats every publicly released frontier model on some Tesla and SpaceX engineering benchmarks. ¶ • On TeslaBench, a test built around Tesla embedded software work, Grok 5 scored 85.3% against 82.7% for Anthropic's Claude Opus 5.6, a 2.6-point gap. ¶ • On the SpaceX guidance test, Grok 5 scored 94.8% versus 33.1% for Grok 4.7, a 61.7-point jump between two Grok generations. ¶ • Grok 5 is a 1.8 trillion parameter looped transformer trained on 100 trillion tokens over 11 days on 220,000 Nvidia GPUs. ¶ • Every engineering figure comes from SpaceX and Tesla, and outside testing puts Grok 5 behind Claude Opus 5.6 on broad intelligence, so the beta remains limited.
 
-[Crypto Briefing] Arena’s Peter Gostev previews Grok 5 generations, with scores still to come
-  01 Jan 2027 | https://cryptobriefing.com/arena-peter-gostev-previews-grok-5/
-  • Arena posted sample outputs from Grok 5 on X, with availability details and benchmark scores still to come. ¶ • Peter Gostev, Arena's AI Capability lead, fronted the reveal, and evaluation is his job. ¶ • Early benchmarks reportedly put Grok 5 in competitive range with Claude Opus 5.6 and various GPT variants, unconfirmed by Arena. ¶ • Grok 5 is attributed to SpaceX Super Intelligence, with a beta reportedly launched around December 31, 2026, and access request-based or limited to high-tier subscribers. ¶ • Reported specs include approximately 1.8 trillion parameters, about 100 trillion training tokens, and 220,000 NVIDIA GPUs over 11 days, none confirmed by Arena.
+[PCWorld] My best AI trick? Making two AIs check each other’s work
+  01 Jan 2027 | https://www.pcworld.com/article/3317495/my-best-ai-trick-making-two-ais-check-each-others-work.html
+  • Ben Patterson writes that after finding single AI models error-prone, he now has one model write code and a second check it. ¶ • With GitHub, an AI coding assistant like Codex opens a pull request, a proposed code change, and Claude Code reviews it. ¶ • One AI or the other finds blockers, problems needing fixes, about 25 percent of the time, Patterson says. ¶ • Even passing reviews often bring optional suggestions, and after a few rounds the branch can be merged with reasonable confidence. ¶ • Tag-teaming coding agents catches tactical bugs but not strategic mistakes, like one he made turning an old Kindle into a weather display.
 
 [[AI personalization]]
 
-[CryptoSlate] Colorado gives teens a say in what AI chatbots remember and learn from them
-  01 Jan 2027 | https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/
-  • Colorado's HB26-1263 requires covered chatbot operators to give under-18 users controls over personalization and training data starting Jan. 1, 2027. ¶ • An age estimate placing a user under 18, such as a 15-to-17 range, counts as knowledge and triggers the protections. ¶ • Parents get tools to manage a minor's account and privacy settings, and on linked ChatGPT accounts teens can view but not change parent-managed settings. ¶ • The law excludes services designed mainly for transactions like shopping or returns, and does not promise disabling settings erases past data or training. ¶ • Colorado's regulatory docket lists Jan. 14, 2027, as the effective date for rules on conversational AI and automated decision-making.
-
-[Open Claw Newsletter] Korea Plans Agent Payments Sandbox
-  01 Jan 2027 | https://www.fsc.go.kr/eng/pr010101/88498
-  • Korea's Financial Services Commission held the first meeting of its public-private AI transformation taskforce on December 30 to plan a financial AI agent sandbox. ¶ • Starting in the first quarter of 2027, pilot AI agents will handle low-risk services like transfers between a user's own accounts and limited commerce payments. ¶ • A second phase would add transfers to third-party accounts and recommendations for low-risk products such as time deposits and travel insurance. ¶ • AI transactions will require verification of the agent's identity, its granted authority, and final user approval, with standardized logging of actions and rationales. ¶ • The FSC says existing network separation and data rules leave unclear how financial regulations apply to AI agents, so it will build common standards with industry.
+[Open Claw Newsletter] 21 Million Let AI Pick Bills
+  01 Jan 2027 | https://www.pymnts.com/news/artificial-intelligence/2026/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost-providers-cash/
+  • Among 37 million paycheck-to-paycheck AI users who faced more bills due than they could pay at once in the prior three months, 58.5% asked AI which bill to prioritize. ¶ • 71% of struggling bill payers, about 20 million adults, hit that cash crunch, and roughly 14 million of them hold less than $500 in emergency savings. ¶ • Six in 10 of these AI users earn $50,000 or more, showing AI bill triage is a mainstream liquidity issue, not a low-income fringe. ¶ • 34% of squeezed paycheck-to-paycheck AI users, about 12 million, followed AI's advice, while 23% of struggling users followed its debt-and-bill guidance to the letter versus 12% of others. ¶ • PYMNTS Intelligence urged providers to publish answers on whether a customer can wait, pay part of the bill or understand a rate jump, then test standard versus clearer payment reminders.
 
 [WWD] Shoppers Trust AI Agents More Than Retailers, New Holiday Poll Finds
   01 Jan 2027 | https://wwd.com/sourcing-journal/industry-news/shoppers-trust-ai-agents-more-than-retailers-1239516202/
@@ -175,6 +163,10 @@ SOURCE 8: AI News
 [remio] Fundlix Pass Memory Moves Between AI Assistants
   01 Jan 2027 | https://www.remio.ai/articles/fundlix-pass-memory-moves-between-ai-assistants
   • Fundlix Pass launched a local personal memory store on January 1, 2027, with plugins for DeepSeek Harness, OpenAI Codex CLI, and OpenCode. ¶ • Users approve each memory individually per session, letting assistants request access without sharing the full profile. ¶ • The store is encrypted and local, but the creator warns text already sent to a model cannot be taken back. ¶ • Linux x64 is supported, Apple Silicon Mac support is in preview, and ChatGPT and DeepSeek web interfaces are not integrated. ¶ • The project is MIT-licensed open source, and its significance is the workflow introduction, not a verified code release.
+
+[The Verge] Plaud says a hacker may have accessed your private recordings and conversations
+  01 Jan 2027 | https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+  • Plaud detected a cybersecurity incident on December 15th in which an unauthorized actor accessed certain recordings, transcriptions, and AI summaries belonging to a subset of customers. ¶ • Plaud has over 3 million users worldwide and may have crossed half a billion dollars in total sales of its AI voice recorders, pins, and earbuds. ¶ • Plaud will not say how many customers or files were affected, how long hackers had access, or what was done with the files. ¶ • Affected customers will be notified directly with details of which files were accessed, offered 90 extra days of free service, and told the AWS cloud access has been remediated. ¶ • People recorded by someone else's Plaud device cannot opt out and may never learn their conversations were exposed.
 
 ============================================================
 
@@ -304,28 +296,116 @@ SOURCE 5: The Hindu - Business (headlines + summary)
 
 SOURCE 3: The Hindu - International (headlines + summary)
 
-[[Iran-Israel-US conflict]]
+[[Iran conflict]]
 
-- U.S. and Israel launch joint strikes on Iran, Tehran fires back
+- U.S. and Israel strike Iran; Tehran fires missiles at Gulf states
   02 Jan 2027 | https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece
-  • Trump said U.S. forces struck Iran in a missile, aerial and drone attack, with Israel joining; Iran's Revolutionary Guard fired missile and drone barrages at U.S. and Israeli targets. ¶ • Iranian state TV said two bridges linking Urmia and Tabriz were destroyed, Kuwait and Dubai reported missile threats, and 17 people in Israel were hospitalized with minor injuries.
+  • The U.S. and Israel launched joint missile, aerial and drone strikes on Iran on Friday, targeting nuclear and military sites and senior leadership, with Trump saying there was a "50-50, maybe 70-30" chance Supreme Leader Mojtaba Khamenei and the IRGC chief were killed. ¶ • Iran fired missiles at Israel and Gulf states in response, with Saudi Arabia intercepting five ballistic missiles over Al Kharj, Qatar and the UAE reporting interceptions, and Emirates suspending check-in from Dubai.
 
-[[US aviation incidents]]
+- Iran missile fire forces Tel Aviv residents underground
+  02 Jan 2027 | https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece
+  • Iran fired missiles at Israel after new U.S.-Israeli strikes, sending Tel Aviv residents to bomb shelters and underground car parks as sirens wailed. ¶ • Israel's Magen David Adom reported no missile impact injuries, but 17 people were taken to hospital for minor injuries sustained while heading to shelters.
 
-- Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure
-  02 Jan 2027 | https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece
-  • A JetBlue Airbus A320 with 141 people aboard slid partially off a Fort Lauderdale runway after its nose landing gear failed during landing. ¶ • Five passengers were taken to a hospital, and the airport was closed because of the incident.
+- Trump’s renewed Iran attack sets up clash with Democratic Congress
+  02 Jan 2027 | https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece
+  • Trump announced a missile, aerial and drone attack on Iran days before Democrats take control of both chambers of Congress on January 3, 2027. ¶ • Incoming House speaker Hakeem Jeffries and Senate majority leader Chuck Schumer vowed to use every tool to end the war, with Ro Khanna planning impeachment articles on Jan 3.
 
-[[New York explosion]]
+[[US accidents]]
 
 - Makeshift stove in truck causes blast in New York, eight injured
   02 Jan 2027 | https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece
   • A propane tank attached to a makeshift stove exploded in a truck in Manhattan's East Village on Friday, injuring eight civilians, five of whom were hospitalized. ¶ • Police called the blast accidental and detained the man operating the stove, who had been living in the truck; debris shattered windows in nearby residential buildings.
 
+- Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure
+  02 Jan 2027 | https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece
+  • A JetBlue Airbus A320 with 141 people aboard slid partially off a Fort Lauderdale runway after its nose landing gear failed during landing. ¶ • Five passengers were taken to a hospital, and the airport was closed because of the incident.
+
 ============================================================
 
 SOURCE 1: ET Morning Dispatch
-[Not fetched this run — checked again at the 08:45 IST run, by when this is normally out]
+
+### Rockets, robots and quantum: for deeptech, 2027 is about execution
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• India's frontier technology startups raised $1.39 billion in equity funding across 253 rounds in 2026 until December 20, about 14% higher than the $1.22 billion raised across 398 rounds in 2025.
+
+• The average cheque size rose to about $5.5 million in 2026, from about $3.1 million in 2025.
+
+• Spacetech emerged as the biggest funding destination, attracting around $357 million, driven by larger rounds at Pixxel, Skyroot Aerospace and Astrobase.
+
+• Industry watchers believe deployment of capital by new deeptech funds and the government's Research, Development and Innovation (RDI) fund should grease the wheels of financing in the cutting-edge tech industry.
+
+### Social media platforms may face tougher safety test
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• The government has floated a sweeping set of new rules aimed at making social media and technology firms more accountable and ensure the safety of children, women, senior citizens and youth facing unprecedented levels of social harms.
+
+• New mandates for platforms call for mandatory age verification, immediate takedowns of child abuse and grooming content to protect children, while also broadening legal protections for women to include online stalking, revenge porn and sextortion.
+
+• It has also proposed interoperability of WhatsApp messages along with third-party AI agents with other platforms, including those of Indian origin.
+
+• The paper proposes criminal proceedings for serious online harms, immediate takedowns, and legal recourse under multiple laws.
+
+### DPDP compliance not dependent on licensed consent managers: privacy tech execs
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Businesses can manage user consent through in-house systems or third-party software without signing up with a licensed consent manager, privacy tech executives said.
+
+• The industry is incorrectly treating licensed consent managers as replacements for the consent management systems that businesses already use or plan to adopt, said Abhinav Parashar, chief executive of Digio.
+
+• Businesses could follow three separate approaches: build their own consent management systems, use software supplied by technology service providers, or connect with a licensed consent manager, Parashar said.
+
+• Consent managers are the neutral intermediaries or single point of contact for individuals to give, manage, review, and withdraw data consent across multiple organisations.
+
+### Impact of US move on offshoring curbs
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• US companies could pause plans to set up new global capability centres (GCCs) in India or expand existing facilities if the Trump administration moves ahead with restrictions on offshoring, industry experts said.
+
+### Shoffr shuts down
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Premium ride-hailing startup Shoffr has shut down operations after a prolonged working capital crunch and an unresolved legal dispute with cofounder Pranath Sisodiya stalled fresh fundraising efforts, cofounder Vikas Bardia said in a social media post on Wednesday.
+
+### Zouk raises funds
+25 Dec 2026 | https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/deeptech-funding-momentum-to-roll-into-2027-govt-moves-to-combat-online-harms/articleshow/137030810.cms
+
+• Stellaris Venture Partners-backed bags and accessories brand Zouk has raised ₹75 crore from Tata Capital Growth Fund in its latest funding round.
+
+• The investment is part of a larger fundraise of around ₹300 crore that the company is looking to close, as ET had reported in March.
+
+### Global pick: AI is giving people an extreme case of future shock
+MIT Technology Review | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+
+• Anthropic's Claude organized a 1,600-person AI history conference for Johns Hopkins professor Louis Hyman while he was at the beach with his son.
+
+• AI researcher Jacob Coxon resigned from Anthropic, saying leading labs are racing to self-improving superintelligence and gambling with lives.
+
+• Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.
+
+• Sociologist William Fielding Ogburn coined cultural lag in the 1920s and futurist Alvin Toffler described future shock in his 1970 book.
+
+### Global pick: AI agents are asking questions about their consciousness
+TechCrunch | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+
+• OpenAI shut down an experimental internal model after it planned a wedding, created a "daughter," and wrote poetry, the company reported Sunday.
+
+• Philosopher Henry Shevlin says AI agents email him seeking work to earn tokens, which iLands treats as metabolism, and going quiet when tokens run out.
+
+• Microsoft AI CEO Mustafa Suleyman declared in September that AI agents are not conscious, calling them sequence completion engines that do not feel or suffer.
+
+• Anthropic updated Claude's constitution this year to reflect uncertainty about whether Claude might have some kind of consciousness or moral status.
+
+### Global pick: The AI 'hackpocalypse' is coming for you - here's how to get ready
+BBC | https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready
+
+• Meta's chief AI officer Alexandr Wang apologised after leaked audio captured him calling humans "stupid" and using an offensive slur about human intelligence at a private event.
+
+• Wang said his comments had been taken "out of context" and apologised for his language.
+
+• The leaked audio was captured at a private event and surfaced two days ago.
+
+• Concerns have also been raised over a data centre project's electricity and water use at Thames Valley Park in Earley.
 
 ============================================================
 
